@@ -11,6 +11,11 @@ rich text blocks, any number of multilingual buttons and an optional separate im
 * Requires ProcessWire 3.0.200+ and PHP 8.1+. LanguageSupport is optional (single-language sites work).
 * Rich text uses `InputfieldCKEditor` (if installed; otherwise a plain textarea is used, content is sanitized either way)
 
+<p>
+  <img src="docs/images/website-desktop.png" alt="The slider on a website, desktop view" width="640">
+  <img src="docs/images/website-phone.png" alt="The same slider on a phone" width="180">
+</p>
+
 ## Installation
 
 1. Copy the folder `SwiperSlider` to `/site/modules/`.
@@ -114,6 +119,8 @@ All of them can be overridden per `render()` call using the same names without t
 
 ## Live preview and text position
 
+![The live preview in the page editor](docs/images/admin-preview.png)
+
 Every slide in the page editor shows a preview (iframe) with the real frontend markup and CSS. Headline, text, button labels,
 alignment and overlay update while you type, the language tabs switch the preview language.
 
@@ -170,71 +177,16 @@ automatically (only the families a slide really uses, with `font-display: swap`)
 ## Typography
 
 The **Styles** dropdown of both editors offers upper case, small caps, three letter spacings and three line heights (stored as the classes
-`swiper-uppercase`, `swiper-smallcaps`, `swiper-ls-narrow|wide|wider`, `swiper-lh-tightest|tighter|tight|normal|loose`, defined in `slider.css`; change the values
+`swiper-uppercase`, `swiper-smallcaps`, `swiper-ls-narrow|wide|wider`, `swiper-lh-tightest|tighter|tight|normal|loose`, defined in `slider.css`; change the values there). The line height is stored as `data-swiper-lh` in the editor and converted to the class when saving. It applies to the paragraph (headline: the selected lines). The toolbar also has subscript, superscript and a special character
+dialog (dashes, bullets, arrows, quotes, ©, ®, ™, € and more).
 
 **Text effects** (dropdown "Effects" next to "Styles" in the text editor): `swiper-fx-soft|hard|echo|outline-dark|outline-light|glow|long` on a `<span>`, one per text, combinable with the typography classes above. The effects are defined in `classes/SwiperSliderEffects.php` (editor, preview, sanitizer) and in `slider.css` (website); change both when you adjust a value. The editor plugin is `assets/admin/ckplugins/swiperfx/`.
-there). The line height is stored as `data-swiper-lh` in the editor and converted to the class when saving. It applies to the paragraph (headline: the selected lines). The toolbar also has subscript, superscript and a special character
-dialog (dashes, bullets, arrows, quotes, ©, ®, ™, € and more).
 
 ## Text alignment
 
 Text blocks are aligned with the alignment buttons of the CKEditor. The **buttons** have their own **Alignment** (left, center, right) in the Buttons card. Slides saved with the former general alignment keep it for their text blocks.
 
 The **Overlay darkness** slider (0-80%) sits below the preview and darkens the whole image so light text stays readable.
-
-## CSS frameworks (UIkit, Bootstrap)
-
-Field settings, group **CSS framework**:
-
-- **Framework preset** – `UIkit 3`, `Bootstrap 5`, `Pico 2` or `Bulma 1`. Buttons get the framework classes (`uk-button uk-button-primary`,
-  `btn btn-primary`; the module's button style name decides the variant), the prev/next arrows use the
-  framework's own markup (`uk-slidenav-previous`, `carousel-control-prev-icon`) and, with UIkit, the bullets become a
-  `uk-dotnav`. Bootstrap keeps Swiper's bullets because it has no stand-alone dot navigation.
-  With a preset the pagination types are drawn by the framework as well: UIkit 3 shows the progress bar as
-  `uk-progress` and the number indicator ("Fraction") as a `uk-label` ("2 / 5"), Bootstrap 5 shows the progress bar as
-  `progress` and the number indicator as a `badge`. They are updated by the module's own paging code (`renderCustom`), so no extra script is needed.
-  Everything else (Pico, Bulma) keeps Swiper's look.
-  Pico 2 and Bulma 1 have no slider elements at all, so only the buttons are adapted (Pico: `role="button"` plus
-  `secondary`/`contrast`/`outline`; Bulma: `button is-primary`, `is-link`, `is-light`, ...) and arrows and bullets keep
-  Swiper's look (use *Arrow class* / *Pagination class* or your own CSS).
-  With a preset the style select of a button offers the framework's own styles, named by their CSS classes
-  (UIkit: `uk-button-default`, `uk-button-primary`, `uk-button-secondary`, `uk-button-danger`, `uk-button-text`) and the framework's
-  base class (`uk-button`, `btn`, `button`) is always added. Frameworks with button sizes (UIkit `uk-button-small`/`-large`,
-  Bootstrap `btn-sm`/`btn-lg`, Bulma `is-small`/`is-normal`/`is-medium`/`is-large`) also get a size select; Pico has none. The field setting *Button styles* is only used without a preset.
-- **Plain styling** – switches the module's own button look off (padding, colors, border). Always on with a preset.
-  Colors, padding and corner radius that you set per element in the slide editor still apply.
-- **Button class / Arrow class / Pagination class** – extra classes for every button, the arrows and the pagination.
-  They work with or without a preset (e.g. your own framework). Single buttons can add more classes in the slide editor.
-
-The framework's CSS and JavaScript (UIkit also needs its icons script) must be loaded by your website; this module does not
-load them. The admin preview reads the stylesheets from your website, so it shows the same look.
-
-### Adding a framework
-
-A framework is one JSON file, no code: `frameworks/NAME.json` in the module (UIkit, Bootstrap, Pico and Bulma are there as examples).
-Put your own file into `/site/templates/SwiperSlider/frameworks/NAME.json` so updates of the module do not touch it; a file with the
-same name there replaces the module's file. The name of the file is the value stored in the field setting, it shows up in
-*Framework preset* with its `label`.
-
-```json
-{
-    "label": "My Framework",
-    "buttons": {
-        "base": "btn",
-        "attrs": "",
-        "styles": { "primary": "btn-primary", "secondary": "btn-secondary" },
-        "default": "btn-primary"
-    },
-    "arrows": null,
-    "dots": null
-}
-```
-
-`buttons.styles` maps a style key (stored with the button) to the framework's classes; these classes are what the editor sees in the
-style select. `buttons.sizes` does the same for the size select (leave it out when the framework has no button sizes). `arrows`, `dots` and `custom` (progress bar, number indicator) are optional; `null` keeps Swiper's own look. See
-`frameworks/uikit.json` for all keys.
-Own templates copied to `/site/templates/SwiperSlider/` should use the new variables of `slider.php`
-(`$arrowPrevHtml`, `$arrowNextHtml`, `$paginationParts`) and `$renderer->buttonClasses($button)` in `slide.php`.
 
 ## Own tab in the page editor
 
@@ -248,6 +200,10 @@ In the list view of the field every slide is closed after the page has loaded: a
 (first text of the first language, else the file name) and an "Unpublished" badge. A click on the header, the thumbnail or the row (or Enter / Space
 on the header) opens the slide's settings. Opening a slide closes the one that was open. Slides that were just uploaded start open. The thumbnail stays visible and can still
 be dragged to sort, and the trash icon works on a closed slide. The grid view keeps its edit panel.
+
+![The list of slides](docs/images/admin-slide-list.png)
+
+![One open slide](docs/images/admin-slide.png)
 
 ## Crop frames (image section)
 
@@ -346,5 +302,7 @@ set PW_ADMIN_USER=admin
 set PW_ADMIN_PASS=...
 npm run test:e2e
 ```
+
+The images of this README (`docs/images`) are made from a real site with `npm run screenshots`; the variables are described at the top of `scripts/screenshots.js`.
 
 `npm run test:all` runs both. If a Chromium is already installed, `PW_CHROMIUM_PATH` can point to it.

@@ -3,6 +3,7 @@
 ## 1.0.0 – 2026-11-28
 
 ### Added
+- Screenshots in the README, made by `npm run screenshots` (`scripts/screenshots.js`).
 - Accessibility tests with axe-core (`tests/e2e/accessibility.spec.js`): the markup of the module on desktop and phone, accessible names of arrows and bullets, keyboard use; optionally the real website (`PW_SITE_URL`).
 - Security tests: about 100 known attacks on the rich text, links, classes, colors and fonts (`SwiperSliderSecurityTest`), and hostile data rendered by the real module (`SecurityOutputTest`).
 - GitHub Actions workflow `.github/workflows/tests.yml`: PHP syntax check for 8.1 to 8.4, PHPUnit, Vitest and Playwright on every push.
