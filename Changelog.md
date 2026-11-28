@@ -15,6 +15,7 @@
 - Admin preview: the free zone next to the arrows now uses the same values as the website (12 px from the edge, 8 px on small screens with a set arrow size, arrow width 2.6 em), so the same position gives the same result in preview and on the website.
 
 ### Fixed
+- PHP 8.5: removed the calls of `imagedestroy()` (deprecated, it has had no effect since PHP 8.0).
 - Saving a slide: settings that are no longer sent (for example an emptied text block) are now removed from the saved data instead of staying behind.
 - Fonts: weights written as two words in the file name (SemiBold, ExtraBold, ExtraLight, UltraLight, DemiBold, also with Italic, e.g. SemiBoldItalic) are now recognized. Before, "Poppins-SemiBold.ttf" became the family "Poppins SemiBold" with weight 400.
 - Checklist: a text block that only contains a non-breaking space (what the editor leaves in an empty paragraph) is no longer reported as "hard to read on the image".

@@ -73,7 +73,6 @@ final class ReplaceImageTest extends TestCase
         ob_start();
         imagepng($im);
         $bytes = (string) ob_get_clean();
-        imagedestroy($im);
         return $bytes;
     }
 
@@ -83,7 +82,6 @@ final class ReplaceImageTest extends TestCase
         ob_start();
         imagejpeg($im);
         $bytes = (string) ob_get_clean();
-        imagedestroy($im);
         return $bytes;
     }
 

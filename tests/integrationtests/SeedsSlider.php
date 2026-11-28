@@ -74,7 +74,6 @@ trait SeedsSlider
         $im = imagecreatetruecolor($width, $height);
         imagefilledrectangle($im, 0, 0, $width, $height, imagecolorallocate($im, 40, 120, 200));
         imagepng($im, $path);
-        imagedestroy($im);
         $this->tempFiles[] = $path;
         return $path;
     }

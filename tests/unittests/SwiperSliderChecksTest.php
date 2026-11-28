@@ -136,7 +136,6 @@ final class SwiperSliderChecksTest extends TestCase
         imagefill($im, 0, 0, imagecolorallocate($im, $r, $g, $b));
         $file = tempnam(sys_get_temp_dir(), 'swchk') . '.png';
         imagepng($im, $file);
-        imagedestroy($im);
         $this->tempFiles[] = $file;
         return (object) ['filename' => $file];
     }

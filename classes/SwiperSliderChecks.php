@@ -226,7 +226,6 @@ class SwiperSliderChecks extends Wire {
 					sprintf($this->_('The contrast between the text and the image behind it is low (about %s : 1). Darken the image with the overlay, give the text a background color or change the text color.'), $this->number($worst)));
 			}
 		}
-		imagedestroy($img);
 		if($evaluated && !$checks) $checks[] = $this->check('contrast', 'image', 'ok', $this->_('Texts are readable on the image'));
 		return $checks;
 	}
