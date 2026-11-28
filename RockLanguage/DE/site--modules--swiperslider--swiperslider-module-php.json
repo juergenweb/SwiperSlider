@@ -1,0 +1,51 @@
+{
+    "file": "site/modules/SwiperSlider/SwiperSlider.module.php",
+    "textdomain": "site--modules--swiperslider--swiperslider-module-php",
+    "translations": {
+        "397d30089cb63eb034ee091b62603774": {
+            "text": "Assets automatisch einbinden"
+        },
+        "f5090f2b0d619beb92aadb1268b6b9b2": {
+            "text": "Fügt das Swiper-CSS in <head> und die Skripte vor </body> jeder Seite ein, die einen Slider enthält."
+        },
+        "f5d9d260ac7581deebd2c58b4a187aff": {
+            "text": "Basis-Stylesheet laden"
+        },
+        "2cc5fbb29114fb75194ec85e24384740": {
+            "text": "Minimale Layout-Stile für Slides, Texte und Buttons. Ausschalten, wenn du alles selbst gestaltest."
+        },
+        "fabd14b191bb9d1358110a2a23d26aab": {
+            "text": "Vorschau-Stylesheets (alle Slider)"
+        },
+        "1f3aadffc275df31183d748e87a6b8fe": {
+            "text": "Stylesheets deiner Website, die die Slide-Vorschau im Seiteneditor lädt, eines pro Zeile, damit Schriften, Farben und Buttons wie auf der Website aussehen (z. B. deine UIkit-Datei)."
+        },
+        "c547d722229102802147dcbfa89f707c": {
+            "text": "Beispiel: /site/templates/styles/main.css (ein lokaler Pfad, der mit / beginnt, oder eine vollständige https://-URL). Leer lassen für eine neutrale Vorschau."
+        },
+        "462fc74654e4d302342b74700e7bb615": {
+            "text": "Das Formular wurde bei %d Feldern abgeschnitten (PHP-Einstellung max_input_vars) und nicht gespeichert. Bitte max_input_vars in der php.ini erhöhen (z. B. auf 5000) und den Webserver neu starten."
+        },
+        "3f059f39cfd8ad19f1d3419018c4e2e2": {
+            "text": "%1$d Icons gefunden in %2$s"
+        },
+        "ab7a8a31d13b43c17c4d285a17be93c2": {
+            "text": "Icon-Ordner (SVG, optional)"
+        },
+        "6de1ce300666c7f5c8f0780c221b711d": {
+            "text": "Bietet eigene Icons in der Icon-Auswahl an, zusätzlich zu den Standard-Icons. Gib einen Ordner mit SVG-Dateien an, relativ zum Web-Root, z. B. site/templates/icons/fontawesome/svgs"
+        },
+        "e76419f2aefb1483b575e3ac3f4a1305": {
+            "text": "Der Dateiname ist der Name des Icons, ein Unterordner ist eine Gruppe mit eigenem Tab in der Auswahl (z. B. solid, regular, brands). Funktioniert mit jeder Sammlung von SVG-Icons (Font Awesome, Lucide, Bootstrap Icons, Heroicons ...). Die Icons werden direkt in die Seite eingefügt, auf der Website wird nichts aus dem Ordner geladen. Leer lassen, um nur die Standard-Icons zu verwenden. Du brauchst die Rechte zur Nutzung der Icons."
+        },
+        "c975224331ec9cd65fe036116253651f": {
+            "text": "Icon-Ordner: Ergebnis"
+        },
+        "8783bc7ae2b9e8d93a2bc15150aaefa8": {
+            "text": "Gruppen:"
+        },
+        "f7fe121218318587d45aa8c36b36e784": {
+            "text": "Speichern + Slider offen lassen"
+        }
+    }
+}

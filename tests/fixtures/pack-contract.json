@@ -1,0 +1,20 @@
+{
+  "_comment": "Contract between InputfieldSwiperSlider.js (packs the settings of a slide into one field on submit) and InputfieldSwiperSlider.module.php (unpackFields). {id} stands for the slide id. Used by tests/jstests/inputfield-pack.test.js and tests/integrationtests/PackedFieldsTest.php.",
+  "html": "<form>\n<div class=\"SwiperSlideFields\" data-id=\"{id}\">\n  <input type=\"hidden\" name=\"swiper_present_{id}\" value=\"1\">\n  <textarea name=\"swiper_blk1_{id}\">Text</textarea>\n  <input type=\"file\" name=\"swiper_replace_{id}\">\n  <input name=\"swiper_tl_{id}_blk1_start\" value=\"1.5\">\n  <select name=\"swiper_alignel_{id}_blk1\"><option value=\"left\">l</option><option value=\"center\" selected>c</option></select>\n  <input type=\"checkbox\" name=\"swiper_noanim_{id}_blk1\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"swiper_noanim_{id}_blk2\" value=\"1\">\n  <input type=\"radio\" name=\"swiper_btnfull_{id}_btn1\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"swiper_btn_present_{id}\" value=\"1\">\n  <input name=\"swiper_btn_{id}[1][label]\" value=\"Go\">\n  <input name=\"swiper_btn_{id}[1][url]\" value=\"https://example.com/?a=1&amp;b=2\">\n  <input name=\"swiper_btn_{id}[2][label]\" value=\"\">\n  <input name=\"swiper_ico_{id}[2][name]\" value=\"star\">\n  <div class=\"SwiperIcons__row\" data-n=\"2\"></div>\n  <select name=\"swiper_alignel_{id}_ico2\"><option value=\"right\" selected>r</option></select>\n  <input name=\"swiper_tl_{id}_ico3_start\" value=\"9\">\n  <template><input name=\"swiper_btn_{id}[9][label]\" value=\"template\"></template>\n</div>\n</form>",
+  "packed": {
+    "swiper_tl_{id}_blk1_start": "1.5",
+    "swiper_alignel_{id}_blk1": "center",
+    "swiper_noanim_{id}_blk1": "1",
+    "swiper_btnfull_{id}_btn1": "1",
+    "swiper_btn_{id}[1][label]": "Go",
+    "swiper_btn_{id}[1][url]": "https://example.com/?a=1&b=2",
+    "swiper_btn_{id}[2][label]": "",
+    "swiper_ico_{id}[2][name]": "star",
+    "swiper_alignel_{id}_ico2": "right"
+  },
+  "notLeftInTheForm": [
+    "swiper_present_{id}",
+    "swiper_blk1_{id}",
+    "swiper_btn_present_{id}"
+  ]
+}

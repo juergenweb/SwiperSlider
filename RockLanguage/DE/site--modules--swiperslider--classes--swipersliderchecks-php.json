@@ -1,0 +1,168 @@
+{
+    "file": "site/modules/SwiperSlider/classes/SwiperSliderChecks.php",
+    "textdomain": "site--modules--swiperslider--classes--swipersliderchecks-php",
+    "translations": {
+        "7eb1cc15695c4c4db2b474d390107c9c": {
+            "text": "Bildbeschreibung ist vorhanden"
+        },
+        "4ca67c2ef3169abd292409e8b282ba52": {
+            "text": "Keine Bildbeschreibung: Stattdessen wird der erste Text verwendet"
+        },
+        "f3d9b5784f658b97e4c61face9ac21bd": {
+            "text": "Screenreader lesen die Beschreibung des Bildes vor. Beschreiben Sie in den Bildeinstellungen, was es zeigt."
+        },
+        "2ecdcbc4d86a78a29be6fd393506dea7": {
+            "text": "Bildbeschreibung fehlt"
+        },
+        "018d24637b359efa949b149c6400776c": {
+            "text": "Die Slide hat auch keinen Text, Screenreader haben also nichts zum Vorlesen. Beschreiben Sie in den Bildeinstellungen, was das Bild zeigt."
+        },
+        "92b863d226ba9af985cc79ec9e0a5683": {
+            "text": "Bild ist klein: %1$d × %2$d Pixel"
+        },
+        "27ed42460d843e0e9a4878ce26dd34b4": {
+            "text": "Auf breiten Bildschirmen wird das Bild vergrößert und wirkt unscharf. Verwenden Sie ein Bild mit mindestens %d Pixeln Breite."
+        },
+        "32a908607715a903a76ac31e2bcdd140": {
+            "text": "Bildgröße: %1$d × %2$d Pixel"
+        },
+        "e5d93a1ed2d055042647a50cdcbe1394": {
+            "text": "Button %d"
+        },
+        "e2d233b624e88f41670475528422eb51": {
+            "text": "%s: Beschriftung fehlt"
+        },
+        "883b9c853de92adb3a46d3e0160b72f1": {
+            "text": "Ein Button ohne Beschriftung wird auf der Website nicht angezeigt. Schreiben Sie die Beschriftung in der Standardsprache."
+        },
+        "72ce5819a0f30b72413e228e881fe20d": {
+            "text": "%s: keine Seite gewählt"
+        },
+        "6f41f617321e206bc6ddd18a1409fca0": {
+            "text": "Ein Button ohne Link wird auf der Website nicht angezeigt. Suchen Sie die Seite, zu der der Button führt."
+        },
+        "3585ae92510d04989bbe72024454dfbf": {
+            "text": "%s: Die verlinkte Seite gibt es nicht mehr"
+        },
+        "1977ca60273f12d8ac997268414532a0": {
+            "text": "Der Button wird auf der Website nicht angezeigt. Wählen Sie eine andere Seite."
+        },
+        "d60025bf86bf68f4e7faa1eed034f24a": {
+            "text": "%1$s: Die Seite „%2$s“ ist nicht öffentlich"
+        },
+        "3d1b678e9a97411af885fd883605dd2c": {
+            "text": "Besucher, die diese Seite nicht ansehen dürfen, sehen den Button nicht. Veröffentlichen Sie die Seite oder wählen Sie eine andere."
+        },
+        "4b8e681b55b29bac7f19f1e16938452c": {
+            "text": "%s: Link fehlt"
+        },
+        "7b7d15daa225556ad0cab03d306a6eba": {
+            "text": "Ein Button ohne Link wird auf der Website nicht angezeigt. Tragen Sie die Adresse ein, zu der der Button führt."
+        },
+        "b6f4a817aef7443deef90afdf8d9923b": {
+            "text": "%s: Der Link ist ungültig"
+        },
+        "bf43661a8542d561b168ac0f176e31ef": {
+            "text": "Der Button wird auf der Website nicht angezeigt. Verwenden Sie eine Adresse dieser Seite (/kontakt/), eine vollständige Adresse (https://…), eine E-Mail-Adresse (mailto:…) oder eine Telefonnummer (tel:…)."
+        },
+        "5c49743d8dabc390655c49c6523e0109": {
+            "text": "1 Button, mit Beschriftung und Link"
+        },
+        "cf510f364fd70aca3c5e12ec22d55586": {
+            "text": "%d Buttons, alle mit Beschriftung und Link"
+        },
+        "39cae12c3b928382727378f9513ae98e": {
+            "text": "Besucher in diesen Sprachen sehen den Text der Standardsprache."
+        },
+        "5a0601b752ce7b2d3816b8410367e528": {
+            "text": "%1$s: nicht übersetzt in %2$s"
+        },
+        "c0f0379669de4f7f95492996f5e252a9": {
+            "text": "Text %d"
+        },
+        "94dad8213ee79d39f3aeb0a0d6786b0e": {
+            "text": "%1$s: Beschriftung nicht übersetzt in %2$s"
+        },
+        "73c8891db6ab0d19b058c0035a121c7a": {
+            "text": "Bildbeschreibung: nicht übersetzt in %s"
+        },
+        "9155234d312949fc97a2425e9c6775c2": {
+            "text": "Screenreader lesen in diesen Sprachen die Beschreibung der Standardsprache vor."
+        },
+        "87b77e66a97f58e5d7a34a6a69273ca1": {
+            "text": "Übersetzungen: in allen %d Sprachen vollständig"
+        },
+        "485ed152fc4e9f6a0a59089b3b9fa41b": {
+            "text": "%s würde erst erscheinen, nachdem die Slide gewechselt hat"
+        },
+        "0221ee008156088071e28845968ecc73": {
+            "text": "Der Slider wechselt nach %s Sekunden, dieses Element startet später. Setzen Sie einen früheren Start."
+        },
+        "2b6630f7d4dc573fc369076e4eb4f7a3": {
+            "text": "%s ist beim Wechsel der Slide noch sichtbar"
+        },
+        "51bbbaa9fc92a312f48c10dd799b24fc": {
+            "text": "Der Slider wechselt nach %s Sekunden, dieses Element soll aber länger bleiben. Verkürzen Sie die Zeit, in der es sichtbar ist."
+        },
+        "4c1b52feddb1a3592742495bea68d7a6": {
+            "text": "Timelines: Alle %d Elemente erscheinen, bevor die Slide wechselt"
+        },
+        "60025907ef34ec43a7be354188dd0b98": {
+            "text": "Timelines: %d Elemente"
+        },
+        "97d59bf233346cd83604bf856db6ffaf": {
+            "text": "%s ist auf Desktop und Mobil ausgeblendet"
+        },
+        "b96a9cd13e1b5374577a9ddd9ba83320": {
+            "text": "Niemand sieht dieses Element. Schalten Sie „Ausblenden auf“ in den Einstellungen aus oder entfernen Sie das Element."
+        },
+        "b2c79ad7dcf03ba266dc0885e1266675": {
+            "text": "Desktop"
+        },
+        "532c28d5412dd75bf975fb951c740a30": {
+            "text": "Mobil"
+        },
+        "a4d8d958a7a13c7edfa1e1601d870a26": {
+            "text": "%1$s ist auf %2$s ausgeblendet"
+        },
+        "1de7321e6d7b1ae5f374d353358bb3d9": {
+            "text": "Keine ausgeblendeten Elemente"
+        },
+        "e1439766d9e1ae3c06df6164719f0858": {
+            "text": "Bild %d"
+        },
+        "887ab9747819c6107ab82f7c645a6784": {
+            "text": "Besucher in diesen Sprachen sehen das Bild der Standardsprache."
+        },
+        "a3b56453c4c30e58f2b2fd77a3a16b8e": {
+            "text": "Icon %d"
+        },
+        "4fa86bcccd01b963eeb4e343e1eac05d": {
+            "text": "Mobilbild ist klein: %1$d × %2$d Pixel"
+        },
+        "2bfb2c613c4ed6f00d0d7a4d65f2ec4f": {
+            "text": "Empfohlen: mindestens %1$d × %2$d Pixel, sonst wirkt das Bild auf Handys mit hochauflösendem Display unscharf."
+        },
+        "e1c581490b0b8e2ae0ab1b013edffe40": {
+            "text": "Empfohlen: mindestens %d Pixel Breite, sonst wirkt das Bild auf Handys mit hochauflösendem Display unscharf."
+        },
+        "a1a111ef054a48857fefa7177f923bb6": {
+            "text": "Mobilbild-Größe: %1$d × %2$d Pixel"
+        },
+        "4a5478f5608fcd1cf6fe3ccac797451b": {
+            "text": "Mobiler Ausschnitt ist klein: %d Pixel breit"
+        },
+        "8de09ebb057b7e3c9b25ef4b6550656d": {
+            "text": "Empfohlen: mindestens %1$d Pixel. Lade ein Sliderbild mit mindestens %2$d Pixel Breite hoch oder verwende ein eigenes Mobilbild."
+        },
+        "2e33acc7f6677a81db8e04eb16fc161e": {
+            "text": "Text %d ist auf dem Bild eventuell schwer lesbar"
+        },
+        "a8b57797a415e758437f23a154453e66": {
+            "text": "Der Kontrast zwischen Text und dem Bild dahinter ist gering (etwa %s : 1). Dunkle das Bild mit der Überlagerung ab, gib dem Text eine Hintergrundfarbe oder ändere die Textfarbe."
+        },
+        "28555a276e4d62b3b3d32bbfde371c89": {
+            "text": "Die Texte sind auf dem Bild gut lesbar"
+        }
+    }
+}

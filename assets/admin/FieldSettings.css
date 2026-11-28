@@ -1,0 +1,93 @@
+/*
+ * Field settings of the SwiperSlider field (Details tab): round badge behind the icon of every setting.
+ * Every fieldset has a color (class SwiperCfg--NAME); the settings inside inherit it.
+ */
+.SwiperCfg { --swc: #2563eb; --swc-tint: rgba(37, 99, 235, 0.12); }
+.SwiperCfg--slate { --swc: #475569; --swc-tint: rgba(71, 85, 105, 0.13); }
+.SwiperCfg--blue { --swc: #2f8cff; --swc-tint: rgba(47, 140, 255, 0.13); }
+.SwiperCfg--green { --swc: #16a34a; --swc-tint: rgba(22, 163, 74, 0.13); }
+.SwiperCfg--violet { --swc: #8b5cf6; --swc-tint: rgba(139, 92, 246, 0.14); }
+.SwiperCfg--orange { --swc: #d97706; --swc-tint: rgba(245, 158, 11, 0.16); }
+.SwiperCfg--teal { --swc: #0d9488; --swc-tint: rgba(13, 148, 136, 0.13); }
+.SwiperCfg--pink { --swc: #db2777; --swc-tint: rgba(219, 39, 119, 0.12); }
+.SwiperCfg--indigo { --swc: #4f46e5; --swc-tint: rgba(79, 70, 229, 0.12); }
+.SwiperCfg--brown { --swc: #a16207; --swc-tint: rgba(161, 98, 7, 0.14); }
+.SwiperCfg--cyan { --swc: #0891b2; --swc-tint: rgba(8, 145, 178, 0.13); }
+
+/* The badge: soft tint of the group color, icon in the strong color.
+   Only the icons next to the labels (class InputfieldHeaderIcon) inside the fieldsets of this field (class SwiperCfg) */
+.SwiperCfg .InputfieldHeader .InputfieldHeaderIcon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 1.9em;
+	height: 1.9em;
+	margin-right: 0.6em;
+	border-radius: 50%;
+	background: var(--swc-tint);
+	color: var(--swc);
+	font-size: 0.85em;
+	line-height: 1;
+	vertical-align: middle;
+	transition: background-color 0.15s, color 0.15s;
+}
+.SwiperCfg .Inputfield:hover > .InputfieldHeader .InputfieldHeaderIcon {
+	background: var(--swc);
+	color: #fff;
+}
+
+/* Headings of the groups: bigger badge and a line in the group color */
+.SwiperCfg--group > .InputfieldHeader { border-bottom: 2px solid var(--swc-tint); }
+.SwiperCfg--group > .InputfieldHeader .InputfieldHeaderIcon,
+.SwiperCfg--group:hover > .InputfieldHeader .InputfieldHeaderIcon {
+	width: 2.2em;
+	height: 2.2em;
+	font-size: 0.95em;
+	background: var(--swc);
+	color: #fff;
+}
+
+/* Top level fieldsets */
+.SwiperCfg--top > .InputfieldHeader .InputfieldHeaderIcon {
+	width: 2em;
+	height: 2em;
+	font-size: 0.95em;
+}
+
+/* Yes/no checkboxes as toggle switches (only inside the fieldsets of this field) */
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"] {
+	-webkit-appearance: none;
+	appearance: none;
+	position: relative;
+	box-sizing: border-box;
+	flex: none;
+	width: 2.7em;
+	height: 1.5em;
+	margin: 0 0.6em 0 0;
+	border: 0;
+	border-radius: 1.5em;
+	background: #cbd5e1 none;
+	vertical-align: middle;
+	cursor: pointer;
+	transition: background-color 0.18s;
+}
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"]::after {
+	content: "";
+	position: absolute;
+	top: 0.2em;
+	left: 0.2em;
+	width: 1.1em;
+	height: 1.1em;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+	transition: transform 0.18s;
+}
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"]:checked,
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"]:checked:focus {
+	background: var(--swc) none;
+}
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"]:checked::after { transform: translateX(1.2em); }
+.SwiperCfg .InputfieldCheckbox input[type="checkbox"]:focus-visible { outline: 2px solid var(--swc); outline-offset: 2px; }
+.SwiperCfg .InputfieldCheckbox label { cursor: pointer; }

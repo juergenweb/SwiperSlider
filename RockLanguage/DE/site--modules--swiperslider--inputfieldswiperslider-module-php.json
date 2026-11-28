@@ -1,0 +1,1668 @@
+{
+ "file": "site/modules/SwiperSlider/InputfieldSwiperSlider.module.php",
+ "textdomain": "site--modules--swiperslider--inputfieldswiperslider-module-php",
+ "translations": {
+  "34c91c2323b7ea82f4385c590837c604": {
+   "text": "In eigenem Tab anzeigen"
+  },
+  "fbf0cfb2a72598ae56d620c16fcca87b": {
+   "text": "Diesen Slider in einem eigenen Tab neben dem Inhalt statt zwischen den anderen Feldern anzeigen"
+  },
+  "bdd37dab603da2b19efa14fbaadd4b30": {
+   "text": "Dasselbe wie „Darstellung: Tab“ des Feldes, in einem Schritt."
+  },
+  "d4766cae82617e5f896e0c54de035fc1": {
+   "text": "Tab-Bezeichnung"
+  },
+  "b0c0a1aecb39acd88ee25c19dc646a3e": {
+   "text": "Name des Tabs. Leer = Bezeichnung des Feldes."
+  },
+  "0774e163cd7df482edd2abd498189f8b": {
+   "text": "Unveröffentlicht"
+  },
+  "ca701a8d68600fd76bbd6cdb10565a37": {
+   "text": "Slide-Einstellungen ein- oder ausblenden"
+  },
+  "9b9d8a976b42e0bd66381797644943d5": {
+   "text": "Veröffentlicht"
+  },
+  "82364dcbf3a22f4ceef6d1a8fde9ffd4": {
+   "text": "Textblock hinzufügen"
+  },
+  "993f21efee0b6a7d1460ea797f97a880": {
+   "text": "Textblock %d"
+  },
+  "d1415352a0fb6aa9c92d0bb523279150": {
+   "text": "Diesen Textblock entfernen"
+  },
+  "25b4eec37a2c24184cc5b3b8d503a623": {
+   "text": "Textblock entfernen"
+  },
+  "573ba994c3e5d492d87175614cb0bf17": {
+   "text": "Großbuchstaben"
+  },
+  "138567404d808adde9ddbbf5e42ab2a5": {
+   "text": "Kapitälchen"
+  },
+  "78ffbab12c8b7fe41d3cc71840cca0e8": {
+   "text": "Weicher Schatten"
+  },
+  "45e655865f264f1a2bde4d6d64748a29": {
+   "text": "Harter Schatten"
+  },
+  "d31ef811301c6b4111380dda959d6125": {
+   "text": "Echo"
+  },
+  "ef3a6d8c4fe6b668a810e0a24936f9b2": {
+   "text": "Umrandung dunkel"
+  },
+  "b1e73713471ce72ab2b76706d5736599": {
+   "text": "Umrandung hell"
+  },
+  "b20024ea3ba53768598d242981872153": {
+   "text": "Leuchten"
+  },
+  "e70ad3b300edc452c56cf8132621b786": {
+   "text": "Langer Schatten"
+  },
+  "527e4752a2eecd45e2d54bad52433916": {
+   "text": "Effekte"
+  },
+  "b2bdb8337453fbd7cc50b47639315aee": {
+   "text": "Texteffekt (Schatten, Umrandung, Leuchten)"
+  },
+  "6adf97f83acf6453d4a6a4b1070f3754": {
+   "text": "Keine"
+  },
+  "888ef95778e6f087bcaa6e904b3001fb": {
+   "text": "Der Rich-Text-Editor ist nach dem Speichern der Seite verfügbar."
+  },
+  "5b3ec15499a125805b5bbf8e4afcec8c": {
+   "text": "Buttons"
+  },
+  "9092f77622b6e0d57e2353f96fb588a2": {
+   "text": "Das Admin-JavaScript des Slider-Moduls wurde nicht geladen, deshalb können keine Buttons hinzugefügt werden."
+  },
+  "6741ef4a8bd5736463f3cbf2bce34c10": {
+   "text": "Button hinzufügen"
+  },
+  "930800441b7ceea300e3cb6f6a264b71": {
+   "text": "Button-Beschriftung"
+  },
+  "dd91ae15a47776e0b295ef3783dee9a0": {
+   "text": "URL (leer = Standardsprache)"
+  },
+  "e6b391a8d2c4d45902a23a8b6585703d": {
+   "text": "URL"
+  },
+  "193cfc9be3b995831c6af2fea6650e60": {
+   "text": "Seite"
+  },
+  "d0fbda9855d118740f1105334305c126": {
+   "text": "Seite nicht gefunden"
+  },
+  "dec1472c6d6f6d628540ad63f1e15f9e": {
+   "text": "Seite nach Titel oder ID suchen"
+  },
+  "476c2ec03a1b655d843271ac0fbf9fa8": {
+   "text": "Keine Seiten gefunden"
+  },
+  "96ecad681b4574547ff85fc5de27453b": {
+   "text": "Gleiches Fenster"
+  },
+  "e5dc8e5afea0a065948622039358de37": {
+   "text": "Neues Fenster"
+  },
+  "cef4ae3a28ef3e939f873ee87149c5f7": {
+   "text": "(kein Stil)"
+  },
+  "f55504fc467a2b7b921506b9fe40f710": {
+   "text": "CSS-Klasse"
+  },
+  "729d89e790f46855e37c933b76fb6f43": {
+   "text": "Zusätzliche CSS-Klasse(n) für diesen Button, durch Leerzeichen getrennt"
+  },
+  "d15e29a70a0e21f0c31c2acd2eccf3ee": {
+   "text": "Icon wählen"
+  },
+  "817434295a673aed431435658b65d9a7": {
+   "text": "Icon"
+  },
+  "c309f8cc6c01a2755f5bfa17bbecdc64": {
+   "text": "Position des Icons"
+  },
+  "7709e9eca1b72d20f03bad79eb1b76c2": {
+   "text": "Icon vor dem Text"
+  },
+  "d52e357d2cfe53abd5134bd81e01c7c6": {
+   "text": "Icon nach dem Text"
+  },
+  "f77af7695f71323808f9b6e2795cde86": {
+   "text": "Nach oben"
+  },
+  "dd9f0c7e1bb3b749bd423e3544b4a8e3": {
+   "text": "Nach unten"
+  },
+  "06c992976d85f400f8b099c81e756b32": {
+   "text": "Diesen Button entfernen"
+  },
+  "1063e38cb53d94d386f21227fcd84717": {
+   "text": "Entfernen"
+  },
+  "095d682506a52d12c55b32b2e2dc3c47": {
+   "text": "Slide-Einstellungen"
+  },
+  "554b68df94821cd85d7be200ca963ab0": {
+   "text": "Textgröße mobil"
+  },
+  "7a1920d61156abc05a60135aefe8bc67": {
+   "text": "Standard"
+  },
+  "4522bfecb5e15962274c97b0a0134914": {
+   "text": "Position zurücksetzen"
+  },
+  "8a08c016a7033d273710050e326930ab": {
+   "text": "Zeilenabstand mobil"
+  },
+  "450b1ca9b9d0d59b9fb39a65eb800682": {
+   "text": "Zeichenabstand mobil"
+  },
+  "06b9281e396db002010bde1de57262eb": {
+   "text": "Auto"
+  },
+  "a797192e6b48cc3cf9b4e6dd78de39e8": {
+   "text": "Timeline-Übersicht"
+  },
+  "de3c731be5633838089a07179d301d7b": {
+   "text": "Abspielen"
+  },
+  "11a755d598c0c417f9a36758c3da7481": {
+   "text": "Stopp"
+  },
+  "3657b2ad22add0d921693f3a93c028b9": {
+   "text": "Autoplay: Slide wechselt"
+  },
+  "baa6cd39c99ffc623182b6131df13673": {
+   "text": "ist beim Slide-Wechsel noch sichtbar"
+  },
+  "65485cb308c7d67506cf8c1c58484893": {
+   "text": "würde erst nach dem Slide-Wechsel erscheinen"
+  },
+  "9502fd7a6f66d09bb0dd4eec221d14f4": {
+   "text": "Noch keine Timelines. Öffne „Timeline“ in einer Karte oder staffle alle Blöcke:"
+  },
+  "555313315d4457c89af3d2d377205074": {
+   "text": "Blöcke staffeln"
+  },
+  "48c7c41b72e1d678923ce3571aa65b2d": {
+   "text": "Schritt"
+  },
+  "81aa2078d1eceede831b2976dbf32e62": {
+   "text": "Alle zurücksetzen"
+  },
+  "31fde7b05ac8952dacf4af8a704074ec": {
+   "text": "Vorschau"
+  },
+  "35a9bbb69ded026b367be0e17415a828": {
+   "text": "Desktop-Ansicht: das Slide, wie große Bildschirme es zeigen. Hier gesetzte Position und Breite der Elemente gelten auf allen Bildschirmen, außer die Mobilansicht hat eine eigene Position."
+  },
+  "2310408a63388fe57e3a4177168a8798": {
+   "text": "Desktop"
+  },
+  "6aed649c035a0c9a635b68f880f0d3b7": {
+   "text": "Mobilansicht: das Slide, wie Smartphones es zeigen, mit dem Mobilbild und eigener Position, Breite und Textgröße. Ohne eigene Position wird die Desktop-Position verwendet."
+  },
+  "87d17f4624a514e81dc7c8e016a7405c": {
+   "text": "Mobil"
+  },
+  "10e47301248c8837df0a645d8ceeccbc": {
+   "text": "Slide-Einstellungen: Einstellungen für das ganze Slide, wie die Abdunkelung, der Button-Stil und die Timeline. Erneut klicken zum Schließen."
+  },
+  "6160a53ece50ce6d4f5ef4452549835e": {
+   "text": "Slide"
+  },
+  "918ea934f8e3f339966c84bd185b3886": {
+   "text": "Position zurücksetzen: setzt alle Textblöcke und Buttons auf die Standardposition und -breite zurück. In der Mobilansicht wird nur die Mobilposition zurückgesetzt (die Desktop-Position gilt wieder), in der Desktop-Ansicht beide."
+  },
+  "a026687c7e725081aa048824bedf7dd9": {
+   "text": "Raster: zeigt Hilfslinien über der Vorschau. Gezogene Elemente rasten an den Linien ein; Linienfarbe und Maschenweite sind einstellbar."
+  },
+  "fe3b3e82f86da2ea33162c388baa8da6": {
+   "text": "Raster einblenden"
+  },
+  "6ad32add246aa64ecab1c758b32a5661": {
+   "text": "Linienfarbe"
+  },
+  "d508fe45cecaf653904a0e774084bb5c": {
+   "text": "weiß"
+  },
+  "dd2d6bed5df5915a39b76bed7b042a7c": {
+   "text": "Kontrast der Rasterlinien"
+  },
+  "1ffd9e753c8054cc61456ac7fac1ac89": {
+   "text": "schwarz"
+  },
+  "999fd64197112c8cdff3253fcb57fa5b": {
+   "text": "Maschenweite"
+  },
+  "fff25994ee3941b225ba898fd17d186f": {
+   "text": "fein"
+  },
+  "d5563e1488f85c6785d2d0dcacc1da4f": {
+   "text": "Maschenweite des Rasters"
+  },
+  "a581cd23d91ce38a7ae02bd721a91d2f": {
+   "text": "grob"
+  },
+  "e3e76d4c9198ae55b8e49efe4250e832": {
+   "text": "Standard (%d%%)"
+  },
+  "31de1fd9efe72874b7e5da36e286b7b7": {
+   "text": "Button-Größe"
+  },
+  "30bd7ce7de206924302499f197c7a966": {
+   "text": "100%"
+  },
+  "90c599b1c29354c8d3cac24beb2c9c26": {
+   "text": "Button-Textfarbe"
+  },
+  "0a314c70fd56ebc3d5eb6f098443fd37": {
+   "text": "Keine (CSS-Datei verwenden)"
+  },
+  "68763fbe355c0ddd9d37a84409de1b24": {
+   "text": "Button-Textfarbe bei Mouseover"
+  },
+  "144755970b5bb54515b6d01a3832f3d7": {
+   "text": "Keine (wie normal)"
+  },
+  "5a14be31b16ed0176ba460cbc77fa053": {
+   "text": "Button-Hintergrund bei Mouseover"
+  },
+  "5e2f683aacb9d5f3635b3f88583dec80": {
+   "text": "Eigene …"
+  },
+  "0464d5be52d602ef4a177f1ed306036b": {
+   "text": "%s Hintergrund"
+  },
+  "dbffdf37eefba491e390a2064053752e": {
+   "text": "Ausblenden auf"
+  },
+  "bad6a5dd8c28e6b14f8e986615e3dc98": {
+   "text": "Deckkraft"
+  },
+  "a10443964156b9e87c95e74c8f9baf15": {
+   "text": "Innenabstände"
+  },
+  "d1106ccca74e98877ed6d7890c70bb2c": {
+   "text": "Eckenradius"
+  },
+  "96cd6d8420ae42df1a32a3478990f00e": {
+   "text": "Ziehe den Textblock zum Verschieben, ziehe seinen rechten Rand zum Ändern der Breite. Mobil hat eine eigene Position; ohne sie gilt die Desktop-Position."
+  },
+  "e6f2a2a1700af7cc3f5238e5e1e156eb": {
+   "text": "Slide-Vorschau"
+  },
+  "f18b2233933928c9b8cf213c86ecf295": {
+   "text": "Abdunkelung"
+  },
+  "64d28d8212b6726f6b36324fdb537615": {
+   "text": "Dunkelt das ganze Bild mit einer schwarzen Ebene ab, damit heller Text auf hellen Fotos lesbar bleibt. 0% = keine Abdunkelung, 80% = sehr dunkel."
+  },
+  "b06c50c7f248f86563d822f238b88cf6": {
+   "text": "Bildausschnitt (Rahmen ziehen)"
+  },
+  "9be87ad5ba09e95dc9eff794a9e3d212": {
+   "text": "Der orange Rahmen legt den Ausschnitt auf kleinen Bildschirmen fest. Doppelklick darauf, um wieder den Ausschnitt des weißen Rahmens zu verwenden."
+  },
+  "945d5e233cf7d6240f6b783b36a374ff": {
+   "text": "Links"
+  },
+  "4f1f6016fc9f3f2353c0cc7c67b292bd": {
+   "text": "Zentriert"
+  },
+  "92b09c7c48c520c3c55e497875da437c": {
+   "text": "Rechts"
+  },
+  "bf6bee6d96403148e9cd065820514efb": {
+   "text": "Textausrichtung"
+  },
+  "04e0385c10aefee8e4681617d2f3ef40": {
+   "text": "Überblenden"
+  },
+  "c2e43be38273b6fe2c77b6f03ca4085f": {
+   "text": "Nach oben einfahren"
+  },
+  "265eea5b45c01587fca2ac8d73cf7d91": {
+   "text": "Nach unten einfahren"
+  },
+  "e83dadea94c35e88af92f17150b187bf": {
+   "text": "Von links"
+  },
+  "ae22a7861998c993ab0cf3df980cc4ed": {
+   "text": "Von rechts"
+  },
+  "4252b72e6ebcd4d4b4c2e46a786f03d2": {
+   "text": "Zoom"
+  },
+  "3d1f92a565d3b1a61880236e33c49bf3": {
+   "text": "Timeline"
+  },
+  "199451198078814ce456d33991f5282c": {
+   "text": "Immer sichtbar"
+  },
+  "ca78816c3d6bc4b01596bc06688289f0": {
+   "text": "Erscheint nach"
+  },
+  "c035e270e4948c0d154dcfb233be6237": {
+   "text": "Sichtbar für"
+  },
+  "25fae16e724bc1bd2abbfd69e9de5b25": {
+   "text": "0 = bis zum Ende"
+  },
+  "01fcd95ea55693ef25410bc34cf088ff": {
+   "text": "Einblend-Effekt"
+  },
+  "ed0c57c78fb1a15606483851b8e338c7": {
+   "text": "Ausblend-Effekt"
+  },
+  "0cb4ff380e2ffc4c177bf6548ff1f1c0": {
+   "text": "Effektdauer"
+  },
+  "813d6992c263c7ded7a7528c33528b76": {
+   "text": "Diese Timeline zurücksetzen: erscheint sofort, bleibt sichtbar, keine Effekte"
+  },
+  "28e80a7819c6e2b7bed9b28f9782703b": {
+   "text": "Timeline zurücksetzen"
+  },
+  "f784d59ca8853c622c2a1003ee504444": {
+   "text": "Standardbild"
+  },
+  "db22cea86b11defc1585914ca21aac9d": {
+   "text": "Mobilbild (optional)"
+  },
+  "738a02abd606db1b9c48898858b126fb": {
+   "text": "Wird auf kleinen Bildschirmen anstelle des Hauptbildes angezeigt. Leer lassen, um überall das Hauptbild zu verwenden."
+  },
+  "5d526a9f627ad34d509953f30ee72e01": {
+   "text": "Mobilbild entfernen"
+  },
+  "b7d37f7d7b077d4fabee726ce1c751f9": {
+   "text": "Empfohlen: mindestens %d px breit"
+  },
+  "ef35de58bb6da8e67da6daa81314251b": {
+   "text": "Mobilbild wählen"
+  },
+  "2d064f514f12280b018e806fcf55bf8e": {
+   "text": "Empfohlen: mindestens %d px breit (für Retina-Smartphones). Muss eine echte Bilddatei sein."
+  },
+  "f2dc3eb4c005514db73efdf4ad7cdd5a": {
+   "text": "Pro Slide sind nur %d Buttons erlaubt, der Rest wurde ignoriert."
+  },
+  "baeebb76030535cf23b1730f3add0101": {
+   "text": "Eine Button-URL wurde entfernt, weil ihr Protokoll nicht erlaubt ist (erlaubt: http, https, mailto, tel)."
+  },
+  "e3cfac4ab0cbd5b2ab86010ba874ed1c": {
+   "text": "Das Mobilbild „%s“ ist keine gültige Bilddatei und wurde nicht hinzugefügt."
+  },
+  "6e7a53c7e70363b0474b14c37fb98149": {
+   "text": "Das Mobilbild „%1$s“ ist nur %2$d px breit (empfohlen: mindestens %3$d px); es kann unscharf aussehen."
+  },
+  "887adb2e88e43b0c0df3bfeff9460980": {
+   "text": "Das Mobilbild konnte nicht hinzugefügt werden (Dateilimit erreicht?)."
+  },
+  "c0f0379669de4f7f95492996f5e252a9": {
+   "text": "Text %d"
+  },
+  "e5d93a1ed2d055042647a50cdcbe1394": {
+   "text": "Button %d"
+  },
+  "161c5ccf1da03cdd5d5332ee805ba25f": {
+   "text": "Blöcke staffeln: Jeder Text und jeder Button erscheint nacheinander mit Einblenden. Der Schritt ist die Pause zwischen zwei Elementen."
+  },
+  "9c15669ba55d94ca08b6c4cfaab10a13": {
+   "text": "Button-Vorschau"
+  },
+  "04ecfa582f9eb179c719704f04067af5": {
+   "text": "Text-Vorschau"
+  },
+  "be34f05f837d8dba4134095129ee3c06": {
+   "text": "Styling"
+  },
+  "a9ded1e5ce5d75814730bb4caaf49419": {
+   "text": "Hintergrund"
+  },
+  "960b44c579bc2f6818d2daaf9e4c16f0": {
+   "text": "Normal"
+  },
+  "31bfb545b0ec11c507efafa75a53e328": {
+   "text": "Bei Mouseover"
+  },
+  "9dffbf69ffba8bc38bc4e01abf4b1675": {
+   "text": "Text"
+  },
+  "880c1273b27d27cfc82004c3a4b205c9": {
+   "text": "Form"
+  },
+  "a240fa27925a635b08dc28c9e4f9216d": {
+   "text": "Reihenfolge"
+  },
+  "87119edf4a4a18ee68d8e6194c38ba28": {
+   "text": "1 Position nach oben verschieben"
+  },
+  "2cab997ccfd6290ac740e1104a1ac66c": {
+   "text": "1 Position nach unten verschieben"
+  },
+  "bd098e09ecb942c6de3dfe61cc8fccdc": {
+   "text": "Entfernt die Timelines aller Elemente (aller Texte und Buttons) auf einmal."
+  },
+  "ec66ec3c3409c3ee88254ec3d3d9c723": {
+   "text": "Die Reihenfolge bestimmt, welches Element von Screenreadern und der Tab-Taste zuerst gelesen wird, welches bei Überlappung oben liegt und in welcher Folge „Blöcke staffeln“ die Startzeiten vergibt. Sie ändert nicht die Position auf dem Bild. Texte stehen immer vor Buttons."
+  },
+  "b269941b4b01344cf47dc248dfa367f6": {
+   "text": "%d offene Punkte in der Checkliste"
+  },
+  "4ad0f5218c7aa7febbd12f34600d27f3": {
+   "text": "In Ordnung:"
+  },
+  "e456cfd72475d12c1892c474931be6c5": {
+   "text": "Zu erledigen:"
+  },
+  "34026a8184e7decae2c01b11daa8a882": {
+   "text": "Gut zu wissen:"
+  },
+  "fc9d3df613063ee57906c461320744e2": {
+   "text": "Hinweis:"
+  },
+  "be53a0541a6d36f6ecb879fa2c584b08": {
+   "text": "Bild"
+  },
+  "0b8d92bc19b720bb1065649535463409": {
+   "text": "Übersetzungen"
+  },
+  "f1beace75c16a3780bae79101846e300": {
+   "text": "Ausgeblendete Elemente"
+  },
+  "a5d727df2ce2d168bae39c78df4b9054": {
+   "text": "Checkliste"
+  },
+  "c1a2384ee96504344d08eb39d61b82c4": {
+   "text": "Die Checkliste zeigt den Stand der letzten Speicherung."
+  },
+  "cecb96011ed70dc75223842b7865e0ad": {
+   "text": "Desktop-Seitenverhältnis"
+  },
+  "ff284495889f7d9b5870497a9ba78010": {
+   "text": "Mobil-Seitenverhältnis"
+  },
+  "206bc384e97487a72552a7927cbe10b8": {
+   "text": "Verschieben Sie die Rahmen so, dass der gewünschte Bildausschnitt für Desktop und Mobil angezeigt wird."
+  },
+  "ccac2a1ca8fda96b3ace2a290e05e747": {
+   "text": "Um einen Rahmen zu aktivieren, klicken Sie rechts auf die gewünschte Ansicht (Desktop oder Mobil). Doppelklick auf den orangen Rahmen verwendet wieder den Ausschnitt des weißen Rahmens."
+  },
+  "9c4bc2fc3dbae54c050e97311f655bd5": {
+   "text": "Bitte gewünschten Bildausschnitt auswählen"
+  },
+  "105b296a83f9c105355403f3332af50f": {
+   "text": "Pause"
+  },
+  "3f3ca4182d7702dc5ee8e5ab6c8ca93f": {
+   "text": "Ziehen Sie einen Balken, um ihn zu verschieben. Ziehen Sie seinen Anfang oder sein Ende, um die Start- oder Endzeit zu ändern."
+  },
+  "a12b33179f563ad86ab2b2aaa9da1356": {
+   "text": "Zur Vorschau"
+  },
+  "5da9951ec26012bc175b7bc5db5cfa7c": {
+   "text": "Button entfernen"
+  },
+  "712ddc363b93aa927112ced0f8ea8d98": {
+   "text": "Position zurücksetzen: setzt dieses Element auf die Standardposition und -breite zurück. In der Mobilansicht übernimmt es wieder die Desktop-Position, in der Desktop-Ansicht kehrt es an seinen Standardplatz (unter dem ersten Element) zurück."
+  },
+  "04a7271c4273a466ef53f151029b7f55": {
+   "text": "Checkliste: nichts offen"
+  },
+  "7c491b68fcdc8169f7aadfffbafaf47d": {
+   "text": "Nach oben"
+  },
+  "c15efc3b509849ceb3472e77fcfaf3cf": {
+   "text": "Alt-Text (Bildbeschreibung)"
+  },
+  "339e5b19feb9aa56d8fce7c5c7183cd7": {
+   "text": "Zum Feld springen"
+  },
+  "c49472e8705e6ac6b79040f0f0aaee8d": {
+   "text": "(normale Größe)"
+  },
+  "98b5a8723225c96162e5ea1a8263215f": {
+   "text": "Elemente dieses Slides"
+  },
+  "26632d108a780d742846542767099eba": {
+   "text": "Einstellungen dieses Elements anzeigen"
+  },
+  "5af9a8daf851bda0dde95e62e6d437c4": {
+   "text": "Zu %s wechseln"
+  },
+  "e40e5cf7707c8efd70e8c220cb692b5e": {
+   "text": "Link-Typ"
+  },
+  "fa2f94d8059f2b1a65ca85643a39f9c5": {
+   "text": "Öffnet in"
+  },
+  "019a87095e0f8fb23958f05ec8ee3ec2": {
+   "text": "Button-Stil"
+  },
+  "2bc57d2b80e7ee0388c46fa0e7c86bc9": {
+   "text": "Formatierung auf andere Sprachen übertragen"
+  },
+  "b9ecd49e85f5c3ec03959e3a165f6492": {
+   "text": "Überträgt die Formatierung der Absätze (Stil, Ausrichtung, Schrift, Größe, Effekte, Listen) auf diesen Textblock in den anderen Sprachen. Die Texte bleiben unverändert. Formatierungen einzelner Wörter werden nicht übertragen."
+  },
+  "5bb0e16e4d45654d678d03390ca1f562": {
+   "text": "Formatierung übertragen auf: %s"
+  },
+  "afa075aea97afa3a607276b4b25bb7e1": {
+   "text": "Nicht geändert (andere Anzahl Absätze oder leer): %s"
+  },
+  "983172a387f399387a731665e4dd42f2": {
+   "text": "Nichts zu übertragen: Der Text ist leer."
+  },
+  "65ac60e7740eecdce62979987dbba91f": {
+   "text": "Sprache %s: Die Breite der Boxen wird nur für diese Sprache gespeichert. Die Position bleibt in allen Sprachen gleich."
+  },
+  "200263ffb207dccb049554e561efb0f4": {
+   "text": "Standardbreiten verwenden"
+  },
+  "b651efdb98a5d6bd2b3935d0c3f4a5e2": {
+   "text": "Pflichtfeld"
+  },
+  "c4943062b634c56348c67fdebba808eb": {
+   "text": "Schriftgröße"
+  },
+  "4c0ff9700cc0ef77c92b2627bdcd1fb8": {
+   "text": "Schriftart"
+  },
+  "6f8d1b93e4aad53511c85e29ed36b3d0": {
+   "text": "(Standard)"
+  },
+  "9085b1754d35ddd005b7a2d5f3b35076": {
+   "text": "Die Vorschau kann geringfügig von der Darstellung auf der Webseite abweichen (Schriften, Framework-Styles, Pfeile, Skripte). Bitte das Ergebnis zusätzlich auf der Webseite prüfen."
+  },
+  "3ccfb9d7d4eae477fef9bee20aa753c7": {
+   "text": "Rasterlinien zum Positionieren"
+  },
+  "bf555aba7d39ecc2033e5dd91657662a": {
+   "text": "Rasterlinien zum Positionieren einblenden"
+  },
+  "847cb214126b4b36be8e093298561ba4": {
+   "text": "Innenabstand Höhe"
+  },
+  "5d9088cc55b219e057b6fca6bab0e082": {
+   "text": "Innenabstand Breite"
+  },
+  "526d688f37a86d3c3f27d0c5016eb71d": {
+   "text": "Zurücksetzen"
+  },
+  "ed70c1f9037daa41d003b8a3fc603f00": {
+   "text": "Die Größe des Buttons kann in der Slider-Vorschau eingestellt werden (Einstellungen des Buttons unterhalb der Vorschau)."
+  },
+  "a47c4f19993bfe8ff2a3529bae8c0be3": {
+   "text": "Schriftstärke"
+  },
+  "87f8a6ab85c9ced3702b4ea641ad4bb5": {
+   "text": "Mittel"
+  },
+  "ae4cf6d4061754eec7a8acb7ae8b1ab4": {
+   "text": "Halbfett"
+  },
+  "114c3050111d8b8ddd830b99ccebd246": {
+   "text": "Fett"
+  },
+  "a3b8fd5061a2e0701d6a530eecc50911": {
+   "text": "Extrafett"
+  },
+  "070554647306343cbea29ebfdd278ba8": {
+   "text": "Rahmen"
+  },
+  "c13c4742917ba29e6c3417f84f789601": {
+   "text": "Rahmenstärke"
+  },
+  "d8404c62148d50f3388a992e47f9fbcf": {
+   "text": "Rahmenfarbe"
+  },
+  "f049acd6af77d59cbf096202bf8a8ebd": {
+   "text": "Rahmen bei Hover"
+  },
+  "3f39588bb19e28051d9aedfbb170025c": {
+   "text": "Schatten"
+  },
+  "682160fc6ad12f783f70608a9b46b9b9": {
+   "text": "Weich"
+  },
+  "3656183169810334a96b91129dc9d881": {
+   "text": "Hart"
+  },
+  "92a4739642e3a73db039c16c559c812b": {
+   "text": "Rahmen und Schatten"
+  },
+  "5122c8858a0f3d9c059b5e33eda96d6b": {
+   "text": "Kein Schatten"
+  },
+  "ee5488740d9345ae7768b839dd81c608": {
+   "text": "Schattenfarbe"
+  },
+  "224c6c843deec476f11177eebdf4c4ee": {
+   "text": "Schwarz (Standard)"
+  },
+  "5037ce2e4270d193a806171d10c06c8f": {
+   "text": "Deckkraft des Schattens"
+  },
+  "fc23ffe3bc715a46cc8b63071ded5fda": {
+   "text": "Symbolgröße"
+  },
+  "4fd796c7a559b7aa3a5d8a1d2c15fc71": {
+   "text": "Symbolabstand"
+  },
+  "a4633e44ae0e7ceaba22280c7ef4a763": {
+   "text": "Hover-Übergang"
+  },
+  "761e4c6a853c2486a01ecf1117963916": {
+   "text": "Endfarbe des Farbverlaufs"
+  },
+  "999579f8c7a1cbc6a26dc09da42888b7": {
+   "text": "Keine (einfarbig)"
+  },
+  "54c19ce1c1edf770c47bb515c7de3668": {
+   "text": "Winkel des Farbverlaufs"
+  },
+  "54639c24130a53f93b08c5fb0d04e995": {
+   "text": "Position des Icons"
+  },
+  "8029cb0905a78aeb740a432d03b7d617": {
+   "text": "Linienstärke des Icons"
+  },
+  "534b7c706186028f1b4f51344bbca176": {
+   "text": "Icon-Farbe"
+  },
+  "e294b76d7c462549925e0cd36943ca76": {
+   "text": "Keine (wie Text)"
+  },
+  "137bd7f8e1b1dd543074c951f931fb1b": {
+   "text": "Icon beim Darüberfahren"
+  },
+  "425ebc184f699046fd6c05d975c8e434": {
+   "text": "Kein Icon gefunden"
+  },
+  "97743f08598c1c04cbe9bf7ae67c9d05": {
+   "text": "Nicht jede Schrift unterstützt alle Schriftstärken. Stärken, die die Schrift nicht hat, sind abgeblendet und nicht auswählbar."
+  },
+  "f15c1cae7882448b3fb0404682e17e61": {
+   "text": "Inhalt"
+  },
+  "97e7c9a7d06eac006a28bf05467fcc8b": {
+   "text": "Link"
+  },
+  "a1c58e94227389415de133efdf78ea6e": {
+   "text": "Darstellung"
+  },
+  "b3ddb6c61f270405c4aa81aa8c70f4b7": {
+   "text": "Schnellpositionierung"
+  },
+  "a4d0d101d6a34bf80ffeee601c3ff84a": {
+   "text": "Oben links"
+  },
+  "789c08a909df5bbce27eed76f742199c": {
+   "text": "Oben Mitte"
+  },
+  "d3708546a929dfcf66eaeaba794486eb": {
+   "text": "Oben rechts"
+  },
+  "9999381627e272d9857dc9cf4c9ae3ce": {
+   "text": "Mitte links"
+  },
+  "be1d3b86cb2ee3b2af1f60e0f72c30fd": {
+   "text": "Mitte rechts"
+  },
+  "b67554192c50f4f6a4c1bd4797f6c3f8": {
+   "text": "Unten links"
+  },
+  "681a97e6385f5af231ce65c273e73f76": {
+   "text": "Unten Mitte"
+  },
+  "5968e3c37145f57587afcba727d2b120": {
+   "text": "Unten rechts"
+  },
+  "52f5e0bc3859bc5f5e25130b6c7e8881": {
+   "text": "Position"
+  },
+  "d6b6b668dbca9d4fe774bb654226ebe3": {
+   "text": "Animation"
+  },
+  "e78e14c5f18f793bdcd4726766f0fa44": {
+   "text": "Fixieren"
+  },
+  "5493cfecbd64227680ceeef57f746647": {
+   "text": "Vorschau im Blick behalten: Beim Scrollen durch die Einstellungen bleibt die Vorschau oben am Bildschirm stehen, sodass du jede Änderung sofort siehst."
+  },
+  "995d1147cee86d723a0692cd576f86b4": {
+   "text": "Wähle in der Vorschau einen Text oder Button aus, um festzulegen, wann er erscheint und verschwindet."
+  },
+  "eb0f8a43c4801189943c192fda5a484b": {
+   "text": "Timeline von %s"
+  },
+  "d47953e0852f59c9e909a3b659bb1a9f": {
+   "text": "keine Stylesheets gefunden"
+  },
+  "de9fdfbb2c38d343a48a1af3ec80ac93": {
+   "text": "Keine (Textfarbe)"
+  },
+  "f1694c0a7d186ba4c72ca66b60ca754f": {
+   "text": "Rahmenart"
+  },
+  "175457d42cbc8ba94a0da84b14d0ed82": {
+   "text": "Durchgehende Linie"
+  },
+  "eb656e41b6da91494775ecf47a51da91": {
+   "text": "Gestrichelt"
+  },
+  "90c09393a4c0970bc9a6703ad527781c": {
+   "text": "Gepunktet"
+  },
+  "e396351e98b9e312710402a664b1099a": {
+   "text": "Doppelte Linie"
+  },
+  "f63e40b306612acbb8e2adb699a310a7": {
+   "text": "Icon über dem Text"
+  },
+  "c13e2316f2ff37f042f318bde62a56e4": {
+   "text": "Icon unter dem Text"
+  },
+  "7072d308629dc5ce0015a0e315e9d242": {
+   "text": "Icon links neben dem Text"
+  },
+  "4eec6764d8d2c8bb7b9a8d622661e54b": {
+   "text": "Icon rechts neben dem Text"
+  },
+  "21e6fba0bad89b1b91b71c52545e6fc6": {
+   "text": "Textschatten"
+  },
+  "e7406985a3be95785f2e2c6536f42d72": {
+   "text": "Kein Textschatten"
+  },
+  "c9f6000fbc29f86cd61da83afad26a99": {
+   "text": "Heller Rand"
+  },
+  "606b51cc1c9d0b4af394419a22f2ff1f": {
+   "text": "Kontur"
+  },
+  "8b52de510bc5497ac43abfe566be48ab": {
+   "text": "Unschärfe"
+  },
+  "0413e3bc3127c506f5f6c8f680975ffa": {
+   "text": "Horizontaler Versatz"
+  },
+  "b676d9ef1b635e21545dd74993ff50b6": {
+   "text": "Vertikaler Versatz"
+  },
+  "5b85afcd079c97e8595c2fc5ed9c0a8f": {
+   "text": "Farbe der Vorlage"
+  },
+  "29d8edd5e532314faa0fc42cb53e5eb3": {
+   "text": "Text-Effekte"
+  },
+  "649bf52901120d42c2d07f0fdf8f130b": {
+   "text": "Ein eigenes Bild (z. B. ein Logo) neben oder über dem Text. Es ersetzt das Icon. Jede Sprache kann eine eigene Datei haben; ohne eigene Datei wird die der Standardsprache verwendet."
+  },
+  "f4701af4852c350444ecdca3fe3ecfc5": {
+   "text": "Bild entfernen"
+  },
+  "5a31ca938eff79f9dd79786b57b19173": {
+   "text": "Bild wählen"
+  },
+  "17109defd5a2edf38fbcb742c36aa7b9": {
+   "text": "Alternativtext (beschreibt das Bild, auch für Screenreader)"
+  },
+  "9b93b45649ec5961b8cc84e905964683": {
+   "text": "Bildposition"
+  },
+  "49f6f87eb9413b2b86eb82f4cd71981e": {
+   "text": "Bild über dem Text"
+  },
+  "1f1072ed9526f11f8682f4fea0b8357f": {
+   "text": "Bild unter dem Text"
+  },
+  "477207501c2461392533cd3b910d2ed0": {
+   "text": "Bild links neben dem Text"
+  },
+  "12bb8e2a677e950fdfc92ef75b139e31": {
+   "text": "Bild rechts neben dem Text"
+  },
+  "6fed80a8c8ded2f5e14a687e4a443abc": {
+   "text": "Bildbreite"
+  },
+  "82b843b3b8425cc75d53f98f7a75d1a8": {
+   "text": "Bildabstand"
+  },
+  "801079db4f9e0a536ddfce3b1145d071": {
+   "text": "Das Bild \"%s\" ist keine gültige Bilddatei und wurde nicht hinzugefügt."
+  },
+  "1ad22af8243f1d85e19be505146ff738": {
+   "text": "Das Bild konnte nicht hinzugefügt werden (Dateilimit erreicht?)."
+  },
+  "fff0d600f8a0b5e19e88bfb821dd1157": {
+   "text": "Bilder"
+  },
+  "82822fc45c633a738a005ed9e0d2640b": {
+   "text": "Bild hinzufügen"
+  },
+  "e1439766d9e1ae3c06df6164719f0858": {
+   "text": "Bild %d"
+  },
+  "739236a760793ca2eeab3df2ca2f16a4": {
+   "text": "Eigene Bilder (z. B. Logos). Jedes Bild ist ein eigenes Element: in der Vorschau verschieben, am Rand ziehen für die Größe. Jede Sprache kann eine eigene Datei haben; ohne eigene Datei wird die der Standardsprache verwendet."
+  },
+  "e008c8973cf8014409ccf510303cfd92": {
+   "text": "Mobil-Einstellungen"
+  },
+  "aae2bcc40829b2e93c93d13050723cfb": {
+   "text": "Diese Einstellungen gelten für Desktop und Mobil. Zum Ändern in die Desktop-Ansicht wechseln."
+  },
+  "f02bad45580d9360a3b386ddc84f3d7e": {
+   "text": "Dieses Element ist in dieser Ansicht ausgeblendet, deshalb gibt es hier keine weiteren Einstellungen."
+  },
+  "9f25d3065a0a2d1c107d1b37d7736417": {
+   "text": "Das Styling öffnest du über das Zahnrad am Element in der Vorschau (Aussehen)."
+  },
+  "8957b8a4d2d2d8f7e4c5f7a4c365255f": {
+   "text": "Texte"
+  },
+  "69ee1afc9b3d02e53d9f733c1993b568": {
+   "text": "Hintergrundbild"
+  },
+  "495bc3ee1e44cfd8ea290d068ce693dd": {
+   "text": "Sliderbild"
+  },
+  "a52fce78b8f3903d4789878f2635a977": {
+   "text": "Positionierung"
+  },
+  "c7188f99080e956a1f8637ebb0368ca3": {
+   "text": "Das Styling öffnest du über das Zahnrad am Element in der Vorschau (Styling)."
+  },
+  "1729a56cfc89021478498fe0c89a843a": {
+   "text": "Sichtbarkeit"
+  },
+  "76218808f81b77652b34585b7fdec7ba": {
+   "text": "Animation abschalten"
+  },
+  "e7cf00abf37de61e1619f7175563210f": {
+   "text": "Unterhalb einer Bildschirmbreite von 767px kann die Animation abgeschaltet werden, um Akku zu sparen und Ruckeln auf schwächeren Geräten zu vermeiden."
+  },
+  "411b6256b6456438c77fb8b92333a943": {
+   "text": "Alle Animationen in der Mobilansicht abschalten"
+  },
+  "e6dd4eb89018863648b0399d88b65c6b": {
+   "text": "Du kannst die Animation auch für ein einzelnes Element abschalten: Öffne in der Mobilansicht dessen Einstellungen (Zahnrad) und wähle „Animation“. Dieser Punkt wird nur angezeigt, wenn das Element eine Animation hat."
+  },
+  "f03ab16cd58372c77ba45a3d9a5a1cb9": {
+   "text": "Entwurf"
+  },
+  "57481d121b6c00c7775b043d446b1353": {
+   "text": "Wird auf der Webseite nicht angezeigt. Die Einstellungen bleiben ausgeblendet, bis du den Slide veröffentlichst."
+  },
+  "cce2f465ed6377fed067c74a5e09bd65": {
+   "text": "Verwendet das Bild der Standardsprache."
+  },
+  "2abe6de8c954f9a162a7ab245e70193e": {
+   "text": "Eigenes Bild für diese Sprache wählen"
+  },
+  "8163c8f6223d477b9784d9eedb32d555": {
+   "text": "Position und Größe sind in allen Sprachen gleich. Bilder anderer Sprachen sollten dasselbe Seitenverhältnis haben."
+  },
+  "de2a2d542dca95ae19064d3f42e5aad7": {
+   "text": "Position und Größe können nicht für eine einzelne Sprache geändert werden: Sie sind in allen Sprachen gleich. Bilder anderer Sprachen sollten dasselbe Seitenverhältnis haben."
+  },
+  "f1a42bd417390fc63b030a519624607a": {
+   "text": "Drehung"
+  },
+  "45f4ce6c3306644b1efe333f4f8d6929": {
+   "text": "Winkel"
+  },
+  "84dc8d18206ff1a03626651b7cb442ac": {
+   "text": "Die Ecken eines gedrehten Bildes können an die Pfeile oder die Pagination reichen. Es wird nichts automatisch korrigiert: Die Vorschau zeigt die Position so, wie sie auf der Webseite sein wird. Prüfe sie mit Blick auf die Pfeile und die Pagination."
+  },
+  "dedd1fec71fd270a78c711f5eeb220de": {
+   "text": "Informationen zum Website-CSS"
+  },
+  "76149ae8b3961403ffa5f88e6a09be18": {
+   "text": "Für die Vorschau wurden %1$s CSS-Datei(en) und %2$s Inline-Style-Block/Blöcke von der Webseite geladen (%3$s)."
+  },
+  "637396edd6dcd715e1ea7d1c699f1b9a": {
+   "text": "Für die Vorschau konnte das CSS der Webseite nicht geladen werden (%s)."
+  },
+  "359b71e88f40029251366609358a302f": {
+   "text": "Ebene"
+  },
+  "320e7e7b1c6a1b375081512812f9b27c": {
+   "text": "Ebene %1$s von %2$s (1 = ganz hinten)"
+  },
+  "8393f6571be0f56b820059d144c5e84f": {
+   "text": "Ganz nach vorne"
+  },
+  "bd3904aa290ec93f623407328a124614": {
+   "text": "Eine Ebene nach vorne"
+  },
+  "0520f29cc725f9ce87be529f5f3a5514": {
+   "text": "Eine Ebene zurück"
+  },
+  "845ddb6109ecdd6ce4bc9c131d986273": {
+   "text": "Ganz nach hinten"
+  },
+  "09c839ed0245d94f1309e94b9c694c3f": {
+   "text": "Überlappende Elemente werden in dieser Reihenfolge gezeichnet: Je höher die Ebene, desto weiter vorne liegt das Element."
+  },
+  "87bfda183c4f851a101e97bbb1bbace7": {
+   "text": "Ebenen"
+  },
+  "527a838ed5f4d8453ab9d29be15fd6b6": {
+   "text": "Oben = vorne. Eintrag ziehen ändert die Reihenfolge, Klick wählt das Element aus."
+  },
+  "023de0f62c22f6f6f6ecced21510e91e": {
+   "text": "Wähle ein Element in der Vorschau oder in der Ebenen-Liste, um seine Einstellungen zu sehen."
+  },
+  "f4f70727dc34561dfde1a3c529b6205c": {
+   "text": "Einstellungen"
+  },
+  "0b18dc7f1d030824ce425db1b2eca583": {
+   "text": "Oben = vorne. Eintrag ziehen ändert die Reihenfolge, Klick wählt das Element aus, Doppelklick öffnet die Einstellungen."
+  },
+  "8f67973007158337346584551b093be8": {
+   "text": "Icons"
+  },
+  "a3b56453c4c30e58f2b2fd77a3a16b8e": {
+   "text": "Icon %d"
+  },
+  "c742c2b2ed01c0f1e79d77c9eeebbfd3": {
+   "text": "Icon hinzufügen"
+  },
+  "aa794767691b32a35d6a9cd88b4a9ec2": {
+   "text": "Dieses Icon entfernen"
+  },
+  "cb5feb1b7314637725a2e73bdc9f7295": {
+   "text": "Farbe"
+  },
+  "eafca0a61f797a061d6f2914ecd6b602": {
+   "text": "Textfarbe verwenden"
+  },
+  "4c4b3a95447ec509d521774c4f450fe5": {
+   "text": "Linienstärke"
+  },
+  "5ad5886dafcf99bca0c03aab7f6968ad": {
+   "text": "Link (optional)"
+  },
+  "e124f0a8a383171357b9614a45349fb5": {
+   "text": "In neuem Fenster öffnen"
+  },
+  "a5a431218ede5c6e3d094f42fb7c4456": {
+   "text": "Alternativtext (optional)"
+  },
+  "f5621297c36749cc4448799afe77f1a8": {
+   "text": "Wird von Screenreadern vorgelesen. Ohne Text ist das Icon nur Dekoration."
+  },
+  "6bd38f87f49b71003782f3b339ac11b2": {
+   "text": "Jedes Icon ist ein eigenes Element auf dem Slide: Position, Größe (Breite seiner Box), Drehung, Animation und Ebene stellst du in der Vorschau ein."
+  },
+  "95a12eef0e81c742af1ec3a1a5a6ff9b": {
+   "text": "Ein Icon-Link wurde entfernt, weil sein Protokoll nicht erlaubt ist (erlaubt: http, https, mailto, tel)."
+  },
+  "5f111ae4c490902059da2004cbc8b424": {
+   "text": "Textfarbe"
+  },
+  "a877d2a62f158732cd4899cb36d1c45f": {
+   "text": "Linienstärke des Icons"
+  },
+  "ec3abad8e6b007ee8469a5a6d14cde55": {
+   "text": "Icon-Auswahl"
+  },
+  "507066879da595527745c25dac9d083f": {
+   "text": "Optionaler Link"
+  },
+  "5b34bb1628a5a249220784559eeae77d": {
+   "text": "Die Seite wurde nicht gespeichert: Dieses Formular hat %1$d Felder, PHP akzeptiert aber nur %2$d (max_input_vars). Felder über dem Limit gingen verloren. Bitte max_input_vars in der php.ini erhöhen (z. B. auf 5000) und den Webserver neu starten, oder Slides bzw. Elemente entfernen."
+  },
+  "5579726f3f99842c8bd6aa672b0ba1df": {
+   "text": "Pille"
+  },
+  "119518c2134c46108179369f0ce81fa2": {
+   "text": "Ellipse"
+  },
+  "30954d90085f6eaaf5817917fc5fecb3": {
+   "text": "Kreis"
+  },
+  "c04901e66900f7c63d5515f3b67f72c7": {
+   "text": "Sprechblase links"
+  },
+  "da82e6ccc5109f482dd28a7b56c023d1": {
+   "text": "Sprechblase rechts"
+  },
+  "b183f9bfee5fe86d95e85be7cee0b1be": {
+   "text": "Stern (5 Zacken)"
+  },
+  "e88a87d61842d147d628ec839cf4f5a8": {
+   "text": "Stern (6 Zacken)"
+  },
+  "f4a6ceffc0054a855f31f42083328df9": {
+   "text": "Herz"
+  },
+  "8f7671185d590914ac21c7511767b699": {
+   "text": "Raute"
+  },
+  "125e13c182697c5a282e4de6d7999eb0": {
+   "text": "Sechseck"
+  },
+  "5e5500cb2b82eb72d550de644bd1b64b": {
+   "text": "Dreieck"
+  },
+  "e5af0f1b6ece5fe2b8f0fbae54cf4b62": {
+   "text": "Zacken-Badge"
+  },
+  "6ff29916f99fff9d2494d28e721ae77e": {
+   "text": "Banner"
+  },
+  "d359c6df99b25183d81f7d728b71de0e": {
+   "text": "Form"
+  },
+  "f63fd0dadeac6aeca597ec5acc7c0587": {
+   "text": "Keine Form (Box)"
+  },
+  "b93af87d23f3d5f28c6934c1cd2cc688": {
+   "text": "In dieser Form ist der Text immer zentriert."
+  },
+  "200846a03d5e8a0d3bcff0e7f42d897c": {
+   "text": "Button-Größe (Desktop)"
+  },
+  "0b21654e000bfd7b5c1573662391283d": {
+   "text": "Button-Größe (Mobil)"
+  },
+  "85e3b786c8a9eddeace20b92da69e115": {
+   "text": "Wie Desktop"
+  },
+  "860ab490d51de06df809b0b1fe81089b": {
+   "text": "Die Mobil-Ansicht übernimmt wieder die Button-Größe vom Desktop"
+  },
+  "b2b65642717c92c5066fb13356157e1f": {
+   "text": "Volle Breite (Mobil-Ansicht)"
+  },
+  "820a057e8ce053de4e5abf3c71b2b315": {
+   "text": "Button-Höhe"
+  },
+  "3ccabec5f48f8be26b4e0cd813a419df": {
+   "text": "Links: flacher, rechts: höher"
+  },
+  "022eb310e1745a3c680dbdfd01ff45d3": {
+   "text": "Das Element füllt in der Mobilansicht die gesamte Breite seines Bereichs"
+  },
+  "b42f7a6d7614dcb6f8a623d5e4336d5f": {
+   "text": "Die gestreiften Bereiche am Rand sind gesperrt: der Platz für die Pfeile links und rechts, für die Pagination unten und ein schmaler Rand oben. Elemente können dort nicht platziert werden, damit sich nichts überlagert, wenn die Pfeile oder die Pagination eingeschaltet werden (auch wenn sie ausgeschaltet oder auf kleinen Bildschirmen ausgeblendet sind)."
+  },
+  "573643dd23b5706f427d02e5989b4792": {
+   "text": "Button-Beschriftung (Mobilansicht)"
+  },
+  "fd74dc3f3ee39af0effb1bf79af78128": {
+   "text": "Leer = Beschriftung der Desktopansicht"
+  },
+  "355dd8edaad0f45a836a902407e7efbb": {
+   "text": "Dieses Feld kannst du verwenden, wenn der Button-Text für die Mobilansicht zu lang ist. Bleibt es leer, wird der Text der Desktopansicht verwendet."
+  },
+  "87b7760f14fbff78d8819291f36ab9a0": {
+   "text": "Button"
+  },
+  "32954654ac8fe66a1d09be19001de2d4": {
+   "text": "Breite"
+  },
+  "5a344f25c9e4d623e315cf67af761058": {
+   "text": "Klicke auf ein Feld, um das Element an diese Stelle des Banners zu setzen."
+  },
+  "9a71c59daaecb4063f1d450d633d7f68": {
+   "text": "Auf kleinen Bildschirmen füllt das Element die ganze Breite des freien Bereichs aus."
+  },
+  "fcedac062e8d29095ed82ba2489ed1dd": {
+   "text": "Macht den Button mit voller Breite flacher (links) oder höher (rechts)."
+  },
+  "775db4e405a347df662093dcce0471cc": {
+   "text": "Ändert die Textgröße nur auf kleinen Bildschirmen."
+  },
+  "8a268178e1356a299f16c0e09e9911bc": {
+   "text": "Abstand zwischen den Zeilen auf kleinen Bildschirmen. Auto behält den normalen Wert."
+  },
+  "bf8f467cf8828604c644075533845606": {
+   "text": "Abstand zwischen den Buchstaben auf kleinen Bildschirmen. Auto behält den normalen Wert."
+  },
+  "a48eef6c8aae6648f1a15d3b9252e952": {
+   "text": "Rasterlinien"
+  },
+  "e65bc6a430c5b7a68d70a2f790f7472d": {
+   "text": "Slide (Hintergrund)"
+  },
+  "2eaef01ab3665a20ab93d04b0a5c8f46": {
+   "text": "Oder bearbeite die Einstellungen des ganzen Slides, z. B. Overlay und Bildausschnitt:"
+  },
+  "80c999eb7a13639dc1d47dc2babc25bb": {
+   "text": "Slide-Einstellungen öffnen"
+  },
+  "76a4b690de1858037f53c21ef33ffddc": {
+   "text": "Um ein Element zu verschieben, fahre mit der Maus darauf und ziehe es mit gedrückter linker Maustaste. Mobil hat eine eigene Position; ohne sie gilt die Desktop-Position."
+  },
+  "e39a9fc77f34ae959d165e2d40ca301e": {
+   "text": "Weitere Einstellungen für dieses Element, z. B. Styling, Position und Animation, nimmst du oben in der Vorschau vor: Klicke dort auf das Element, um seine Einstellungen zu sehen."
+  },
+  "4c6bd1e93bd451dbdc1cad7dd676c28d": {
+   "text": "In den Slide-Einstellungen kannst du das Hintergrundbild mit einem Overlay abdunkeln und die Bildausschnitte für die Desktop- und die Mobilansicht festlegen."
+  },
+  "077cc037fa65732186f7d4c3d21d2eb8": {
+   "text": "Um weitere hinzuzufügen, speichere zuerst die Seite."
+  },
+  "7628b6ebf3343739add56f03c85f1326": {
+   "text": "Slide wird geladen…"
+  },
+  "7f8aab60bc0490313f6f065a413e8f85": {
+   "text": "%d Hinweise in der Checkliste"
+  },
+  "1345983548204e715cd43c54c5f0889c": {
+   "text": "Standard-Icons"
+  },
+  "6b36d0e09ef72107734f66cbb958e541": {
+   "text": "Icons suchen (z. B. mail, shopping-cart)"
+  },
+  "13cbea3ad6838822d6100b7f15ee526c": {
+   "text": "Bild ersetzen"
+  },
+  "cf3c57a2307d52ad798a51bb6efdf7a1": {
+   "text": "Neue Bilddatei auswählen. Sie ersetzt dieses Bild beim Speichern; Dateiname und alle Einstellungen des Slides bleiben erhalten."
+  },
+  "5685ea17977f9f0d5493933cc6767f90": {
+   "text": "Das Bild „%s“ ist keine gültige Bilddatei und wurde nicht ersetzt."
+  },
+  "d077c097b564c9378edbdf07f8b873a0": {
+   "text": "Das neue Bild muss denselben Dateityp wie das alte haben (.%1$s statt .%2$s). Das Bild „%3$s“ wurde nicht ersetzt."
+  },
+  "f3b41f0a77389d02462e90c99543874c": {
+   "text": "Das Bild „%s“ konnte nicht ersetzt werden."
+  },
+  "4ea38c38782650fa54f8245e394aa065": {
+   "text": "Das Bild „%s“ wurde ersetzt."
+  },
+  "7010f11cf842c143e2306bee9ffcff3f": {
+   "text": "Neue Bilddatei in diesen Bereich ziehen, um das Bild zu ersetzen, oder eine Datei mit dem Button auswählen."
+  },
+  "722cd173f784c9e636e08e2c7496457b": {
+   "text": "Neues Mobilbild in diesen Bereich ziehen oder eine Datei mit dem Button auswählen."
+  },
+  "e6ecae754330fcdb339095b607047533": {
+   "text": "Alt-Text des Mobilbilds (Bildbeschreibung)"
+  },
+  "d46c1cb71e76c3f88999292827a46339": {
+   "text": "Wird auf kleinen Bildschirmen von Screenreadern vorgelesen. Leer lassen, um die Beschreibung des Hauptbilds zu verwenden."
+  },
+  "75d4062b4b647d0d89affaf8620d46b9": {
+   "text": "Icon-Animation beim Hover"
+  },
+  "4bf4a4be4aae52c02542525ecf593a57": {
+   "text": "Keine Animation"
+  },
+  "9e8d8fd33624c03fa993e4c609c55597": {
+   "text": "Drehen (eine Umdrehung)"
+  },
+  "a0f2efff265eb7b2fa013b44d5e6ebbb": {
+   "text": "Rotieren (endlos)"
+  },
+  "8c9660e13feab2278a3b528bb4dd8f24": {
+   "text": "Vergrößern"
+  },
+  "ec8374db32bacb4cd9760199ec42819e": {
+   "text": "Pulsieren"
+  },
+  "eb9a56428f85bbdfd3846322baaffe6e": {
+   "text": "Hüpfen"
+  },
+  "968818e489bac02c58d8b0e5a348a229": {
+   "text": "Schütteln"
+  },
+  "37275a47275ae6280cc055c9033f665a": {
+   "text": "Wackeln"
+  },
+  "9ffbd422925a6839ee820ddbc59278c5": {
+   "text": "Umklappen"
+  },
+  "c95fddcbb805d7f4126a97ac538d6dd7": {
+   "text": "Animationsdauer"
+  },
+  "d77bf783e99c3f20b2f87417adab9746": {
+   "text": "Icon-Schatten"
+  },
+  "96d4c7fedaf7b354c8baea21995bbe8d": {
+   "text": "Kein Icon-Schatten"
+  },
+  "f5c04336e65a6cb636caebde7e664d55": {
+   "text": "Dauer des Farbwechsels"
+  },
+  "f3e9728876ca403452ffefc26bd6e991": {
+   "text": "Wie schnell Hintergrund, Textfarbe, Rahmen, Schatten und Icon-Farbe wechseln, wenn die Maus über dem Button ist. Die Animation des Icons hat im Bereich Icon eine eigene Dauer."
+  },
+  "ba487987709f4decf0af8338da8041e4": {
+   "text": "Dauer eines Animationsdurchlaufs"
+  },
+  "42c49772c5d81d29f957195230346a92": {
+   "text": "Zeit für eine Drehung, einen Puls oder ein Schütteln der Icon-Animation. Der Farbwechsel beim Hover wird im Bereich „Hover-Übergang“ eingestellt."
+  },
+  "d3a52f52dd5c9bcbd0e496479028aa50": {
+   "text": "Dieser Button hat eine eigene CSS-Klasse. Sein Aussehen kommt nur von dieser Klasse, deshalb sind die Styling-Einstellungen ausgeblendet. Entfernen Sie die Klasse, um sie wieder anzuzeigen."
+  },
+  "28d1e832831746a8579d7f211c7f3a8d": {
+   "text": "Zu den Einstellungen dieses Elements"
+  },
+  "b2fc8a02a19f9dc43589d3b3ff5ff8f0": {
+   "text": "Zum Inhalt dieses Elements"
+  },
+  "5fff86648fd3ff87c3603c87e51aa0f1": {
+   "text": "Nach unten zu den Feldern mit dem Inhalt dieses Elements scrollen"
+  },
+  "50848e44ac0014c99c0780cca9e31584": {
+   "text": "Nach oben zur Vorschau scrollen und die Einstellungen dieses Elements öffnen"
+  },
+  "8ff51d44e8fcf7a7b0c5bdf4e734a17e": {
+   "text": "Zusätzliche CSS-Klasse(n) für dieses Icon, durch Leerzeichen getrennt"
+  },
+  "1e3e39400ca00aa41eff2a01571d43a4": {
+   "text": "Mit einer CSS-Klasse kommt das Aussehen des Icons nur von dieser Klasse: Styling und Drehung neben der Vorschau werden ausgeblendet."
+  },
+  "178242418dedf0176643f4cbeb193402": {
+   "text": "Zusätzliche CSS-Klasse(n) für dieses Bild, durch Leerzeichen getrennt"
+  },
+  "877405856805fe79cc0cb230e4f97802": {
+   "text": "Mit einer CSS-Klasse kommt das Aussehen des Bildes nur von dieser Klasse: Styling und Drehung neben der Vorschau werden ausgeblendet."
+  },
+  "39bd0607e71564c679f1ac12fce0fd45": {
+   "text": "Laden Sie zuerst in der Standardsprache ein Bild hoch. Erst danach können Bilder für die anderen Sprachen hinzugefügt werden."
+  },
+  "0028bc6ae0013795c3f7a5639dd0716f": {
+   "text": "Zusätzliche CSS-Klasse(n) für diesen Textblock, durch Leerzeichen getrennt"
+  },
+  "88dda9cc19e24e416638f595baf78912": {
+   "text": "Mit einer CSS-Klasse kommt das Aussehen des Textblocks nur von dieser Klasse: Hintergrund, Form, Rahmen, Schatten und Texteffekte neben der Vorschau werden ausgeblendet."
+  },
+  "a931de1ecb5932cd31d0ae1a26969070": {
+   "text": "Dieser Textblock hat eine eigene CSS-Klasse. Sein Aussehen kommt nur von dieser Klasse, deshalb sind die Styling-Einstellungen ausgeblendet. Entfernen Sie die Klasse, um sie wieder anzuzeigen."
+  },
+  "df45164cb45de8317c17d822e6ed4135": {
+   "text": "Schreiben Sie zuerst den Text in der Standardsprache. Danach können Sie ihn für die anderen Sprachen übersetzen."
+  },
+  "d5b274ca3ed7c00b0ccdad8e17756ebb": {
+   "text": "Zeichenabstand des markierten Textes"
+  },
+  "3cb0215f9c9e87b72c662df903228844": {
+   "text": "Zeilenabstand der markierten Absätze"
+  },
+  "8caac44547784619a3d19d7c850fcae5": {
+   "text": "Zeilenabstand"
+  },
+  "78d69c3e5d462a8f6f17fb2467e65d6b": {
+   "text": "Zeichenabstand"
+  },
+  "c326306577ac575b0e947c9eeab7643d": {
+   "text": "Hintergrundfarbe des Textes"
+  },
+  "f49277437f9473b2ae804158be130539": {
+   "text": "Hintergrundfarbe der Box"
+  },
+  "6f7956741d5d673ff0c8eacc8d8c961c": {
+   "text": "Transparenz"
+  },
+  "dd38af8e9cb0f4f97b633c8f26ca14b2": {
+   "text": "Größe des gesamten Elements"
+  },
+  "c28a4f6a78b7cd8b9bc174846f836bbf": {
+   "text": "Größe des gesamten Elements nur auf kleinen Bildschirmen. 100 % = wie am Desktop."
+  },
+  "7dce1cb8995b9f8d33cdb2c6af3bfcde": {
+   "text": "Textumbruch festlegen: Ziehen verschiebt, wo der Text in die nächste Zeile umbricht. Die Schriftgröße bleibt gleich. Zeilenumbrüche, die im Editor gesetzt wurden, bleiben immer erhalten."
+  },
+  "012656bceaff9f171165452d33d32932": {
+   "text": "Einstellungen dieses Elements für die aktuelle Ansicht (Desktop oder Mobil): Klicken, um das Menü zu öffnen."
+  },
+  "3923067f4ce9be3fa5f505420591ee38": {
+   "text": "Icon löschen"
+  },
+  "ce9291906a4c3b042650b70d7f3b152e": {
+   "text": "Rechteck"
+  },
+  "b6c2aaf611d79da3044a3f6f5075c67c": {
+   "text": "Leicht abgerundete Ecken"
+  },
+  "1769c86d1bd61f3f26ece75d3713b82f": {
+   "text": "Stark abgerundete Ecken"
+  },
+  "71bb7da66c251f380b94aeb1a5457572": {
+   "text": "Chevron (Pfeil nach rechts)"
+  },
+  "e7536a5568ebd4d760ba8fcf042982df": {
+   "text": "Notched, Einkerbung links"
+  },
+  "7e583129af96b71b6a05ca36a60f758e": {
+   "text": "Diese Formen haben keinen Rahmen."
+  },
+  "7178b305b2408b8a37c3b694ccd75062": {
+   "text": "Notched, Einkerbung auf beiden Seiten"
+  },
+  "3b818dc829b83c1a4cdbce68743a1900": {
+   "text": "Icon-Hintergrund"
+  },
+  "7291417479be88cf7dc61910d3bfae0e": {
+   "text": "Kein Hintergrund"
+  },
+  "ceb46ca115d05c51aa5a16a8867c3304": {
+   "text": "Quadrat"
+  },
+  "de356308479a18db4c9208c83497665d": {
+   "text": "Abgerundetes Quadrat"
+  },
+  "afc512e7bfcbbfd9dc27987f92de41e0": {
+   "text": "Abstand Icon zum Rand der Form"
+  },
+  "368d9ac76af05f714092bc808a426bfc": {
+   "text": "Hintergrundfarbe"
+  },
+  "191c371113958d4e2791fe0b80ed6772": {
+   "text": "Squircle"
+  },
+  "c3b5e1f7de11d645fb1da6c5415b1fa5": {
+   "text": "Blatt"
+  },
+  "767ecc9fdee8b10131c5d65a9ae22f62": {
+   "text": "Das ist die Form des Hintergrunds hinter dem Icon. Die Farbe des Hintergrunds stellst du im Bereich Hintergrund ein."
+  },
+  "994325b2b213b461fe7244fc3a2109fb": {
+   "text": "Vorgegebene Größe"
+  },
+  "84658b573268eaa40642ed13823bf22e": {
+   "text": "Eigener Wert (mit dem Regler)"
+  },
+  "09689da915cb716bd986c1fadc00c66d": {
+   "text": "Sehr klein"
+  },
+  "2660064e68655415da2628c2ae2f7592": {
+   "text": "Klein"
+  },
+  "3a69b34ce86dacb205936a8094f6c743": {
+   "text": "Groß"
+  },
+  "4fa6a6be88543afbc170c74fc18b4778": {
+   "text": "Sehr groß"
+  },
+  "c350de056ebda2e5c3fd1dfe26cbd935": {
+   "text": "Setzt den Zoom des ganzen Buttons auf eine feste Stufe. Auf kleinen Bildschirmen wird automatisch ein kleinerer Wert verwendet (in den Mobil-Einstellungen änderbar)."
+  },
+  "b82340003ba1348d013a7ea839885ce2": {
+   "text": "Zeichnet eine dünne gestrichelte Linie um Buttons und Textblöcke ohne sichtbaren Hintergrund oder Rahmen, damit man sieht, wo sie enden. Wenn ausgeschaltet, werden auch die gestrichelten Rahmen der Elemente ausgeblendet (sie erscheinen beim Darüberfahren; das Element bleibt auswählbar). Nur in dieser Vorschau, nicht auf der Webseite."
+  },
+  "e64d20b5ce557ef8ee5dc2291384fd54": {
+   "text": "Umrisse für Elemente mit transparentem Hintergrund anzeigen"
+  },
+  "d6f562210349773d6b82f73a93416a36": {
+   "text": "Standard (%s)"
+  },
+  "5e96bf62b9b2c18fdb65564b4a18fd1f": {
+   "text": "transparent"
+  },
+  "872dad78bc87916dce8cfc93af5ca6f6": {
+   "text": "Inaktiv: Für die Mobilansicht wird ein eigenes Bild verwendet."
+  },
+  "5c8e90f552a2a6797503b3a011928c3d": {
+   "text": "Bildausschnitt des Mobilbildes (Rahmen ziehen)"
+  },
+  "3ff0d76893ce6f3ad3716a7b137ffaa0": {
+   "text": "Ziehen Sie den Rahmen, um ihn zu verschieben. Ziehen Sie an der Ecke, um ihn kleiner oder größer zu machen, das Seitenverhältnis bleibt. Doppelklick auf den Rahmen verwendet wieder den Standardausschnitt."
+  },
+  "0e43deff73c0f4bb9a1b90f872215b53": {
+   "text": "Breite des Ausschnitts: %1$d px (mindestens %2$d px)"
+  },
+  "ba0feb2d9ad940514722713096ee2d94": {
+   "text": "Das Bild hat %1$d × %2$d px. Empfohlen: mindestens %3$d × %4$d px, sonst wirkt es auf Handys mit hochauflösendem Display unscharf."
+  },
+  "1d0659cbbaebd877b6f45078b1dc8b9c": {
+   "text": "Der mobile Ausschnitt ist nur %1$d px breit (empfohlen: mindestens %2$d px). Lade ein Sliderbild mit mindestens %3$d px Breite hoch oder verwende ein eigenes Mobilbild."
+  },
+  "32c394964099fe710361bcb552268111": {
+   "text": "Kleiner geht nicht: Mindestbreite %d px."
+  },
+  "c1efd89a61703c71b634d34e765d9b89": {
+   "text": "Der Rahmen lässt sich nicht verändern: Das Bild ist nicht breiter als die Mindestbreite von %d px."
+  },
+  "3d5fbde93022b13acf0625871b58ea53": {
+   "text": "Der Rahmen füllt das ganze Bild aus und lässt sich daher nicht verschieben."
+  },
+  "809f7c945b68db515f0ed100b9434392": {
+   "text": "Der Rahmen nutzt die gesamte verfügbare Breite: Er lässt sich nur nach oben oder unten verschieben."
+  },
+  "fd3e7f13496d5f218bef22586cd09c00": {
+   "text": "Der Rahmen nutzt die gesamte verfügbare Höhe: Er lässt sich nur nach links oder rechts verschieben."
+  },
+  "fff0fc7fe36277a2d0f1f049b132244a": {
+   "text": "Der Rahmen nutzt den gesamten verfügbaren Platz und lässt sich nicht verschieben."
+  },
+  "4a49bdf493cb86bef85ccd467395af3b": {
+   "text": "Auf Desktop ausgeblendet"
+  },
+  "18aef494a5f79526b77ff16c485545d6": {
+   "text": "Auf Mobil ausgeblendet"
+  },
+  "0f4664935a24ae2ebdfc42e8d1a74168": {
+   "text": "Auf Desktop und Mobil ausgeblendet"
+  },
+  "b0b769eff9d4b13bf34a9f0050783973": {
+   "text": "Rückgängig (Strg+Z)"
+  },
+  "8fbf11046f21a078af0129fabd63bb44": {
+   "text": "Wiederholen (Strg+Y)"
+  },
+  "84d5b1849059d10ce15486819ec40f25": {
+   "text": "Position von Desktop übernehmen"
+  },
+  "cb0b253377754a24c9523ad56d8383d7": {
+   "text": "Setzt Position und Breite dieses Elements in der Mobilansicht auf die Werte der Desktopansicht."
+  },
+  "937dba1e22cf082215be6bc3fea3cef3": {
+   "text": "Vorschaubreite: zeigt den Slide in der Breite anderer Geräte. Es wird das Layout der Desktop- oder Mobilansicht gezeigt, wie auf der Webseite."
+  },
+  "146bdebb324a64d327b1dde22a07d0bd": {
+   "text": "Laptop"
+  },
+  "465214f1a8fed3eb5d03e61012865533": {
+   "text": "Kleiner Laptop"
+  },
+  "36384a9ea3ec791e6bd4ab6b36f2ff2a": {
+   "text": "Tablet"
+  },
+  "ece994ad3e1d3c70b7df9ddeae22f957": {
+   "text": "Tablet (hochkant)"
+  },
+  "853ca16bda4f3d303e70e48db81c17c6": {
+   "text": "Smartphone"
+  },
+  "41a3540f51e49964fdc9e3b13ce8fdcf": {
+   "text": "Kleines Smartphone"
+  },
+  "2063463fb7c76fd1d92a360b8a7d7b09": {
+   "text": "Sehr kleines Smartphone"
+  },
+  "9d0eb0f2e56f69a0d1cd50b5967fbc7b": {
+   "text": "Großes Smartphone"
+  },
+  "5b2d30d1b4580075f1c659bbbabd847a": {
+   "text": "Die Vorschau scrollt mit. Klicke, um sie fest an ihrem Platz zu halten."
+  },
+  "9815a4528daabde4207e837a5002b32e": {
+   "text": "Die Vorschau bleibt an ihrem Platz. Klicke, damit sie wieder mitscrollt."
+  },
+  "a23de745f1b171eea81e3de3928d7617": {
+   "text": "Element sperren: Es lässt sich in der Vorschau nicht mehr verschieben oder in der Größe ändern."
+  },
+  "bbca85906df271698268f0081a551465": {
+   "text": "Gesperrt. Klicke, um das Element zu entsperren."
+  },
+  "3aa03ce40a81b86cb47d5c31fcbe7323": {
+   "text": "Hilfe: Maus und Tastatur"
+  },
+  "cc4aaf2195a9c6e9c70539541c85e6a8": {
+   "text": "Element ziehen"
+  },
+  "015753c8f376ce945a440f65fe69a95f": {
+   "text": "Verschiebt es. Am Griff änderst du Breite oder Größe."
+  },
+  "4dc64b73ade41e56469fd62d5047b576": {
+   "text": "Pfeiltasten"
+  },
+  "741cd2c278aaf2532fda7f1c2e1ac40b": {
+   "text": "Verschieben das ausgewählte Element um 1 %. Mit Umschalt um 5 %, mit Alt um 0,1 %."
+  },
+  "f2a6c498fb90ee345d997f888fce3b18": {
+   "text": "Entf"
+  },
+  "783df2caafa24866f364f9b6207d667d": {
+   "text": "Blendet das ausgewählte Element in der gezeigten Ansicht aus."
+  },
+  "23a785be24c7ee4618e10d8d6832107a": {
+   "text": "Strg + Z / Strg + Y"
+  },
+  "f715a38260b528a188e6a8e33284feee": {
+   "text": "Layoutänderungen rückgängig machen und wiederholen."
+  },
+  "152f5eb8840dda92e24a06add391fbaf": {
+   "text": "Alt + Hoch / Runter"
+  },
+  "b0fefe79f3cfa7072c5332cd11ae2659": {
+   "text": "In der Ebenenliste: Element nach vorne holen oder nach hinten stellen."
+  },
+  "7d56a94a48f710c48d349a82d1890242": {
+   "text": "Doppelklick auf eine Ebene"
+  },
+  "a09435c995577d2e84e1caadc2405e80": {
+   "text": "Öffnet die Einstellungen des Elements."
+  },
+  "6452c44618573bdb9ba249dbc91e8434": {
+   "text": "Schloss-Symbol"
+  },
+  "529949f33ec6630a602794a2fcb3afa8": {
+   "text": "In der Ebenenliste: sperrt ein Element, damit es nicht versehentlich verschoben wird."
+  },
+  "5f1421b7c10127ba7bf2a35416069da3": {
+   "text": "Checkliste ein- oder ausblenden"
+  },
+  "eaeb30f9f18e0c50b178676f3eaef45f": {
+   "text": "Aufgabe"
+  },
+  "ef615563c8e8ea902c7fcac3cd2c4246": {
+   "text": "Aufgaben"
+  },
+  "0eaadb4fcb48a0a0ed7bc9868be9fbaa": {
+   "text": "Warnung"
+  },
+  "e17fdb615452f440c793b5ddad90dd5e": {
+   "text": "Warnungen"
+  },
+  "d11c7e9c409c6ca80008c5dd01d44d1e": {
+   "text": "Hinweis"
+  },
+  "fee2c7fda249d6dd01b8d9d2020b6ea2": {
+   "text": "Hinweise"
+  },
+  "49ac13288c67224acb4eeb808899b01b": {
+   "text": "Alles in Ordnung"
+  },
+  "24310e4d48259260343eb5810d825c69": {
+   "text": "%d Warnungen in der Checkliste"
+  },
+  "e000361afdd220a8fcceb629eab4a06b": {
+   "text": "Einrasten"
+  },
+  "7a5b0bd9cddd9d7afc80861abed31b3d": {
+   "text": "Beim Verschieben rastet ein Element an der Mitte und den Rändern des Slides sowie an anderen Elementen ein (rosa Linien). Mit gedrückter Alt-Taste wird das ausgeschaltet."
+  },
+  "5e0b2b852bcb26a76a368149bae5cd04": {
+   "text": "Zur Mobilansicht wechseln"
+  },
+  "3f08280a182bc3510e43458d419fd922": {
+   "text": "Zur Desktopansicht wechseln"
+  },
+  "944e145a039f4b3867ae2b43d75893e0": {
+   "text": "Von links hereinfahren"
+  },
+  "795c278b627fa12af5b8b19d5ae54f27": {
+   "text": "Von rechts hereinfahren"
+  },
+  "821dfd96afe5adc5cca807e7cc642368": {
+   "text": "Von oben hereinfahren"
+  },
+  "2cff2951cb27944449c425cdec9c99f4": {
+   "text": "Von unten hereinfahren"
+  },
+  "3e348ea1592f262ea68aa780722611bc": {
+   "text": "Nach rechts einwischen"
+  },
+  "711d80b7b4332efc763043922a36a1e7": {
+   "text": "Nach links einwischen"
+  },
+  "26cc0bf5a3213418cd675ea767c46ad8": {
+   "text": "Nach unten einwischen"
+  },
+  "80f7e1a95928b8944767d599550a7c66": {
+   "text": "Nach oben einwischen"
+  },
+  "7b38f4dc4222e39ce974f34db05332f9": {
+   "text": "Unscharf einblenden"
+  },
+  "78e81279857ee7dd7a1a19f7ed5ef211": {
+   "text": "Text-Effekt"
+  },
+  "fde1e19964339bc4766b2e6a691d3a06": {
+   "text": "Nur der Text bewegt sich, die Box mit ihrem Hintergrund bleibt stehen. Der Effekt startet, sobald die Box erschienen ist (Einstellung in der Timeline)."
+  },
+  "8e2939e8a7853c4515f642c2e64eb28a": {
+   "text": "Effekt abspielen"
+  },
+  "5517aff9f9870f84f9abf9f721a40674": {
+   "text": "Von oben aufklappen"
+  },
+  "d5cc158d9c43c96824a01a490e3642ea": {
+   "text": "Von unten aufklappen"
+  },
+  "7df69b6b207ede9fd8d66eae4b9f446d": {
+   "text": "Von groß heranzoomen"
+  },
+  "4105d2d4246696540e521bb9ed583ed1": {
+   "text": "Von klein heranzoomen"
+  },
+  "a0e2ffc5d181c0e72d963f304e65acc1": {
+   "text": "Schräg hereingleiten"
+  },
+  "b52612701d7871ee28f644cfa8f8627f": {
+   "text": "Hereindrehen"
+  },
+  "a85d1311ec044499e8f666043f0b41da": {
+   "text": "Hereinfedern"
+  },
+  "6647e84011d73699b8642483c4644840": {
+   "text": "Schreibmaschine"
+  },
+  "bf2c44e6fc09515648b91b1bb4ec3f5f": {
+   "text": "Aufblitzen"
+  },
+  "cf267b760b9c3c3f5d25d993abd0007a": {
+   "text": "Angezeigt mit ca. %1$d px, Original %2$d px."
+  },
+  "60bee226b8c2ea527dd91573d354e1cb": {
+   "text": "Ausgeliefert: %s px (kleinere Versionen werden automatisch erzeugt)."
+  },
+  "46ecf91c22fc7d90f554f870c5f03d4e": {
+   "text": "Das Original wird ausgeliefert (es ist bereits klein genug)."
+  }
+ }
+}

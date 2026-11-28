@@ -1,0 +1,919 @@
+/**
+ * SwiperSlider base styles. Deliberately minimal so a site can restyle everything.
+ * Custom properties can be overridden on .swiper-slider.
+ */
+
+.swiper-slider {
+	--swiper-slider-text-color: #fff;
+	--swiper-slider-button-bg: transparent;
+	--swiper-slider-button-color: #fff;
+	--swiper-slider-button-secondary-bg: transparent;
+	--swiper-slider-button-secondary-color: #fff;
+	--swiper-slider-content-padding: clamp(1rem, 4vw, 3rem);
+	--swiper-slider-content-max-width: 40rem;
+	position: relative;
+}
+
+.swiper-slider .swiper-slide {
+	position: relative;
+	overflow: hidden;
+	height: auto;
+}
+
+.swiper-slide__picture,
+.swiper-slide__image {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.swiper-slide__image {
+	object-fit: cover;
+}
+
+/* The slide is exactly as high as its image (ratio from the width/height attributes or the per-screen aspect-ratio).
+   Text blocks and buttons are placed in percent of the slide, so they always stay at the same spot of the picture
+   when the window is resized. A fixed or stretched slide height would crop the picture (object-fit) differently at
+   every width while the elements keep their percent position. */
+.swiper-slider .swiper-slide__image { height: auto; }
+.swiper-slider .swiper-wrapper { align-items: flex-start; }
+
+/* Dark overlay, 10% steps */
+.swiper-slide__overlay {
+	position: absolute;
+	inset: 0;
+	background: #000;
+	pointer-events: none;
+}
+.swiper-slide__overlay--10 { opacity: 0.1; }
+.swiper-slide__overlay--20 { opacity: 0.2; }
+.swiper-slide__overlay--30 { opacity: 0.3; }
+.swiper-slide__overlay--40 { opacity: 0.4; }
+.swiper-slide__overlay--50 { opacity: 0.5; }
+.swiper-slide__overlay--60 { opacity: 0.6; }
+.swiper-slide__overlay--70 { opacity: 0.7; }
+.swiper-slide__overlay--80 { opacity: 0.8; }
+
+/* Text block, positioned on a 3x3 grid */
+.swiper-slide__content {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	padding: var(--swiper-slider-content-padding);
+	color: var(--swiper-slider-text-color);
+	pointer-events: none;
+}
+
+.swiper-slide__content > * {
+	max-width: var(--swiper-slider-content-max-width);
+	pointer-events: auto;
+}
+
+.swiper-slide__content--top-left,
+.swiper-slide__content--top-center,
+.swiper-slide__content--top-right { justify-content: flex-start; }
+.swiper-slide__content--center-left,
+.swiper-slide__content--center-center,
+.swiper-slide__content--center-right { justify-content: center; }
+.swiper-slide__content--bottom-left,
+.swiper-slide__content--bottom-center,
+.swiper-slide__content--bottom-right { justify-content: flex-end; }
+
+.swiper-slide__content--top-left,
+.swiper-slide__content--center-left,
+.swiper-slide__content--bottom-left { align-items: flex-start; }
+.swiper-slide__content--top-center,
+.swiper-slide__content--center-center,
+.swiper-slide__content--bottom-center { align-items: center; }
+.swiper-slide__content--top-right,
+.swiper-slide__content--center-right,
+.swiper-slide__content--bottom-right { align-items: flex-end; }
+
+.swiper-slide__content--align-left { text-align: left; }
+.swiper-slide__content--align-center { text-align: center; }
+.swiper-slide__content--align-right { text-align: right; }
+
+/* Text blocks: free blocks edited with the rich text editor. */
+.swiper-slide__block { margin: 0 0 var(--sw-block-gap, 1.25em); }
+/* A unitless line height scales with every font size set in the editor. Website CSS often gives the body a length
+   (e.g. line-height: 1.8em = 30px), which every child inherits as a fixed value: a 64px text then gets 30px lines
+   and sticks out of its box at the top. The editor's line spacing styles (tight / normal / loose) still override this. */
+.swiper-slide__block { line-height: 1.3; }
+/* Paragraph spacing inside a block is set here, not by the website (UIkit etc. add 20px or more below every p),
+   so "tight" really is tight and the editor shows the same spacing. */
+.swiper-slide__block p { margin: 0 0 var(--sw-p-gap, 0.4em); padding: 0; }
+.swiper-slide__block > :first-child { margin-top: 0; }
+.swiper-slide__block > :last-child { margin-bottom: 0; }
+/* Website CSS often colors inline elements (e.g. UIkit: em { color: #f0506e }); inside a block they follow the chosen text color */
+.swiper-slide__block :is(em, i, strong, b, mark, small, code, del, ins, u, s, sub, sup) { color: inherit; }
+
+.swiper-slide__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 1rem;
+}
+
+.swiper-slide__content--align-center .swiper-slide__buttons { justify-content: center; }
+.swiper-slide__content--align-right .swiper-slide__buttons { justify-content: flex-end; }
+
+/* Alignment of a single text block or of the buttons */
+.swiper-slide__align-left { text-align: left; }
+.swiper-slide__align-center { text-align: center; }
+.swiper-slide__align-right { text-align: right; }
+.swiper-slide__buttons.swiper-slide__align-left { justify-content: flex-start; }
+.swiper-slide__buttons.swiper-slide__align-center { justify-content: center; }
+.swiper-slide__buttons.swiper-slide__align-right { justify-content: flex-end; }
+.swiper-slide__block.swiper-slide__align-center[style*="--sw-bg:"] { margin-left: auto; margin-right: auto; }
+.swiper-slide__block.swiper-slide__align-right[style*="--sw-bg:"] { margin-left: auto; }
+
+:where(.swiper-slider) .swiper-slide__button:where(:not(.swiper-slide__button--own)) {
+	display: inline-block;
+	padding: 0.6em 1.2em;
+	border: 0 solid var(--swiper-slider-button-bg);
+	background: var(--swiper-slider-button-bg);
+	color: var(--swiper-slider-button-color);
+	text-decoration: none;
+	line-height: 1.2;
+}
+
+/* No underline on hover / focus (a button is not a text link, whatever the website does for a:hover) */
+.swiper-slide .swiper-slide__button:where(:not(.swiper-slide__button--own)):is(:hover, :focus, :focus-visible, :active, :visited) { text-decoration: none; }
+
+/* A button label never wraps: a few pixels of difference in font rendering or zoom between the admin preview and the website
+   would otherwise break the text into two lines in one place only. The button grows with its label. */
+.swiper-slide__button { white-space: nowrap; }
+
+/* Button with an icon (inline SVG, takes the text color); the icon is before or after the label */
+.swiper-slide__button--icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+}
+
+.swiper-slide__icon {
+	width: 1.15em;
+	height: 1.15em;
+	flex: none;
+}
+
+.swiper-slide__button:focus-visible {
+	outline: 3px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* Small screens: let the content flow below nothing, keep it readable */
+@media (max-width: 767px) {
+	.swiper-slide__content {
+		padding: 1rem;
+	}
+}
+
+/* Freely positioned text block (set with the drag & drop preview in the admin).
+   --sw-x / --sw-y / --sw-w are percentages of the slide; --sw-xm etc. override them on small screens.
+   The breakpoint matches the default "Mobile breakpoint" of the field (767px). */
+.swiper-slide__content--free {
+	inset: auto;
+	left: var(--sw-x, 5%);
+	top: var(--sw-y, 60%);
+	width: var(--sw-w, 60%);
+	display: block;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.swiper-slide__content--free > * {
+	max-width: none;
+}
+
+@media (max-width: 767px) {
+	.swiper-slide__content--free {
+		left: var(--sw-xm, var(--sw-x, 5%));
+		top: var(--sw-ym, var(--sw-y, 60%));
+		width: var(--sw-wm, var(--sw-w, 60%));
+		padding: 0;
+	}
+}
+
+/* The visible box is as wide as the frame the element has in the admin preview (what you drag with the right edge).
+   A box that only hugs its text would end a few pixels earlier or later wherever the font renders slightly
+   differently, so the right edges of a text box and a button placed one below the other would not line up. */
+.swiper-slide__content--free .swiper-slide__block[style*="--sw-bg:"] { width: 100%; }
+/* The frame never gets narrower than the longest word (plus icon and padding): a longer word would otherwise run into the padding
+   on the right of the box (the font renders a bit wider on the website than in the admin preview) */
+.swiper-slide__content--free:has(> .swiper-slide__block[style*="--sw-bg:"]) { min-width: min-content; }
+:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { flex: 0 0 auto; width: max-content; justify-content: center; text-align: center; }
+/* Text alignment of a button: the label stands left, centered or right inside the button box.
+   More specific than the CSS of a framework (uk-button, btn, button ...), so the setting always wins. */
+.swiper-slide__content--align-left:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: flex-start; text-align: left; }
+.swiper-slide__content--align-right:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: flex-end; text-align: right; }
+.swiper-slide__content--align-center:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: center; text-align: center; }
+
+/* Text blocks and buttons positioned separately: each one is its own block */
+.swiper-slide__content--free .swiper-slide__block {
+	margin-bottom: 0;
+}
+
+:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__buttons {
+	margin-top: 0;
+}
+
+/* Smaller text on small screens. "zoom" scales text and buttons of an element including every unit
+   (px, rem, sizes from the editor or from your own CSS) and keeps the layout in sync.
+   --swiper-slider-mobile-auto = 390 / design width (text designed for the wide layout shrinks in proportion, set by the view),
+   --swiper-slider-mobile-scale comes from the field setting (70 % = no extra change), --sw-fs-NAME from a slide's override. */
+/* Mobile line spacing and letter spacing of a text block (--sw-m-lh / --sw-m-ls, set per block in the editor) */
+@media (max-width: 767px) {
+	.swiper-slide__block[style*="--sw-m-lh:"],
+	.swiper-slide__block[style*="--sw-m-lh:"] :where(p, h1, h2, h3, h4, h5, h6, li, blockquote, div) { line-height: var(--sw-m-lh) !important; }
+	.swiper-slide__block[style*="--sw-m-ls:"],
+	.swiper-slide__block[style*="--sw-m-ls:"] :where(p, h1, h2, h3, h4, h5, h6, li, blockquote, div, span, a, em, strong, b, i) { letter-spacing: var(--sw-m-ls) !important; }
+}
+@media (max-width: 767px) {
+	.swiper-slide__block { zoom: calc(var(--sw-fs, calc(var(--swiper-slider-mobile-scale, 0.7) / 0.7 * var(--swiper-slider-mobile-auto, 1))) * var(--sw-m-scale, 1)); }
+	.swiper-slide__buttons:where(:not(.swiper-slide__buttons--own)) { zoom: calc(calc(var(--swiper-slider-mobile-scale, 0.7) / 0.7 * 0.7) * var(--sw-m-scale, 1)); }
+}
+
+/* Text shrinks with the slider width on narrower screens (tablet, small laptop): slider-init.js sets
+   --sw-w-scale = slider width / design width (never above 1). Below the mobile breakpoint the mobile scale applies. */
+@media (min-width: 768px) {
+	.swiper-slide__block, .swiper-slide__buttons:where(:not(.swiper-slide__buttons--own)) { zoom: var(--sw-w-scale, 1); }
+}
+
+/* Elements hidden on desktop or on small screens (set per text block / buttons in the admin preview) */
+@media (min-width: 768px) {
+	.swiper-hide-desktop { display: none !important; }
+}
+@media (max-width: 767px) {
+	.swiper-hide-mobile { display: none !important; }
+}
+
+/* Text blocks with a background box: the block sets --sw-bg, --sw-pad and --sw-rad itself.
+   The box hugs its content (fit-content) and follows the text alignment of the slide. */
+.swiper-slide__block[style*="--sw-bg:"] { background: var(--sw-bg); padding: var(--sw-pad) var(--sw-padx, var(--sw-pad)); border-radius: var(--sw-rad); width: fit-content; box-sizing: border-box; }
+.swiper-slide__content--align-center .swiper-slide__block[style*="--sw-bg:"] { margin-left: auto; margin-right: auto; }
+.swiper-slide__content--align-right .swiper-slide__block[style*="--sw-bg:"] { margin-left: auto; }
+.swiper-slide__block[style*="--sw-bg2:"] { background: linear-gradient(var(--sw-bgd, 0deg), var(--sw-bg), var(--sw-bg2)); }
+/* Border and shadow of the box of a text block (set together with --sw-bg, see SwiperSlide::blockStyle) */
+.swiper-slide__block[style*="--sw-bdw:"] { border: var(--sw-bdw) var(--sw-bds, solid) var(--sw-bdc, currentColor); }
+.swiper-slide__block[style*="--sw-sh:soft"] { box-shadow: var(--sw-shx, 0px) var(--sw-shy, 4px) var(--sw-shb, 14px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 35) * 1%), transparent); }
+.swiper-slide__block[style*="--sw-sh:hard"] { box-shadow: var(--sw-shx, 4px) var(--sw-shy, 4px) var(--sw-shb, 0px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 85) * 1%), transparent); }
+
+/* Button size of a slide (--sw-btn-size, 0.5-2) times the zoom of the single button (--sw-b-z desktop, --sw-b-zm small screens). zoom scales padding, text and border together. */
+.swiper-slide__button:where(:not(.swiper-slide__button--own)) { zoom: calc(var(--sw-btn-size, 1) * var(--sw-b-z, 1)); }
+/* Own size on small screens (--sw-btn-size-m); without it the desktop size applies */
+@media (max-width: 767px) {
+	.swiper-slide__button:where(:not(.swiper-slide__button--own)) { zoom: calc(var(--sw-btn-size-m, var(--sw-btn-size, 1)) * var(--sw-b-zm, 1)); }
+}
+
+/* Text alignment set with the editor's alignment buttons (single paragraphs or lines) */
+.swiper-align-left { text-align: left; }
+.swiper-align-center { text-align: center; }
+.swiper-align-right { text-align: right; }
+.swiper-align-justify { text-align: justify; }
+
+/* Text effects from the editor's Effects dropdown (one per text; sizes in em so they scale with the font).
+   The same rules are generated from classes/SwiperSliderEffects.php for the editor and the admin preview. */
+.swiper-fx-soft { text-shadow:0 .03em .1em rgba(0,0,0,.45); opacity:.999; }
+.swiper-fx-hard { text-shadow:.05em .05em 0 rgba(0,0,0,.35); opacity:.999; }
+.swiper-fx-echo { text-shadow:.06em .06em 0 rgba(0,0,0,.25),.12em .12em 0 rgba(0,0,0,.12); opacity:.999; }
+.swiper-fx-outline-dark { text-shadow:0.05em 0em .008em #000,0.0483em 0.0129em .008em #000,0.0433em 0.025em .008em #000,0.0354em 0.0354em .008em #000,0.025em 0.0433em .008em #000,0.0129em 0.0483em .008em #000,0em 0.05em .008em #000,-0.0129em 0.0483em .008em #000,-0.025em 0.0433em .008em #000,-0.0354em 0.0354em .008em #000,-0.0433em 0.025em .008em #000,-0.0483em 0.0129em .008em #000,-0.05em 0em .008em #000,-0.0483em -0.0129em .008em #000,-0.0433em -0.025em .008em #000,-0.0354em -0.0354em .008em #000,-0.025em -0.0433em .008em #000,-0.0129em -0.0483em .008em #000,-0em -0.05em .008em #000,0.0129em -0.0483em .008em #000,0.025em -0.0433em .008em #000,0.0354em -0.0354em .008em #000,0.0433em -0.025em .008em #000,0.0483em -0.0129em .008em #000; opacity:.999; }
+.swiper-fx-outline-light { text-shadow:0.05em 0em .008em #fff,0.0483em 0.0129em .008em #fff,0.0433em 0.025em .008em #fff,0.0354em 0.0354em .008em #fff,0.025em 0.0433em .008em #fff,0.0129em 0.0483em .008em #fff,0em 0.05em .008em #fff,-0.0129em 0.0483em .008em #fff,-0.025em 0.0433em .008em #fff,-0.0354em 0.0354em .008em #fff,-0.0433em 0.025em .008em #fff,-0.0483em 0.0129em .008em #fff,-0.05em 0em .008em #fff,-0.0483em -0.0129em .008em #fff,-0.0433em -0.025em .008em #fff,-0.0354em -0.0354em .008em #fff,-0.025em -0.0433em .008em #fff,-0.0129em -0.0483em .008em #fff,-0em -0.05em .008em #fff,0.0129em -0.0483em .008em #fff,0.025em -0.0433em .008em #fff,0.0354em -0.0354em .008em #fff,0.0433em -0.025em .008em #fff,0.0483em -0.0129em .008em #fff; opacity:.999; }
+.swiper-fx-glow { text-shadow:0 0 .2em currentColor,0 0 .5em currentColor; opacity:.999; }
+.swiper-fx-long { text-shadow:0.018em 0.018em 0 rgba(0,0,0,.3),0.036em 0.036em 0 rgba(0,0,0,.3),0.054em 0.054em 0 rgba(0,0,0,.3),0.072em 0.072em 0 rgba(0,0,0,.3),0.09em 0.09em 0 rgba(0,0,0,.3),0.108em 0.108em 0 rgba(0,0,0,.3),0.126em 0.126em 0 rgba(0,0,0,.3),0.144em 0.144em 0 rgba(0,0,0,.3); opacity:.999; }
+
+/* A text block with an effect is drawn in its own layer: grayscale anti-aliasing instead of colored ClearType edges */
+.swiper-slide__block:has([class*="swiper-fx-"]) { opacity: .999; will-change: transform; filter: drop-shadow(0 0 0 rgba(0, 0, 0, 0)); }
+
+/* Typography from the editor's Styles dropdown */
+.swiper-uppercase { text-transform: uppercase; }
+.swiper-smallcaps { font-variant: small-caps; }
+/* Letter spacing set in the editor: em is resolved again on every nested element (a larger font size inside gets the spacing of its own size) and the rule beats the block setting */
+.swiper-ls-narrow,
+.swiper-ls-narrow :where(span, a, em, strong, b, i, u, s, sub, sup),
+.swiper-slide__block .swiper-ls-narrow,
+.swiper-slide__block .swiper-ls-narrow :where(span, a, em, strong, b, i, u, s, sub, sup) { letter-spacing: -0.02em; }
+.swiper-ls-wide,
+.swiper-ls-wide :where(span, a, em, strong, b, i, u, s, sub, sup),
+.swiper-slide__block .swiper-ls-wide,
+.swiper-slide__block .swiper-ls-wide :where(span, a, em, strong, b, i, u, s, sub, sup) { letter-spacing: 0.05em; }
+.swiper-ls-wider,
+.swiper-ls-wider :where(span, a, em, strong, b, i, u, s, sub, sup),
+.swiper-slide__block .swiper-ls-wider,
+.swiper-slide__block .swiper-ls-wider :where(span, a, em, strong, b, i, u, s, sub, sup) { letter-spacing: 0.12em; }
+/* Letter spacing of the editor's slider (<span style="--sw-ls:0.08">): em is resolved again on every nested element, so a larger font size inside gets the spacing of its own size */
+.swiper-slide__block span[style*="--sw-ls:"],
+.swiper-slide__block span[style*="--sw-ls:"] :where(span, a, em, strong, b, i, u, s, sub, sup) { letter-spacing: calc(var(--sw-ls) * 1em); }
+/* Line height of the editor's slider (<p style="--sw-lh:1.4">) */
+.swiper-slide__block :is(p, li, div)[style*="--sw-lh:"] { line-height: var(--sw-lh); }
+.swiper-lh-tightest { line-height: 0.75; }
+.swiper-lh-tighter { line-height: 0.9; }
+.swiper-lh-tight { line-height: 1.05; }
+.swiper-lh-normal { line-height: 1.4; }
+.swiper-lh-loose { line-height: 1.8; }
+
+/* Button text color: only set when the slide chooses one (--sw-fg-buttons), otherwise the CSS file decides. */
+.swiper-slide[style*="--sw-fg-buttons:"] .swiper-slide__button:where(:not(.swiper-slide__button--own)) { color: var(--sw-fg-buttons); }
+/* Hover / keyboard focus colors (only when the slide sets them) */
+.swiper-slide[style*="--sw-bg-hover-buttons:"] .swiper-slide__button:where(:not(.swiper-slide__button--own)):is(:hover, :focus-visible) { background: var(--sw-bg-hover-buttons); border-color: var(--sw-bg-hover-buttons); }
+.swiper-slide[style*="--sw-fg-hover-buttons:"] .swiper-slide__button:where(:not(.swiper-slide__button--own)):is(:hover, :focus-visible) { color: var(--sw-fg-hover-buttons); }
+/* Individual settings of one button (inline custom properties on the button, they win over the slide-level ones above) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-bg:"] { background: var(--sw-b-bg); border-color: var(--sw-b-bg); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-fg:"] { color: var(--sw-b-fg); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-pad:"] { padding: var(--sw-b-pad); line-height: 1.2; }
+.swiper-slide .swiper-slide__button[style*="--sw-b-padx:"] { padding-left: var(--sw-b-padx); padding-right: var(--sw-b-padx); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-rad:"] { border-radius: var(--sw-b-rad); }
+/* Cut-out forms of a button (chevron, notched left / right): no border, no shadow (they would be cut off), the padding makes room for the point / notch */
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:"] { --sw-b-nd: 0.9em; position: relative; border-width: 0 !important; border-radius: 0; box-shadow: none; }
+/* Trial: border of the cut-out forms = a layer above the button, clipped to the ring between the outer shape and the same shape moved inwards by the border width (b; one contour with a zero-width seam, even-odd) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:"][style*="--sw-b-bdw:"]::after { content: ''; position: absolute; inset: 0; pointer-events: none; --b: var(--sw-b-bdw); background: var(--sw-b-bdc, currentColor); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:"][style*="--sw-b-bdw:"]:is(:hover, :focus-visible)::after { background: var(--sw-b-bdh, var(--sw-b-bdc, currentColor)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:"][style*="--sw-b-bdw:0px"]::after { display: none; }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:chev"]::after { clip-path: polygon(evenodd, 0 0, calc(100% - var(--sw-b-nd)) 0, 100% 50%, calc(100% - var(--sw-b-nd)) 100%, 0 100%, 0 0, var(--b) var(--b), calc(100% - var(--sw-b-nd) - var(--b) * .5) var(--b), calc(100% - var(--b) * 1.3) 50%, calc(100% - var(--sw-b-nd) - var(--b) * .5) calc(100% - var(--b)), var(--b) calc(100% - var(--b)), var(--b) var(--b)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:notl"]::after { clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, var(--sw-b-nd) 50%, 0 0, calc(var(--b) * 2) var(--b), calc(100% - var(--b)) var(--b), calc(100% - var(--b)) calc(100% - var(--b)), calc(var(--b) * 2) calc(100% - var(--b)), calc(var(--sw-b-nd) + var(--b) * 1.3) 50%, calc(var(--b) * 2) var(--b)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:notr"]::after { clip-path: polygon(evenodd, 0 0, 100% 0, calc(100% - var(--sw-b-nd)) 50%, 100% 100%, 0 100%, var(--sw-b-nd) 50%, 0 0, calc(var(--b) * 2) var(--b), calc(100% - var(--b) * 2) var(--b), calc(100% - var(--sw-b-nd) - var(--b) * 1.3) 50%, calc(100% - var(--b) * 2) calc(100% - var(--b)), calc(var(--b) * 2) calc(100% - var(--b)), calc(var(--sw-b-nd) + var(--b) * 1.3) 50%, calc(var(--b) * 2) var(--b)); }
+/* Trial: shadow of the cut-out forms as drop-shadow of the row (clip-path would cut off a box-shadow); colour and opacity from the variables that are also set on the row */
+.swiper-slide .swiper-slide__buttons:has(> .swiper-slide__button[style*="--sw-b-sp:"][style*="--sw-b-sh:soft"]) { filter: drop-shadow(var(--sw-b-shx, 0px) var(--sw-b-shy, 4px) calc(var(--sw-b-shb, 14px) / 2) color-mix(in srgb, var(--sw-b-shc, #000) calc(var(--sw-b-sha, 35) * 1%), transparent)); }
+.swiper-slide .swiper-slide__buttons:has(> .swiper-slide__button[style*="--sw-b-sp:"][style*="--sw-b-sh:hard"]) { filter: drop-shadow(var(--sw-b-shx, 4px) var(--sw-b-shy, 4px) calc(var(--sw-b-shb, 0px) / 2) color-mix(in srgb, var(--sw-b-shc, #000) calc(var(--sw-b-sha, 85) * 1%), transparent)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:chev"] { padding-right: calc(var(--sw-b-padx, 1.2em) + var(--sw-b-nd)); clip-path: polygon(0 0, calc(100% - var(--sw-b-nd)) 0, 100% 50%, calc(100% - var(--sw-b-nd)) 100%, 0 100%); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:notl"] { padding-left: calc(var(--sw-b-padx, 1.2em) + var(--sw-b-nd)); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, var(--sw-b-nd) 50%); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sp:notr"] { padding-left: calc(var(--sw-b-padx, 1.2em) + var(--sw-b-nd)); padding-right: calc(var(--sw-b-padx, 1.2em) + var(--sw-b-nd)); clip-path: polygon(0 0, 100% 0, calc(100% - var(--sw-b-nd)) 50%, 100% 100%, 0 100%, var(--sw-b-nd) 50%); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-fs:"] { font-size: var(--sw-b-fs); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ff:"] { font-family: var(--sw-b-ff); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-bgh:"]:is(:hover, :focus-visible) { background: var(--sw-b-bgh); border-color: var(--sw-b-bgh); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-fgh:"]:is(:hover, :focus-visible) { color: var(--sw-b-fgh); }
+
+/* Timeline: text blocks and buttons that appear (and disappear) some seconds after the slide became active.
+   The timing comes from inline custom properties (--sw-s start, --sw-e end, --sw-ti / --sw-to animation durations,
+   --sw-in / --sw-out keyframe names). Without JavaScript everything stays visible. */
+.swiper-initialized .swiper-slide:not(.swiper-slide-active) .swiper-tl { opacity: 0; }
+.swiper-slide-active .swiper-tl {
+	animation-name: var(--sw-in), var(--sw-out);
+	animation-duration: var(--sw-ti), var(--sw-to);
+	animation-delay: var(--sw-s), var(--sw-e);
+	animation-fill-mode: both, forwards;
+	animation-timing-function: ease, ease;
+}
+
+@keyframes sw-keep { }
+@keyframes sw-in-none { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sw-in-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sw-in-up { from { opacity: 0; transform: translateY(1.5em); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-down { from { opacity: 0; transform: translateY(-1.5em); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-left { from { opacity: 0; transform: translateX(-2em); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-right { from { opacity: 0; transform: translateX(2em); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-zoom { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: none; } }
+@keyframes sw-out-none { to { opacity: 0; } }
+@keyframes sw-out-fade { to { opacity: 0; } }
+@keyframes sw-out-up { to { opacity: 0; transform: translateY(-1.5em); } }
+@keyframes sw-out-down { to { opacity: 0; transform: translateY(1.5em); } }
+@keyframes sw-out-left { to { opacity: 0; transform: translateX(-2em); } }
+@keyframes sw-out-right { to { opacity: 0; transform: translateX(2em); } }
+@keyframes sw-out-zoom { to { opacity: 0; transform: scale(0.85); } }
+
+/* Text effects of the timeline (text blocks): fly in from beyond the slide edge (the slide clips it, the background stays untouched),
+   wipe (mask), blur and letter spacing. In = from the named side / direction, out = to it. The clip margin of 1em keeps shadows and glow visible. */
+@keyframes sw-in-fly-left { from { transform: translateX(-100vw); } to { transform: none; } }
+@keyframes sw-in-fly-right { from { transform: translateX(100vw); } to { transform: none; } }
+@keyframes sw-in-fly-up { from { transform: translateY(-100vh); } to { transform: none; } }
+@keyframes sw-in-fly-down { from { transform: translateY(100vh); } to { transform: none; } }
+@keyframes sw-in-wipe-right { from { clip-path: inset(-1em 100% -1em -1em); } to { clip-path: inset(-1em); } }
+@keyframes sw-in-wipe-left { from { clip-path: inset(-1em -1em -1em 100%); } to { clip-path: inset(-1em); } }
+@keyframes sw-in-wipe-down { from { clip-path: inset(-1em -1em 100% -1em); } to { clip-path: inset(-1em); } }
+@keyframes sw-in-wipe-up { from { clip-path: inset(100% -1em -1em -1em); } to { clip-path: inset(-1em); } }
+@keyframes sw-in-blur { from { opacity: 0; filter: blur(0.4em); } to { opacity: 1; filter: none; } }
+@keyframes sw-in-spacing { from { opacity: 0; letter-spacing: 0.35em; } }
+@keyframes sw-in-flip-top { from { opacity: 0; transform: perspective(40em) rotateX(-90deg); transform-origin: 50% 0; } to { opacity: 1; transform: none; transform-origin: 50% 0; } }
+@keyframes sw-in-flip-bottom { from { opacity: 0; transform: perspective(40em) rotateX(90deg); transform-origin: 50% 100%; } to { opacity: 1; transform: none; transform-origin: 50% 100%; } }
+@keyframes sw-in-zoom-big { from { opacity: 0; transform: scale(2.5); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-zoom-small { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-skew { from { opacity: 0; transform: translateX(-1.5em) skewX(-25deg); } to { opacity: 1; transform: none; } }
+@keyframes sw-in-rotate { from { opacity: 0; transform: rotate(-8deg) translateY(0.8em); transform-origin: 0 100%; } to { opacity: 1; transform: none; transform-origin: 0 100%; } }
+@keyframes sw-in-bounce { 0% { opacity: 0; transform: translateY(-1.5em); } 50% { opacity: 1; transform: translateY(0.4em); } 70% { transform: translateY(-0.2em); } 85% { transform: translateY(0.08em); } 100% { opacity: 1; transform: none; } }
+@keyframes sw-in-typewriter { from { clip-path: inset(-1em 100% -1em -1em); animation-timing-function: steps(24, end); } to { clip-path: inset(-1em); } }
+@keyframes sw-in-flash { 0% { opacity: 0; } 30% { opacity: 1; filter: brightness(2.2); text-shadow: 0 0 0.5em currentColor; } }
+
+/* Text effect (Styling > Text effects): only the text inside the block moves, after the block has appeared (--sw-tdl) */
+.swiper-slide-active .swiper-slide__block[style*="--sw-tin:"] > * {
+	animation: var(--sw-tin) var(--sw-tid, 800ms) ease var(--sw-tdl, 0s) both;
+}
+/* The text is only visible inside the box while it moves in (overflow is hidden during the effect only, so shadows stay visible afterwards) */
+@keyframes sw-txclip { 0%, 99.9% { overflow: hidden; } 100% { overflow: visible; } }
+.swiper-slide-active .swiper-slide__block[style*="--sw-tin:"]:not(.swiper-tl) {
+	animation: sw-txclip var(--sw-tid, 800ms) linear var(--sw-tdl, 0s) both;
+}
+.swiper-slide-active .swiper-tl[style*="--sw-tin:"] {
+	animation-name: var(--sw-in), var(--sw-out), sw-txclip;
+	animation-duration: var(--sw-ti), var(--sw-to), var(--sw-tid, 800ms);
+	animation-delay: var(--sw-s), var(--sw-e), var(--sw-tdl, 0s);
+	animation-fill-mode: both, forwards, both;
+	animation-timing-function: ease, ease, linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.swiper-slide-active .swiper-slide__block[style*="--sw-tin:"] > *, .swiper-slide-active .swiper-slide__block[style*="--sw-tin:"]:not(.swiper-tl) { animation: none !important; }
+	.swiper-tl, .swiper-slide-active .swiper-tl { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* ------------------------------------------------------------------
+   Navigation and pagination without a framework: readable on every picture
+   (dark translucent background, white symbols). Override the variables on .swiper-slider.
+   ------------------------------------------------------------------ */
+.swiper-slider {
+	--sw-ui-bg: rgba(0, 0, 0, 0.4);
+	--sw-ui-bg-hover: rgba(0, 0, 0, 0.7);
+	--sw-ui-color: #fff;
+	--sw-ui-inactive: rgba(255, 255, 255, 0.5);
+	--sw-ui-accent: #fff;
+}
+
+/* Arrows: round dark button with a white chevron */
+.swiper-slider .swiper .swiper-button-prev,
+.swiper-slider .swiper .swiper-button-next {
+	box-sizing: border-box;
+	padding: 0.7em 0.75em; /* the SVG arrow fills the whole box, the padding makes it smaller than the circle */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.6em;
+	height: 2.6em;
+	margin-top: -1.3em;
+	font-size: 16px;
+	border-radius: 50%;
+	background: var(--sw-ui-bg);
+	color: var(--sw-ui-color);
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+	transition: background-color 0.15s, box-shadow 0.15s;
+}
+.swiper-slider .swiper .swiper-button-prev { left: var(--swiper-navigation-sides-offset, 12px); }
+.swiper-slider .swiper .swiper-button-next { right: var(--swiper-navigation-sides-offset, 12px); }
+.swiper-slider .swiper .swiper-button-prev:hover,
+.swiper-slider .swiper .swiper-button-next:hover {
+	background: var(--sw-ui-bg-hover);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); /* no size change on hover: the free text blocks keep their distance to the arrows */
+}
+
+/* Bullets and number indicator: one dark pill in the middle */
+.swiper-slider .swiper .swiper-pagination.swiper-pagination-bullets,
+.swiper-slider .swiper .swiper-pagination.swiper-pagination-fraction {
+	left: 0;
+	right: 0;
+	width: fit-content;
+	max-width: calc(100% - 2em);
+	margin-inline: auto;
+	padding: 0.3em 0.65em;
+	border-radius: 2em;
+	background: var(--sw-ui-bg);
+	color: var(--sw-ui-color);
+	line-height: 1;
+	bottom: 8px; /* the pill stays inside the zone that the admin keeps free (8 + 28 + 8 px) */
+}
+.swiper-slider .swiper .swiper-pagination.swiper-pagination-fraction {
+	padding: 0.35em 0.8em;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+}
+.swiper-slider .swiper .swiper-pagination-bullet {
+	width: 9px;
+	height: 9px;
+	margin: 0 4px;
+	background: var(--sw-ui-inactive);
+	opacity: 1;
+	transition: transform 0.15s, background-color 0.15s;
+}
+.swiper-slider .swiper .swiper-pagination-bullet-active {
+	background: var(--sw-ui-accent);
+	transform: scale(1.3);
+}
+
+/* Progress bar: thicker, dark track, bright fill */
+.swiper-slider .swiper .swiper-pagination-progressbar {
+	--swiper-pagination-progressbar-size: 5px;
+	background: var(--sw-ui-bg);
+}
+.swiper-slider .swiper .swiper-pagination-progressbar .swiper-pagination-progressbar-fill { background: var(--sw-ui-accent); }
+
+/* Narrow slider: a button next to an arrow may wrap its label instead of running into the arrow (set by slider-init.js) */
+.sw-wrap .swiper-slide__button { white-space: normal; }
+
+/* Border, font weight, upper case, letter spacing and shadow of a single button (set in the admin, later rules win over the colors above) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-bdw:"] { border-width: var(--sw-b-bdw); border-style: solid; }
+.swiper-slide .swiper-slide__button[style*="--sw-b-bdc:"] { border-color: var(--sw-b-bdc); border-style: solid; }
+.swiper-slide .swiper-slide__button[style*="--sw-b-bdh:"]:is(:hover, :focus-visible) { border-color: var(--sw-b-bdh); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-bds:"] { border-style: var(--sw-b-bds); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-fw:"] { font-weight: var(--sw-b-fw); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-tt:"] { text-transform: var(--sw-b-tt); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ls:"] { letter-spacing: var(--sw-b-ls); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sh:soft"] { box-shadow: var(--sw-b-shx, 0px) var(--sw-b-shy, 4px) var(--sw-b-shb, 14px) color-mix(in srgb, var(--sw-b-shc, #000) calc(var(--sw-b-sha, 35) * 1%), transparent); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-sh:hard"] { box-shadow: var(--sw-b-shx, 4px) var(--sw-b-shy, 4px) var(--sw-b-shb, 0px) color-mix(in srgb, var(--sw-b-shc, #000) calc(var(--sw-b-sha, 85) * 1%), transparent); }
+
+/* Icon size, icon spacing and hover transition of a single button */
+.swiper-slide .swiper-slide__button[style*="--sw-b-isz:"] .swiper-slide__icon { width: var(--sw-b-isz); height: var(--sw-b-isz); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ig:"] { gap: var(--sw-b-ig); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-tr:"] { transition: background-color var(--sw-b-tr) ease, color var(--sw-b-tr) ease, border-color var(--sw-b-tr) ease, box-shadow var(--sw-b-tr) ease; }
+
+/* Gradient background of a single button (second color and angle; the hover color, if set, replaces the gradient on hover) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-bg2:"]:not([style*="--sw-b-bgh:"]),
+.swiper-slide .swiper-slide__button[style*="--sw-b-bg2:"][style*="--sw-b-bgh:"]:not(:hover):not(:focus-visible) {
+	background-image: linear-gradient(var(--sw-b-bgd, 0deg), var(--sw-b-bg), var(--sw-b-bg2));
+}
+
+/* Icon color (normal and on hover) and line width of a single button */
+.swiper-slide .swiper-slide__button[style*="--sw-b-icc:"] .swiper-slide__icon { color: var(--sw-b-icc); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ich:"]:is(:hover, :focus-visible) .swiper-slide__icon { color: var(--sw-b-ich); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-isw:"] .swiper-slide__icon { stroke-width: var(--sw-b-isw); }
+
+/* Shadow of the icon of a single button (drop-shadow follows the shape of the icon; set in the admin) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-ics:soft"] .swiper-slide__icon { filter: drop-shadow(var(--sw-b-icsx, 0px) var(--sw-b-icsy, 2px) var(--sw-b-icsb, 4px) color-mix(in srgb, var(--sw-b-icsc, #000) calc(var(--sw-b-icsa, 45) * 1%), transparent)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ics:hard"] .swiper-slide__icon { filter: drop-shadow(var(--sw-b-icsx, 2px) var(--sw-b-icsy, 2px) var(--sw-b-icsb, 0px) color-mix(in srgb, var(--sw-b-icsc, #000) calc(var(--sw-b-icsa, 80) * 1%), transparent)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ics:glow"] .swiper-slide__icon { filter: drop-shadow(var(--sw-b-icsx, 0px) var(--sw-b-icsy, 0px) var(--sw-b-icsb, 6px) color-mix(in srgb, var(--sw-b-icsc, currentColor) calc(var(--sw-b-icsa, 80) * 1%), transparent)); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ics:lift"] .swiper-slide__icon { filter: drop-shadow(var(--sw-b-icsx, 0px) var(--sw-b-icsy, -1px) var(--sw-b-icsb, 0px) color-mix(in srgb, var(--sw-b-icsc, #fff) calc(var(--sw-b-icsa, 60) * 1%), transparent)); }
+
+/* Animation of the icon while the mouse is over the button (set in the admin: --sw-b-ia = name, --sw-b-iad = duration) */
+@media (prefers-reduced-motion: no-preference) {
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:"] .swiper-slide__icon { transition: transform var(--sw-b-iad, 600ms) ease, filter var(--sw-b-iad, 600ms) ease; transform-origin: 50% 50%; }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:rotate"]:is(:hover, :focus-visible) .swiper-slide__icon { transform: rotate(360deg); }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:grow"]:is(:hover, :focus-visible) .swiper-slide__icon { transform: scale(1.35); }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:flip"]:is(:hover, :focus-visible) .swiper-slide__icon { transform: rotateY(180deg); }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:glow"]:is(:hover, :focus-visible) .swiper-slide__icon { filter: drop-shadow(0 0 .3em currentColor) drop-shadow(0 0 .6em currentColor); }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:spin"]:is(:hover, :focus-visible) .swiper-slide__icon { animation: sw-ia-spin var(--sw-b-iad, 600ms) linear infinite; }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:pulse"]:is(:hover, :focus-visible) .swiper-slide__icon { animation: sw-ia-pulse var(--sw-b-iad, 600ms) ease-in-out infinite; }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:bounce"]:is(:hover, :focus-visible) .swiper-slide__icon { animation: sw-ia-bounce var(--sw-b-iad, 600ms) ease-in-out infinite; }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:shake"]:is(:hover, :focus-visible) .swiper-slide__icon { animation: sw-ia-shake var(--sw-b-iad, 600ms) ease-in-out infinite; }
+	.swiper-slide .swiper-slide__button[style*="--sw-b-ia:wiggle"]:is(:hover, :focus-visible) .swiper-slide__icon { animation: sw-ia-wiggle var(--sw-b-iad, 600ms) ease-in-out infinite; }
+}
+@keyframes sw-ia-spin { to { transform: rotate(360deg); } }
+@keyframes sw-ia-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+@keyframes sw-ia-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-.3em); } }
+@keyframes sw-ia-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-.15em); } 75% { transform: translateX(.15em); } }
+@keyframes sw-ia-wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-18deg); } 75% { transform: rotate(18deg); } }
+
+/* Icon of a text block: above / below the text, or as a column left / right of it */
+.swiper-slide__block > .swiper-slide__bicon { display: block; line-height: 0; color: var(--sw-bi-c, inherit); }
+.swiper-slide__block > .swiper-slide__bicon--above { margin: 0 0 var(--sw-bi-g, 8px); }
+.swiper-slide__block > .swiper-slide__bicon--below { margin: var(--sw-bi-g, 8px) 0 0; }
+.swiper-slide__block:has(> .swiper-slide__bicon--left, > .swiper-slide__bicon--right) { display: flex; align-items: center; }
+.swiper-slide__block:has(> .swiper-slide__bicon--right) { flex-direction: row-reverse; }
+.swiper-slide__block > .swiper-slide__bicon--left, .swiper-slide__block > .swiper-slide__bicon--right { flex: none; }
+.swiper-slide__block > .swiper-slide__bicon--left { margin: 0 var(--sw-bi-g, 8px) 0 0; }
+.swiper-slide__block > .swiper-slide__bicon--right { margin: 0 0 0 var(--sw-bi-g, 8px); }
+.swiper-slide__block > .swiper-slide__btext { flex: 1 1 auto; min-width: 0; }
+.swiper-slide__block > .swiper-slide__bicon .swiper-slide__icon { width: var(--sw-bi-sz, 2em); height: var(--sw-bi-sz, 2em); stroke-width: var(--sw-bi-w, 2); }
+
+/* Text shadow of a text block (presets; the sliders override single values) */
+.swiper-slide__block[style*="--sw-ts:soft"], .swiper-slide__block span[style*="--sw-ts:soft"] { text-shadow: var(--sw-ts-x, 0px) var(--sw-ts-y, 2px) var(--sw-ts-b, 6px) color-mix(in srgb, var(--sw-ts-c, #000) calc(var(--sw-ts-a, 45) * 1%), transparent); }
+.swiper-slide__block[style*="--sw-ts:hard"], .swiper-slide__block span[style*="--sw-ts:hard"] { text-shadow: var(--sw-ts-x, 2px) var(--sw-ts-y, 2px) var(--sw-ts-b, 0px) color-mix(in srgb, var(--sw-ts-c, #000) calc(var(--sw-ts-a, 80) * 1%), transparent); }
+.swiper-slide__block[style*="--sw-ts:glow"], .swiper-slide__block span[style*="--sw-ts:glow"] { text-shadow: var(--sw-ts-x, 0px) var(--sw-ts-y, 0px) var(--sw-ts-b, 12px) color-mix(in srgb, var(--sw-ts-c, #000) calc(var(--sw-ts-a, 80) * 1%), transparent), var(--sw-ts-x, 0px) var(--sw-ts-y, 0px) calc(var(--sw-ts-b, 12px) * 2) color-mix(in srgb, var(--sw-ts-c, #000) calc(var(--sw-ts-a, 80) * 1%), transparent); }
+.swiper-slide__block[style*="--sw-ts:outline"], .swiper-slide__block span[style*="--sw-ts:outline"] {
+	--sw-tsl: color-mix(in srgb, var(--sw-ts-c, #000) calc(var(--sw-ts-a, 100) * 1%), transparent);
+	--sw-tsw: var(--sw-ts-x, 1px);
+	text-shadow: var(--sw-tsw) 0 var(--sw-ts-b, 0px) var(--sw-tsl), calc(var(--sw-tsw) * -1) 0 var(--sw-ts-b, 0px) var(--sw-tsl), 0 var(--sw-tsw) var(--sw-ts-b, 0px) var(--sw-tsl), 0 calc(var(--sw-tsw) * -1) var(--sw-ts-b, 0px) var(--sw-tsl);
+}
+.swiper-slide__block[style*="--sw-ts:lift"], .swiper-slide__block span[style*="--sw-ts:lift"] { text-shadow: var(--sw-ts-x, 0px) var(--sw-ts-y, -1px) var(--sw-ts-b, 0px) color-mix(in srgb, var(--sw-ts-c, #fff) calc(var(--sw-ts-a, 60) * 1%), transparent); }
+
+/* Text shadow of a single button (presets; the sliders override single values) */
+.swiper-slide .swiper-slide__button[style*="--sw-b-ts:soft"] { text-shadow: var(--sw-b-tsx, 0px) var(--sw-b-tsy, 2px) var(--sw-b-tsb, 6px) color-mix(in srgb, var(--sw-b-tsc, #000) calc(var(--sw-b-tsa, 45) * 1%), transparent); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ts:hard"] { text-shadow: var(--sw-b-tsx, 2px) var(--sw-b-tsy, 2px) var(--sw-b-tsb, 0px) color-mix(in srgb, var(--sw-b-tsc, #000) calc(var(--sw-b-tsa, 80) * 1%), transparent); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ts:glow"] { text-shadow: var(--sw-b-tsx, 0px) var(--sw-b-tsy, 0px) var(--sw-b-tsb, 12px) color-mix(in srgb, var(--sw-b-tsc, #000) calc(var(--sw-b-tsa, 80) * 1%), transparent), var(--sw-b-tsx, 0px) var(--sw-b-tsy, 0px) calc(var(--sw-b-tsb, 12px) * 2) color-mix(in srgb, var(--sw-b-tsc, #000) calc(var(--sw-b-tsa, 80) * 1%), transparent); }
+.swiper-slide .swiper-slide__button[style*="--sw-b-ts:outline"] {
+	--sw-b-tsl: color-mix(in srgb, var(--sw-b-tsc, #000) calc(var(--sw-b-tsa, 100) * 1%), transparent);
+	--sw-b-tsw: var(--sw-b-tsx, 1px);
+	text-shadow: var(--sw-b-tsw) 0 var(--sw-b-tsb, 0px) var(--sw-b-tsl), calc(var(--sw-b-tsw) * -1) 0 var(--sw-b-tsb, 0px) var(--sw-b-tsl), 0 var(--sw-b-tsw) var(--sw-b-tsb, 0px) var(--sw-b-tsl), 0 calc(var(--sw-b-tsw) * -1) var(--sw-b-tsb, 0px) var(--sw-b-tsl);
+}
+.swiper-slide .swiper-slide__button[style*="--sw-b-ts:lift"] { text-shadow: var(--sw-b-tsx, 0px) var(--sw-b-tsy, -1px) var(--sw-b-tsb, 0px) color-mix(in srgb, var(--sw-b-tsc, #fff) calc(var(--sw-b-tsa, 60) * 1%), transparent); }
+
+/* Own image of a text block (Styling > Image): shares the positions of the icon, the width is a share of the block */
+.swiper-slide__bicon--img { color: inherit; }
+.swiper-slide__bicon--img .swiper-slide__bimg { display: inline-block; max-width: 100%; height: auto; vertical-align: top; }
+.swiper-slide__bicon--img.swiper-slide__bicon--above .swiper-slide__bimg,
+.swiper-slide__bicon--img.swiper-slide__bicon--below .swiper-slide__bimg { width: var(--sw-bm-w, 50%); }
+.swiper-slide__block > .swiper-slide__bicon--img.swiper-slide__bicon--left,
+.swiper-slide__block > .swiper-slide__bicon--img.swiper-slide__bicon--right { width: var(--sw-bm-w, 50%); flex: none; }
+.swiper-slide__bicon--img.swiper-slide__bicon--left .swiper-slide__bimg,
+.swiper-slide__bicon--img.swiper-slide__bicon--right .swiper-slide__bimg { width: 100%; }
+
+/* Image element (img1 ... img4): the picture fills the box, its width is the width of the box */
+.swiper-slide__image { margin: 0; line-height: 0; }
+.swiper-slide__image .swiper-slide__bimg { display: block; width: 100%; height: auto; }
+
+/* Box of an image element (background, padding, corners, border, shadow; set by SwiperSlide::imageStyle) */
+.swiper-slide__image[style*="--sw-bg:"] { background: var(--sw-bg); padding: var(--sw-pad, 0) var(--sw-padx, var(--sw-pad, 0)); border-radius: var(--sw-rad, 0); box-sizing: border-box; overflow: hidden; }
+.swiper-slide__image[style*="--sw-bg2:"] { background: linear-gradient(var(--sw-bgd, 0deg), var(--sw-bg), var(--sw-bg2)); }
+.swiper-slide__image[style*="--sw-bdw:"] { border: var(--sw-bdw) var(--sw-bds, solid) var(--sw-bdc, currentColor); }
+.swiper-slide__image[style*="--sw-sh:soft"] { box-shadow: var(--sw-shx, 0px) var(--sw-shy, 4px) var(--sw-shb, 14px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 35) * 1%), transparent); }
+.swiper-slide__image[style*="--sw-sh:hard"] { box-shadow: var(--sw-shx, 4px) var(--sw-shy, 4px) var(--sw-shb, 0px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 85) * 1%), transparent); }
+
+/* Rotated image element (Styling > Rotation): the "rotate" property is independent of the transform of the appear / disappear effects */
+.swiper-slide__image[style*="--sw-rot:"] { rotate: var(--sw-rot); }
+
+/* Icon element (ico1 ... ico20): the icon fills the box, its size is the width of the box; the color is the text color or the chosen one */
+.swiper-slide__icon-el { margin: 0; line-height: 0; }
+.swiper-slide__icon-el[style*="--sw-rot:"] { rotate: var(--sw-rot); }
+/* Zoom of an icon or image element: it is z times as wide as its frame (--sw-zm on small screens) */
+.swiper-slide__icon-el[style*="--sw-z:"], .swiper-slide__image[style*="--sw-z:"] { --sw-ze: var(--sw-z); width: calc(100% * var(--sw-ze)); }
+@media (max-width: 767px) {
+	.swiper-slide__icon-el[style*="--sw-z:"], .swiper-slide__image[style*="--sw-z:"] { --sw-ze: var(--sw-zm, 1); }
+}
+.swiper-slide__iconbox, .swiper-slide__iconlink { display: block; width: 100%; color: inherit; text-decoration: none; }
+.swiper-slide__iconsvg { display: block; width: 100%; height: auto; aspect-ratio: 1; overflow: visible; }
+
+/* Animation switched off on mobile for single elements: they are simply there */
+@media (max-width: 767px) {
+	.swiper-slide-active .swiper-tl-nom[style*="--sw-tin:"] > * { animation: none !important; }
+	.swiper-tl.swiper-tl-nom, .swiper-slide-active .swiper-tl.swiper-tl-nom { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+
+/* Shapes of text blocks (Styling > Shape).
+   css shapes: pill, ellipse, circle, speech bubbles (rounded box, the tail is a small rotated square of fixed size).
+   svg shapes: inline SVG behind the text (class swiper-slide__shapesvg), the box keeps the proportion of the shape.
+   The box itself does not paint a background, border or shadow for svg shapes: the SVG draws them. A shadow follows the outline (drop-shadow). */
+.swiper-slide__block.swiper-slide__shape {
+	position: relative;
+	isolation: isolate;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	box-sizing: border-box;
+	width: var(--sw-ssz, auto);
+	max-width: 100%;
+}
+/* In a freely positioned element the box fills the frame; with a form size it is as wide as set and stands left, centered or right in the frame */
+.swiper-slide__content--free .swiper-slide__block.swiper-slide__shape[style*="--sw-bg:"] { width: var(--sw-ssz, 100%); }
+/* Zoom (Styling > Zoom): the whole block grows with its text. The width is multiplied by the zoom as well (the percentages are not
+   zoomed), so the text wraps exactly as without zoom and the box always grows with it. */
+/* Zoom: --sw-z on the desktop, --sw-zm on small screens (each view has its own value, default 1); it comes on top of the scaling to the slider width (desktop) or of the mobile scale, it does not replace them */
+@media (min-width: 768px) {
+	.swiper-slide .swiper-slide__block[style*="--sw-z:"] { --sw-ze: var(--sw-z); zoom: calc(var(--sw-ze) * var(--sw-w-scale, 1)); }
+}
+@media (max-width: 767px) {
+	.swiper-slide .swiper-slide__block[style*="--sw-z:"] { --sw-ze: var(--sw-zm, 1); zoom: calc(var(--sw-ze) * var(--sw-fs, calc(var(--swiper-slider-mobile-scale, 0.7) / 0.7 * var(--swiper-slider-mobile-auto, 1))) * var(--sw-m-scale, 1)); }
+}
+.swiper-slide .swiper-slide__block[style*="--sw-z:"] { width: max-content; max-width: calc(100% * var(--sw-ze)); min-width: min-content; } /* no clamp() with keywords: Firefox ignores it */
+.swiper-slide .swiper-slide__block.swiper-slide__shape[style*="--sw-z:"],
+.swiper-slide__content--free .swiper-slide__block.swiper-slide__shape[style*="--sw-z:"] { width: calc(100% * var(--sw-ze)); min-width: min-content; } /* the text never leaves the box */
+.swiper-slide__block.swiper-slide__shape.swiper-slide__align-left { margin-right: auto; }
+.swiper-slide__block.swiper-slide__shape.swiper-slide__align-center { margin-left: auto; margin-right: auto; }
+.swiper-slide__block.swiper-slide__shape.swiper-slide__align-right { margin-left: auto; }
+.swiper-slide__shape[style*="--sw-sh:soft"] { box-shadow: none; filter: drop-shadow(var(--sw-shx, 0px) var(--sw-shy, 4px) calc(var(--sw-shb, 14px) / 2) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 35) * 1%), transparent)); }
+.swiper-slide__shape[style*="--sw-sh:hard"] { box-shadow: none; filter: drop-shadow(var(--sw-shx, 4px) var(--sw-shy, 4px) calc(var(--sw-shb, 0px) / 2) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 85) * 1%), transparent)); }
+.swiper-slide__block.swiper-slide__shape--pill { border-radius: 999px; padding-inline: max(var(--sw-padx, var(--sw-pad, 16px)), 1.2em); }
+.swiper-slide__block.swiper-slide__shape--ellipse { border-radius: 50%; padding: calc(10% * var(--sw-k, 1)) calc(14% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--circle { border-radius: 50%; aspect-ratio: 1; padding: calc(14% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--bubble,
+.swiper-slide__block.swiper-slide__shape--bubble-r { margin-bottom: 1.1em; }
+/* Speech bubble tail: two triangles that lie completely outside the box (a ring for the border and the fill inside it),
+   so nothing overlaps and a transparent background shows no seams. */
+.swiper-slide__shape--bubble::before,
+.swiper-slide__shape--bubble::after,
+.swiper-slide__shape--bubble-r::before,
+.swiper-slide__shape--bubble-r::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 1.8em;
+	width: 1.1em;
+	height: 1.1em;
+	--sw-t: var(--sw-bdw, 0px);
+}
+.swiper-slide__shape--bubble-r::before,
+.swiper-slide__shape--bubble-r::after { left: auto; right: 1.8em; transform: scaleX(-1); }
+.swiper-slide__shape--bubble::before,
+.swiper-slide__shape--bubble-r::before {
+	background: var(--sw-bdc, currentColor);
+	clip-path: polygon(0 0, 0 100%, 100% 0, calc(100% - var(--sw-t) * 1.4142) 0, var(--sw-t) calc(100% - var(--sw-t) * 2.4142), var(--sw-t) 0);
+}
+.swiper-slide__shape--bubble::after,
+.swiper-slide__shape--bubble-r::after {
+	background: var(--sw-bg2, var(--sw-bg, #fff));
+	clip-path: polygon(var(--sw-t) 0, calc(100% - var(--sw-t) * 1.4142) 0, var(--sw-t) calc(100% - var(--sw-t) * 2.4142));
+}
+.swiper-slide__block.swiper-slide__shape--svg {
+	background: none !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	box-shadow: none;
+}
+.swiper-slide__shapesvg {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	z-index: -1;
+	overflow: visible;
+	pointer-events: none;
+}
+.swiper-slide__block.swiper-slide__shape--star5 { aspect-ratio: 95.1 / 90.5; padding: calc(31% * var(--sw-k, 1)) calc(23% * var(--sw-k, 1)) calc(15% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--star6 { aspect-ratio: 86.6 / 100.0; padding: calc(27% * var(--sw-k, 1)) calc(21% * var(--sw-k, 1)) calc(24% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--heart { aspect-ratio: 100 / 88; padding: calc(26% * var(--sw-k, 1)) calc(17% * var(--sw-k, 1)) calc(24% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--diamond { aspect-ratio: 100 / 100; padding: calc(25% * var(--sw-k, 1)) calc(23% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--hexagon { aspect-ratio: 100.0 / 86.6; padding: calc(17% * var(--sw-k, 1)) calc(15% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--triangle { aspect-ratio: 100 / 86.6; padding: calc(44% * var(--sw-k, 1)) calc(20% * var(--sw-k, 1)) calc(9% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--burst { aspect-ratio: 100.0 / 100.0; padding: calc(19% * var(--sw-k, 1)) calc(15% * var(--sw-k, 1)); }
+.swiper-slide__block.swiper-slide__shape--banner { padding: var(--sw-pad, 0.6em) calc(var(--sw-padx, var(--sw-pad, 0.6em)) + 6%); }
+/* A shape box is a column; an icon left or right of the text needs the row again (the rules above for the icon have less weight than the shape box) */
+.swiper-slide__block.swiper-slide__shape:has(> .swiper-slide__bicon--left, > .swiper-slide__bicon--right) { flex-direction: row; align-items: center; justify-content: center; }
+.swiper-slide__block.swiper-slide__shape:has(> .swiper-slide__bicon--right) { flex-direction: row-reverse; }
+
+/* Forms with a round or pointed outline always center their text, whatever the editor says */
+.swiper-slide__shape--center,
+.swiper-slide__shape--center :is(p, h1, h2, h3, h4, h5, h6, li, div) { text-align: center !important; }
+
+/* A form with a fixed proportion never grows taller than its proportion (text that does not fit would stretch the outline):
+   the outline stays undistorted, the text may reach over the edge */
+.swiper-slide__block.swiper-slide__shape:is(.swiper-slide__shape--circle, .swiper-slide__shape--ellipse, .swiper-slide__shape--star5, .swiper-slide__shape--star6, .swiper-slide__shape--heart, .swiper-slide__shape--diamond, .swiper-slide__shape--hexagon, .swiper-slide__shape--triangle, .swiper-slide__shape--burst) { min-height: 0; overflow-wrap: anywhere; }
+
+/* The pagination bar spans the whole width at the bottom of the slide and would cover the lower part of a button standing there
+   (hover and click only worked on the strip that is not covered). Only the dots themselves take the mouse. */
+.swiper-slider .swiper-pagination { pointer-events: none; }
+.swiper-slider .swiper-pagination-bullet { pointer-events: auto; }
+
+/* Slides that are not shown take no mouse (only in a running slider: the preview in the admin is not one): with the fade effect (and cube, flip, cards, creative) all slides lie on top of each other,
+   and the invisible buttons of a later slide would catch the hover and the click of the visible one. */
+.swiper-initialized:is(.swiper-fade, .swiper-cube, .swiper-flip, .swiper-cards, .swiper-creative) .swiper-slide:not(.swiper-slide-active) .swiper-slide__content > *,
+.swiper-initialized .swiper-slide:not(.swiper-slide-active):not(.swiper-slide-visible) .swiper-slide__content > * { pointer-events: none; }
+
+/* Own alignment of an element on small screens (class -m- is only set when it differs from the desktop): same rules as above */
+@media (max-width: 767px) {
+	.swiper-slide__content--align-m-left { text-align: left; }
+	.swiper-slide__content--align-m-center { text-align: center; }
+	.swiper-slide__content--align-m-right { text-align: right; }
+	.swiper-slide__content--align-m-left .swiper-slide__buttons { justify-content: flex-start; }
+	.swiper-slide__content--align-m-center .swiper-slide__buttons { justify-content: center; }
+	.swiper-slide__content--align-m-right .swiper-slide__buttons { justify-content: flex-end; }
+	.swiper-slide__align-m-left { text-align: left; }
+	.swiper-slide__align-m-center { text-align: center; }
+	.swiper-slide__align-m-right { text-align: right; }
+	.swiper-slide__buttons.swiper-slide__align-m-left { justify-content: flex-start; }
+	.swiper-slide__buttons.swiper-slide__align-m-center { justify-content: center; }
+	.swiper-slide__buttons.swiper-slide__align-m-right { justify-content: flex-end; }
+	.swiper-slide__block.swiper-slide__align-m-left[style*="--sw-bg:"] { margin-left: 0; margin-right: auto; }
+	.swiper-slide__block.swiper-slide__align-m-center[style*="--sw-bg:"] { margin-left: auto; margin-right: auto; }
+	.swiper-slide__block.swiper-slide__align-m-right[style*="--sw-bg:"] { margin-left: auto; margin-right: 0; }
+	.swiper-slide__content--align-m-left:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: flex-start; text-align: left; }
+	.swiper-slide__content--align-m-right:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: flex-end; text-align: right; }
+	.swiper-slide__content--align-m-center:is(.swiper-slide__content--buttons, [class*="swiper-slide__content--btn"]) .swiper-slide__button { display: flex; direction: ltr; justify-content: center; text-align: center; }
+	.swiper-slide__content--align-m-left .swiper-slide__block[style*="--sw-bg:"] { margin-left: 0; margin-right: auto; }
+	.swiper-slide__content--align-m-center .swiper-slide__block[style*="--sw-bg:"] { margin-left: auto; margin-right: auto; }
+	.swiper-slide__content--align-m-right .swiper-slide__block[style*="--sw-bg:"] { margin-left: auto; margin-right: 0; }
+	.swiper-slide__block.swiper-slide__shape.swiper-slide__align-m-left { margin-left: 0; margin-right: auto; }
+	.swiper-slide__block.swiper-slide__shape.swiper-slide__align-m-center { margin-left: auto; margin-right: auto; }
+	.swiper-slide__block.swiper-slide__shape.swiper-slide__align-m-right { margin-left: auto; margin-right: 0; }
+}
+
+/* Button on the full width of its frame on small screens (switch "Full width" of the mobile view) */
+@media (max-width: 767px) {
+	.swiper-slide__content .swiper-slide__buttons--full-m { display: flex; width: 100%; }
+	.swiper-slide .swiper-slide__content .swiper-slide__buttons--full-m .swiper-slide__button { flex: 1 1 auto; width: 100%; box-sizing: border-box; }
+	/* The height of the full width button is set in the admin; a button with CSS classes of its own keeps the padding of its classes */
+	.swiper-slide .swiper-slide__content .swiper-slide__buttons--full-m .swiper-slide__button:where(:not(.swiper-slide__button--own)) { padding-top: calc(var(--sw-b-pad, 0.6em) * var(--sw-b-fh, 1.5)); padding-bottom: calc(var(--sw-b-pad, 0.6em) * var(--sw-b-fh, 1.5)); }
+}
+
+/* Small screens: arrows and / or pagination switched off (switches below the preview in the admin) */
+@media (max-width: 767px) {
+	.swiper-slider--hide-nav-m .swiper-button-prev, .swiper-slider--hide-nav-m .swiper-button-next, .swiper-slider--hide-nav-m [class*="swiper-nav"] { display: none !important; }
+	.swiper-slider--hide-pag-m .swiper-pagination, .swiper-slider--hide-pag-m .swiper-pagination-wrap, .swiper-slider--hide-pag-m [class*="swiper-pagination"] { display: none !important; }
+}
+
+/* Own button label for the mobile view: both labels are in the markup, one of them is shown */
+.swiper-slide__label--m { display: none; }
+@media (max-width: 767px) {
+	.swiper-slide__label--d { display: none; }
+	.swiper-slide__label--m { display: inline; }
+}
+
+/* Icon font (module setting "Icon font folder"): a glyph instead of the inline SVG; the font itself is declared by the module */
+
+/* Shadow of the icon of an icon element (follows the outline of the icon, like the icon shadow of a button) */
+.swiper-slide__icon-el[style*="--sw-ics:soft"] .swiper-slide__iconsvg { filter: drop-shadow(var(--sw-icsx, 0px) var(--sw-icsy, 2px) var(--sw-icsb, 4px) color-mix(in srgb, var(--sw-icsc, #000) calc(var(--sw-icsa, 45) * 1%), transparent)); }
+.swiper-slide__icon-el[style*="--sw-ics:hard"] .swiper-slide__iconsvg { filter: drop-shadow(var(--sw-icsx, 2px) var(--sw-icsy, 2px) var(--sw-icsb, 0px) color-mix(in srgb, var(--sw-icsc, #000) calc(var(--sw-icsa, 80) * 1%), transparent)); }
+.swiper-slide__icon-el[style*="--sw-ics:glow"] .swiper-slide__iconsvg { filter: drop-shadow(var(--sw-icsx, 0px) var(--sw-icsy, 0px) var(--sw-icsb, 6px) color-mix(in srgb, var(--sw-icsc, currentColor) calc(var(--sw-icsa, 80) * 1%), transparent)); }
+.swiper-slide__icon-el[style*="--sw-ics:lift"] .swiper-slide__iconsvg { filter: drop-shadow(var(--sw-icsx, 0px) var(--sw-icsy, -1px) var(--sw-icsb, 0px) color-mix(in srgb, var(--sw-icsc, #fff) calc(var(--sw-icsa, 60) * 1%), transparent)); }
+
+/* Box of an icon element (background shape): background, gradient, border, shadow, form; the icon keeps a distance (% of the width of the box) to the edge */
+.swiper-slide__icon-el[style*="--sw-bg:"] { background: var(--sw-bg); box-sizing: border-box; }
+.swiper-slide__icon-el[style*="--sw-bg2:"] { background: linear-gradient(var(--sw-bgd, 0deg), var(--sw-bg), var(--sw-bg2)); }
+.swiper-slide__icon-el[style*="--sw-bdw:"] { border: var(--sw-bdw) var(--sw-bds, solid) var(--sw-bdc, currentColor); box-sizing: border-box; }
+.swiper-slide__icon-el[style*="--sw-sh:soft"] { box-shadow: var(--sw-shx, 0px) var(--sw-shy, 4px) var(--sw-shb, 14px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 35) * 1%), transparent); }
+.swiper-slide__icon-el[style*="--sw-sh:hard"] { box-shadow: var(--sw-shx, 4px) var(--sw-shy, 4px) var(--sw-shb, 0px) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 85) * 1%), transparent); }
+.swiper-slide__icon-el[style*="--sw-ish:circle"] { border-radius: 50%; }
+.swiper-slide__icon-el[style*="--sw-ish:round"] { border-radius: 22%; }
+.swiper-slide__icon-el:is([style*="--sw-bg:"], [style*="--sw-bdw:"], [style*="--sw-sh:"]) > :is(.swiper-slide__iconbox, .swiper-slide__iconlink) { padding: var(--sw-icp, 20%); box-sizing: border-box; }
+.swiper-slide__icon-el[style*="--sw-ish:squircle"] { border-radius: 36%; }
+.swiper-slide__icon-el[style*="--sw-ish:leaf"] { border-radius: 0 50% 0 50%; }
+/* Hexagon and burst badge are cut out with clip-path on the inner box (so the shadow can be a drop-shadow of the element); no border */
+.swiper-slide__icon-el:is([style*="--sw-ish:hex"], [style*="--sw-ish:burst"]) { background: none; border-width: 0; box-shadow: none; border-radius: 0; }
+.swiper-slide__icon-el:is([style*="--sw-ish:hex"], [style*="--sw-ish:burst"])[style*="--sw-bg:"] > :is(.swiper-slide__iconbox, .swiper-slide__iconlink) { background: var(--sw-bg); }
+.swiper-slide__icon-el:is([style*="--sw-ish:hex"], [style*="--sw-ish:burst"])[style*="--sw-bg2:"] > :is(.swiper-slide__iconbox, .swiper-slide__iconlink) { background: linear-gradient(var(--sw-bgd, 0deg), var(--sw-bg), var(--sw-bg2)); }
+.swiper-slide__icon-el[style*="--sw-ish:hex"] > :is(.swiper-slide__iconbox, .swiper-slide__iconlink) { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.swiper-slide__icon-el[style*="--sw-ish:burst"] > :is(.swiper-slide__iconbox, .swiper-slide__iconlink) { clip-path: polygon(50.0% 0.0%, 60.6% 10.4%, 75.0% 6.7%, 79.0% 21.0%, 93.3% 25.0%, 89.6% 39.4%, 100.0% 50.0%, 89.6% 60.6%, 93.3% 75.0%, 79.0% 79.0%, 75.0% 93.3%, 60.6% 89.6%, 50.0% 100.0%, 39.4% 89.6%, 25.0% 93.3%, 21.0% 79.0%, 6.7% 75.0%, 10.4% 60.6%, 0.0% 50.0%, 10.4% 39.4%, 6.7% 25.0%, 21.0% 21.0%, 25.0% 6.7%, 39.4% 10.4%); }
+.swiper-slide__icon-el:is([style*="--sw-ish:hex"], [style*="--sw-ish:burst"])[style*="--sw-sh:soft"] { filter: drop-shadow(var(--sw-shx, 0px) var(--sw-shy, 4px) calc(var(--sw-shb, 14px) / 2) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 35) * 1%), transparent)); }
+.swiper-slide__icon-el:is([style*="--sw-ish:hex"], [style*="--sw-ish:burst"])[style*="--sw-sh:hard"] { filter: drop-shadow(var(--sw-shx, 4px) var(--sw-shy, 4px) calc(var(--sw-shb, 0px) / 2) color-mix(in srgb, var(--sw-shc, #000) calc(var(--sw-sha, 85) * 1%), transparent)); }
+
+/* Keyboard focus: visible ring on arrows and bullets (built-in look) */
+.swiper-slider .swiper .swiper-button-prev:focus-visible,
+.swiper-slider .swiper .swiper-button-next:focus-visible,
+.swiper-slider .swiper .swiper-pagination-bullet:focus-visible {
+	outline: 3px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* Arrow size (setting "Arrow size"): medium is the normal size */
+.swiper-slider--arrows-s .swiper .swiper-button-prev,
+.swiper-slider--arrows-s .swiper .swiper-button-next { font-size: 12px; }
+.swiper-slider--arrows-l .swiper .swiper-button-prev,
+.swiper-slider--arrows-l .swiper .swiper-button-next { font-size: 21px; }
+
+/* Arrow size on small screens (setting "Arrow size on small screens"): smaller arrows, closer to the edge */
+.swiper-slider--arrows-s { --sw-arrow-fs: 12px; }
+.swiper-slider--arrows-l { --sw-arrow-fs: 21px; }
+@media (max-width: 767px) {
+	.swiper-slider[class*="swiper-slider--arrows-mk-"] .swiper .swiper-button-prev,
+	.swiper-slider[class*="swiper-slider--arrows-mk-"] .swiper .swiper-button-next { font-size: calc(var(--sw-arrow-fs, 16px) * var(--sw-arrow-mk, 1)); }
+	.swiper-slider[class*="swiper-slider--arrows-mk-"] .swiper .swiper-button-prev { left: var(--swiper-navigation-sides-offset, 8px); }
+	.swiper-slider[class*="swiper-slider--arrows-mk-"] .swiper .swiper-button-next { right: var(--swiper-navigation-sides-offset, 8px); }
+}
+.swiper-slider--arrows-mk-85 { --sw-arrow-mk: 0.85; }
+.swiper-slider--arrows-mk-75 { --sw-arrow-mk: 0.75; }
+.swiper-slider--arrows-mk-60 { --sw-arrow-mk: 0.6; }
+.swiper-slider--arrows-mk-50 { --sw-arrow-mk: 0.5; }
+
+/* ------------------------------------------------------------------
+   Look of arrows and pagination (settings "Arrow design" / "Pagination design"); dark is the normal look above.
+   The values are set on the elements themselves, so arrows and pagination can differ.
+   ------------------------------------------------------------------ */
+.swiper-slider--nav-light .swiper-button-prev, .swiper-slider--nav-light .swiper-button-next {
+	--sw-ui-bg: rgba(255, 255, 255, 0.6); --sw-ui-bg-hover: rgba(255, 255, 255, 0.9); --sw-ui-color: #111;
+}
+.swiper-slider--nav-bare-light .swiper-button-prev, .swiper-slider--nav-bare-light .swiper-button-next,
+.swiper-slider--nav-bare-dark .swiper-button-prev, .swiper-slider--nav-bare-dark .swiper-button-next {
+	--sw-ui-bg: transparent; --sw-ui-bg-hover: transparent;
+}
+.swiper-slider--nav-bare-light .swiper-button-prev, .swiper-slider--nav-bare-light .swiper-button-next { --sw-ui-color: #fff; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6)); }
+.swiper-slider--nav-bare-dark .swiper-button-prev, .swiper-slider--nav-bare-dark .swiper-button-next { --sw-ui-color: #111; filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.85)); }
+.swiper-slider[class*="swiper-slider--nav-bare"] .swiper .swiper-button-prev,
+.swiper-slider[class*="swiper-slider--nav-bare"] .swiper .swiper-button-next { box-shadow: none; }
+.swiper-slider[class*="swiper-slider--nav-bare"] .swiper .swiper-button-prev:hover,
+.swiper-slider[class*="swiper-slider--nav-bare"] .swiper .swiper-button-next:hover { box-shadow: none; opacity: 0.75; }
+
+.swiper-slider--pag-light .swiper-pagination {
+	--sw-ui-bg: rgba(255, 255, 255, 0.6); --sw-ui-color: #111; --sw-ui-inactive: rgba(0, 0, 0, 0.35); --sw-ui-accent: #111;
+}
+.swiper-slider--pag-bare-light .swiper-pagination {
+	--sw-ui-bg: transparent; --sw-ui-color: #fff; --sw-ui-inactive: rgba(255, 255, 255, 0.55); --sw-ui-accent: #fff;
+	filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6));
+}
+.swiper-slider--pag-bare-dark .swiper-pagination {
+	--sw-ui-bg: transparent; --sw-ui-color: #111; --sw-ui-inactive: rgba(0, 0, 0, 0.35); --sw-ui-accent: #111;
+	filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.85));
+}
+
+/* Pagination size (setting "Pagination size"): dots and number are scaled as a whole from the bottom center, the progress bar changes its thickness */
+.swiper-slider--pag-size-s .swiper-pagination:not(.swiper-pagination-progressbar) { transform: scale(0.75); transform-origin: center bottom; }
+.swiper-slider--pag-size-l .swiper-pagination:not(.swiper-pagination-progressbar) { transform: scale(1.35); transform-origin: center bottom; }
+.swiper-slider--pag-size-s .swiper .swiper-pagination-progressbar { --swiper-pagination-progressbar-size: 3px; }
+.swiper-slider--pag-size-l .swiper .swiper-pagination-progressbar { --swiper-pagination-progressbar-size: 8px; }
+
+/* ------------------------------------------------------------------
+   Strip designs ("Light symbol on a dark transparent strip" / "Dark symbol on a light transparent strip"):
+   the area at the edge that the editor keeps free for the arrows (left and right, full height) or the pagination
+   (bottom, full width) gets a semi-transparent strip, so that elements without a background stay readable beside it.
+   The strip is a pseudo element of the arrow / pagination and takes no mouse. --sw-nav-k / --sw-pag-k undo the scaling of the size setting.
+   ------------------------------------------------------------------ */
+.swiper-slider--nav-strip-dark .swiper-button-prev, .swiper-slider--nav-strip-dark .swiper-button-next,
+.swiper-slider--nav-strip-light .swiper-button-prev, .swiper-slider--nav-strip-light .swiper-button-next {
+	--sw-ui-bg: transparent; --sw-ui-bg-hover: transparent;
+}
+.swiper-slider--nav-strip-dark .swiper-button-prev, .swiper-slider--nav-strip-dark .swiper-button-next { --sw-ui-color: #fff; --sw-strip: rgba(0, 0, 0, 0.45); }
+.swiper-slider--nav-strip-light .swiper-button-prev, .swiper-slider--nav-strip-light .swiper-button-next { --sw-ui-color: #111; --sw-strip: rgba(255, 255, 255, 0.55); }
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper .swiper-button-prev,
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper .swiper-button-next { box-shadow: none; }
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper .swiper-button-prev:hover,
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper .swiper-button-next:hover { box-shadow: none; transform: none; }
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper-button-prev::before,
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper-button-next::before {
+	content: ""; position: absolute; z-index: -1; pointer-events: none;
+	top: -4000px; bottom: -4000px;
+	width: calc(100% + (var(--swiper-navigation-sides-offset, 12px) + 8px) / var(--sw-nav-k, 1));
+	background: var(--sw-strip);
+}
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper-button-prev::before { left: calc(var(--swiper-navigation-sides-offset, 12px) / var(--sw-nav-k, 1) * -1); }
+.swiper-slider[class*="swiper-slider--nav-strip"] .swiper-button-next::before { right: calc(var(--swiper-navigation-sides-offset, 12px) / var(--sw-nav-k, 1) * -1); }
+
+/* Pagination: no pill, the strip lies behind the dots / the number. A progress bar has no strip (it looks like the dark / light design). */
+.swiper-slider--pag-strip-dark .swiper-pagination, .swiper-slider--pag-strip-light .swiper-pagination { --sw-ui-bg: transparent; }
+.swiper-slider--pag-strip-dark .swiper-pagination { --sw-ui-color: #fff; --sw-ui-inactive: rgba(255, 255, 255, 0.55); --sw-ui-accent: #fff; --sw-strip: rgba(0, 0, 0, 0.45); }
+.swiper-slider--pag-strip-light .swiper-pagination { --sw-ui-color: #111; --sw-ui-inactive: rgba(0, 0, 0, 0.35); --sw-ui-accent: #111; --sw-strip: rgba(255, 255, 255, 0.55); }
+.swiper-slider--pag-strip-dark .swiper-pagination-progressbar { --sw-ui-bg: rgba(0, 0, 0, 0.4); }
+.swiper-slider--pag-strip-light .swiper-pagination-progressbar { --sw-ui-bg: rgba(255, 255, 255, 0.6); }
+.swiper-slider[class*="swiper-slider--pag-strip"] .swiper-pagination:not(.swiper-pagination-progressbar)::before {
+	content: ""; position: absolute; z-index: -1; pointer-events: none;
+	left: -5000px; right: -5000px;
+	top: calc(-8px / var(--sw-pag-k, 1)); bottom: calc(-8px / var(--sw-pag-k, 1));
+	background: var(--sw-strip);
+}
+.swiper-slider--pag-size-s { --sw-pag-k: 0.75; }
+.swiper-slider--pag-size-l { --sw-pag-k: 1.35; }

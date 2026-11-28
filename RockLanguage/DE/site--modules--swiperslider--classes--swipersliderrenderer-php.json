@@ -1,0 +1,30 @@
+{
+    "file": "site/modules/SwiperSlider/classes/SwiperSliderRenderer.php",
+    "textdomain": "site--modules--swiperslider--classes--swipersliderrenderer-php",
+    "translations": {
+        "844e665f1e16a2774d4fdf8adfe4c246": {
+            "text": "Vorheriges Slide"
+        },
+        "9d636c6a540e6ecb5dfe6b278fc7c110": {
+            "text": "Nächstes Slide"
+        },
+        "c60b48bfc035a049ac53247d951e834f": {
+            "text": "Das ist das erste Slide"
+        },
+        "b012879db281086705619edcbee2cb81": {
+            "text": "Das ist das letzte Slide"
+        },
+        "deee084945c1922c66e5194013f2880b": {
+            "text": "Zu Slide {{index}}"
+        },
+        "3d9006551307d6e19320866615155f2f": {
+            "text": "Slide {{index}} von {{slidesLength}}"
+        },
+        "5ec0de0c7404b2405a4d1a338be84b62": {
+            "text": "Bilderslider"
+        },
+        "2d9b9a764fb0be4be10e1b2fce63f561": {
+            "text": "Slider"
+        }
+    }
+}

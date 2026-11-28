@@ -1,0 +1,17 @@
+{
+  "name": "processwire-swiperslider",
+  "private": true,
+  "description": "Dev dependencies for the JavaScript tests of the SwiperSlider module (not needed to run the module).",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:all": "vitest run && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "axe-core": "^4.10.0",
+    "jsdom": "^26.0.0",
+    "vitest": "^3.0.0"
+  }
+}

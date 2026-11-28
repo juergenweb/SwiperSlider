@@ -1,0 +1,21 @@
+{
+    "file": "site/modules/SwiperSlider/classes/SwiperSliderIconSet.php",
+    "textdomain": "site--modules--swiperslider--classes--swiperslidericonset-php",
+    "translations": {
+        "89e612ae6f56e8bc9686bd7810d47a45": {
+            "text": "Der Ordner muss innerhalb von /site/ liegen, z. B. site/templates/icons/fontawesome/svgs"
+        },
+        "4f99da5b4459ce06f1d487ea658f5234": {
+            "text": "Ordner nicht gefunden: %s"
+        },
+        "b9f53bd88e3b9f91d37d60cf3b39790b": {
+            "text": "Im Ordner wurden keine SVG-Dateien gefunden."
+        },
+        "e689448034235b4f88529afbe5c3e586": {
+            "text": "Die SVG-Dateien im Ordner konnten nicht gelesen werden."
+        },
+        "858629ad2934694047a6277caeeb3c35": {
+            "text": "Zum Lesen von SVG-Dateien wird die PHP-Erweiterung DOM benötigt."
+        }
+    }
+}
