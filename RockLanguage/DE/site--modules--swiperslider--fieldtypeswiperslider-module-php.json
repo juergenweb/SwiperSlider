@@ -1,462 +1,423 @@
 {
- "file": "site/modules/SwiperSlider/FieldtypeSwiperSlider.module.php",
- "textdomain": "site--modules--swiperslider--fieldtypeswiperslider-module-php",
- "translations": {
-  "4e434923c8a2993ef985188d997b77e5": {
-   "text": "Slider-Verhalten"
-  },
-  "b1a842f9386b91c5ba4491260f13bceb": {
-   "text": "Standardwerte für dieses Feld. Jeder Wert kann beim Aufruf von render() überschrieben werden."
-  },
-  "042907afc77a315effee2e6533f5fc96": {
-   "text": "Übergangseffekt"
-  },
-  "6160a53ece50ce6d4f5ef4452549835e": {
-   "text": "Slide"
-  },
-  "04e0385c10aefee8e4681617d2f3ef40": {
-   "text": "Überblenden"
-  },
-  "a296104f0c61a9cf39f4824d05315e12": {
-   "text": "Würfel"
-  },
-  "e8b4b2443c2f0e19957e1e77c3c92c12": {
-   "text": "Coverflow"
-  },
-  "9ffbd422925a6839ee820ddbc59278c5": {
-   "text": "Umblättern"
-  },
-  "cd81f9f55969c822377f076017bb3484": {
-   "text": "Karten"
-  },
-  "7b52623118a8703d87f47342a380ac92": {
-   "text": "Kreativ: Zoom"
-  },
-  "124e23f0d35138dcc49ccc19993b8a21": {
-   "text": "Kreativ: Stapel"
-  },
-  "c791c997cee65c2307e6b4c57001d687": {
-   "text": "Kreativ: Kippen"
-  },
-  "567796c53e1f00445fae35865510a7ac": {
-   "text": "Übergangsgeschwindigkeit (ms)"
-  },
-  "89d7b10cb4238977d2b523dfd9ea7745": {
-   "text": "Endlosschleife"
-  },
-  "05b1dc77590105a18fc4c02526fe0c7a": {
-   "text": "Autoplay"
-  },
-  "6537547cb4a0c83f3e313cbae880127a": {
-   "text": "Autoplay-Verzögerung (ms)"
-  },
-  "8836d88aaad538c39647aab768d91932": {
-   "text": "Bei Mouseover pausieren"
-  },
-  "3528bc54a2ea988a18b739d7b555778f": {
-   "text": "Pfeile für vorheriges/nächstes Slide anzeigen"
-  },
-  "cbb81506a7fe3ef03f7a89c76c52131a": {
-   "text": "Seitennavigation"
-  },
-  "6adf97f83acf6453d4a6a4b1070f3754": {
-   "text": "Keine"
-  },
-  "1411e2631996697a68c519df86f578b9": {
-   "text": "Punkte"
-  },
-  "1900479ff00221491df01f6335b393eb": {
-   "text": "Zähler (1 / 5)"
-  },
-  "5c62df66d04dc944f18516f8cd6681aa": {
-   "text": "Fortschrittsbalken"
-  },
-  "3d342331db46cdadf399dda8ba6ed14d": {
-   "text": "Tastatursteuerung"
-  },
-  "edebdb1d87587b796a08c119a6f5950f": {
-   "text": "Slides pro Ansicht"
-  },
-  "b0ff177736fad9dd72c6a301ead98b55": {
-   "text": "Slides pro Ansicht ab 768px (0 = gleich)"
-  },
-  "1e98b524e4029569a1a7e3ae6e5a49d2": {
-   "text": "Slides pro Ansicht ab 1200px (0 = gleich)"
-  },
-  "a7952f7ce30f3889b2fe3cb6edd25ba4": {
-   "text": "Abstand zwischen den Slides (px)"
-  },
-  "e47ea713a81765af413227378b9de75d": {
-   "text": "Greifen-Mauszeiger"
-  },
-  "e3561fbbb3f9dc4343d246bad8eea32f": {
-   "text": "Keines (eingebautes Aussehen)"
-  },
-  "dc182143330ce0b3a9da1460df471560": {
-   "text": "Schlichte Gestaltung"
-  },
-  "e07683c6c45746a5932791a876d7be03": {
-   "text": "Entfernt das eingebaute Button-Aussehen (Farben, Innenabstand, Rahmen). Immer aktiv, wenn eine Voreinstellung gewählt ist."
-  },
-  "7562028d2c1c078c7f2f8a3a3dc82af5": {
-   "text": "Button-Klasse"
-  },
-  "52ff4412746af34720e9b8608c28ab89": {
-   "text": "Wird jedem Button hinzugefügt, z. B. uk-button uk-button-primary. Jeder Button kann weitere Klassen ergänzen."
-  },
-  "2d48e59433c56a8bc1c6c4bc80be4abe": {
-   "text": "Bilder im Frontend"
-  },
-  "a6a9cb949ede268310fb522b512f479a": {
-   "text": "Bildbreiten (srcset)"
-  },
-  "b17b8f815da64f9a2a5ac941dc481c4b": {
-   "text": "Pixelbreiten, durch Komma getrennt, z. B. 480,768,1200,1920"
-  },
-  "0cdc1008766d78c14a30bd34fb5f29bb": {
-   "text": "Bildverhältnis"
-  },
-  "57119da7e2f6507227ddadd0d77de564": {
-   "text": "z. B. 3:1. Leer lassen, um das ursprüngliche Verhältnis zu behalten."
-  },
-  "e2ea93e421fc30c86a1a49dcb3834bd6": {
-   "text": "Bildbreiten für Mobilgeräte"
-  },
-  "4fd884571aa95af475c18f75ec24f5cb": {
-   "text": "Breiten des Bildes auf kleinen Bildschirmen (eigenes Mobilbild oder Hauptbild)."
-  },
-  "2a5633477d79fbf6b38b2c029853e385": {
-   "text": "Bildverhältnis für Mobilgeräte"
-  },
-  "ccab618acedc7757269d0a2dfec6024a": {
-   "text": "z. B. 4:3. Auf kleinen Bildschirmen wird jedes Slide auf dieses Verhältnis zugeschnitten. Leer lassen für keinen zusätzlichen Zuschnitt."
-  },
-  "acce0e647c36a3bf83d343c55b409b73": {
-   "text": "Mobil-Umbruchpunkt (max. Breite, px)"
-  },
-  "11076ed92b96032020731db51cdbd911": {
-   "text": "WebP-Versionen verwenden"
-  },
-  "8a57125d9632d67dceeb656d332cc849": {
-   "text": "Slide-Inhalt"
-  },
-  "f17a4da4f1e0709c9a7e4cb9f8dcbe6e": {
-   "text": "Textblöcke pro Slide (1-8)"
-  },
-  "3cbf64ce69b2751cb7ecbb431924726a": {
-   "text": "Maximale Anzahl Buttons pro Slide (0 = unbegrenzt)"
-  },
-  "831b3ad41ee7653bc6ee7ec95bd52363": {
-   "text": "Button-Stile"
-  },
-  "ea6b6016588e015b69d2128b23d16094": {
-   "text": "Liste durch Komma getrennt, z. B. primary,secondary. Jeder Eintrag wird zur CSS-Klasse swiper-slide__button--NAME."
-  },
-  "7cad8a2e0cb705ffd3195e44bc870851": {
-   "text": "Farbpalette"
-  },
-  "d57403a03995609162766ce7e2dc1e36": {
-   "text": "Farben für Texthintergründe und für den Textfarben-Button der Editoren. Eine pro Zeile: Name|#rrggbb"
-  },
-  "f4f761a8bae10dbbd5b55361f669e2a5": {
-   "text": "Hintergründe können zusätzlich jede beliebige Farbe verwenden. In den Editoren werden für Text nur diese Farben angeboten."
-  },
-  "5565ed51870f199e70cd55cea7c0e987": {
-   "text": "Innenabstand des Hintergrunds (px)"
-  },
-  "ac9e29613db7041ea4ade9da61647a30": {
-   "text": "Eckenradius des Hintergrunds (px)"
-  },
-  "eb17b933ba227426381364564193889c": {
-   "text": "Textgröße auf Mobilgeräten (%)"
-  },
-  "b277900febc90956888fe6cf0ba1f652": {
-   "text": "Auf kleinen Bildschirmen (unter 767px) werden Textblöcke und Buttons auf diese Größe skaliert. 100 = keine Änderung. Jedes Slide kann sie pro Element in der Mobilvorschau überschreiben."
-  },
-  "a676301dd453ba82b4d40eefa7758b1f": {
-   "text": "Schriftgrößen im Editor (px)"
-  },
-  "1c0b36e2934e964fb612df348cd6cd71": {
-   "text": "Größen, die das Schriftgrößen-Menü der Text-Editoren anbietet, durch Komma getrennt."
-  },
-  "9e1d55e83e27559d75539847fa407cc2": {
-   "text": "Schriftarten im Editor"
-  },
-  "f0a124c07a600669b21253392b182083": {
-   "text": "Schriften, die das Schriftart-Menü der Text-Editoren anbietet. Eine pro Zeile: Bezeichnung|CSS-font-family"
-  },
-  "15405836c41bbbeee599d07aeb285033": {
-   "text": "Beispiel: Poppins|Poppins, sans-serif. Eine Schrift erscheint im Frontend nur, wenn deine Website sie lädt."
-  },
-  "dfdf71cc58ddbb3e0763616ced0d987f": {
-   "text": "Admin-Vorschau"
-  },
-  "d590157941c78bfb5b37b79efded0863": {
-   "text": "Desktop-Designbreite (px)"
-  },
-  "3858af2d867752ceafb4fd53e4b02e19": {
-   "text": "Die Slider-Breite, bei der der Text seine volle Größe hat. Die Admin-Vorschau wird so breit gezeichnet, und auf der Website schrumpft der Text proportional, wenn der Slider schmaler ist (Tablets, kleine Fenster). Lege die Breite des Sliders in deinem Layout fest (z. B. seine Inhaltsspalte)."
-  },
-  "d8e1f42bf8249273ed2a6d0268959e38": {
-   "text": "Eigene Schriften"
-  },
-  "f4a3dd1bd50d370e2db9b8e940b04bdc": {
-   "text": "Schriften, die du hinzufügst, werden im Schriftart-Menü der Editoren angeboten und automatisch auf der Website geladen, aber nur, wenn ein Slide sie verwendet."
-  },
-  "fb1aec5337ee01360a87bbcbe92de06d": {
-   "text": "Schriften-Ordner (relativ zu /site/)"
-  },
-  "c28a2a86f73f9fa57dd2dcb5e10306ab": {
-   "text": "Lege Schriftdateien (woff2, woff, ttf, otf) in diesen Ordner, sie werden automatisch gefunden. Benenne sie wie Montserrat-700-italic.woff2 oder Montserrat-BoldItalic.woff2."
-  },
-  "e45fe3422a871a49b8f554a8c06fac32": {
-   "text": "Ordner: "
-  },
-  "e0417cb0486719f9faa4663af51e18e6": {
-   "text": "Schriften im Ordner"
-  },
-  "d6c8a66eb7739cd70e31c4f7d690dbe2": {
-   "text": "Noch keine Schriften im Ordner."
-  },
-  "9d69a22e63cd92a01c408ddb145cbdf8": {
-   "text": "Website durchsuchen"
-  },
-  "0f02ce88b8e617cc77cc2b243066975d": {
-   "text": "Durchsucht /site/templates und /site/assets nach Schriftdateien und nach @font-face-Regeln in CSS-Dateien. Das Formular wird gespeichert, danach erscheint das Ergebnis unten."
-  },
-  "47def7f18fde4bf77c4d431a53c310bc": {
-   "text": "Website nach Schriften durchsuchen"
-  },
-  "76757222d6149aa77dad34d3f3cbd30f": {
-   "text": "Auf der Website gefundene Schriften"
-  },
-  "c4f05b882f114b21be075e875c9f2585": {
-   "text": "Hake die Schriften an, die in den Editoren verfügbar sein sollen. Mit (CSS) markierte Schriften lädt deine Website bereits, für die anderen schreibt das Modul die @font-face-Regeln."
-  },
-  "ef556c8b2e5c15340a97ed54a1c443fc": {
-   "text": "Prüfe, ob die Lizenz einer Schrift die Verwendung auf einer Website erlaubt."
-  },
-  "b30e680d65b569f09967c8fa52c7a961": {
-   "text": "Noch nichts gefunden. Verwende oben „Website nach Schriften durchsuchen“."
-  },
-  "98ce646770f095d0c75c68efb6f0a35f": {
-   "text": "WebP ist ein modernes Bildformat, das bei gleicher sichtbarer Qualität meist 25–35 % kleiner ist als JPG oder PNG. Ist die Option eingeschaltet, zeigt der Slider von jedem verkleinerten Slide-Bild die WebP-Version (alle Größen des srcset). Die Seite lädt dadurch schneller, besonders auf Mobilgeräten. ProcessWire erstellt die WebP-Dateien beim ersten Bedarf und legt sie neben den anderen Bildvarianten ab; deine Originalbilder bleiben unverändert. Voraussetzung ist ein Server, dessen Bildbibliothek WebP unterstützt (GD oder ImageMagick). Alle aktuellen Browser können WebP anzeigen."
-  },
-  "194b81c5d1787fb2d7cd1e2a49635070": {
-   "text": "Auf diesem Server nicht verfügbar: Die Bildbibliothek (GD oder ImageMagick) kann keine WebP-Bilder erzeugen. Bitte beim Hosting-Anbieter die WebP-Unterstützung in PHP aktivieren. Bis dahin verwendet der Slider die normalen Bilddateien."
-  },
-  "6feebca73c0a14551766d8361bc91947": {
-   "text": "Pfeile auf kleinen Bildschirmen ausblenden"
-  },
-  "8bd52fabce32b408ba7cfc492365db9d": {
-   "text": "Pagination auf kleinen Bildschirmen ausblenden"
-  },
-  "d829d3228182941663a0f2b7a24aaa7a": {
-   "text": "Wirkt nur auf die Pagination, die Vor-/Zurück-Navigation und den Slider-Container. Alle Elemente innerhalb eines Slides behalten das Aussehen, das im Slide-Editor eingestellt ist."
-  },
-  "99c18e905a29abacd1d087aa6b109859": {
-   "text": "Wie die Slides wechseln. Slide schiebt seitlich, Fade blendet über, Cube, Flip und Cards sind 3D-Übergänge, Coverflow und die Creative-Effekte stapeln oder kippen die Slides. Fade, Cube, Flip und Cards sind für eine Slide pro Ansicht gedacht."
-  },
-  "bf8b23b4a1e60dd5ad182fed09d01909": {
-   "text": "Dauer des Wechsels von einer Slide zur nächsten in Millisekunden. 600 = 0,6 Sekunden, 0 = keine Animation."
-  },
-  "923d00ba19a5dc04230a0cd5bf8d3307": {
-   "text": "Wenn aktiv, läuft der Slider von der letzten Slide ohne Halt zur ersten und zurück. Wenn aus, endet er bei der ersten und der letzten Slide."
-  },
-  "affb8bb2ef5a0de4a1bd9f1926b403f1": {
-   "text": "Wechselt automatisch zur nächsten Slide, ohne dass der Besucher klicken muss."
-  },
-  "aeead3a5d193400b3cd561c389aaa379": {
-   "text": "Wie lange eine Slide sichtbar bleibt, bevor der Slider weiterwechselt, in Millisekunden (5000 = 5 Sekunden). Wird nur mit Autoplay verwendet."
-  },
-  "f7c6ca8831de7dad815996d39cb89a9e": {
-   "text": "Hält den automatischen Wechsel an, solange sich der Mauszeiger über dem Slider befindet. Wird nur mit Autoplay verwendet."
-  },
-  "553e6e96821f72dcb963c9e1e8c98686": {
-   "text": "Zeigt die Pfeile für vorherige und nächste Slide an den Seiten des Sliders."
-  },
-  "6a24cd6c67700f1eb6ef0f4242529307": {
-   "text": "Zeigt, wo sich der Besucher befindet: Bullets = ein Punkt pro Slide, Fraction = eine Zahl wie 1 / 5, Progress bar = ein Balken, der sich füllt. Bei None wird nichts angezeigt."
-  },
-  "e41af072f291ed6717c1ce16ed903e19": {
-   "text": "Erlaubt Besuchern, die Slide mit den Pfeiltasten links und rechts der Tastatur zu wechseln."
-  },
-  "6ab68bc2fe2e352c3ff6af5f3eca05e9": {
-   "text": "Anzahl der sichtbaren Slides ab einer Bildschirmbreite von 768px. 0 = wie der Wert darüber."
-  },
-  "253bc1af57b3a5360914b291a531bc59": {
-   "text": "Anzahl der sichtbaren Slides ab einer Bildschirmbreite von 1200px. 0 = wie der Wert für 768px."
-  },
-  "c81fb729130aabc67414baf6ec9e6571": {
-   "text": "Abstand zwischen zwei benachbarten Slides in Pixel. Nur sichtbar, wenn mehr als eine Slide gleichzeitig gezeigt wird."
-  },
-  "ec4cf74e53eee6250bb7c82c8091fd6d": {
-   "text": "Zeigt über dem Slider einen Hand-Cursor, damit Besucher erkennen, dass er mit der Maus gezogen werden kann."
-  },
-  "ed50527d0b6270eaff574629c2d668ea": {
-   "text": "Blendet die Pfeile für vorherige und nächste Slide auf kleinen Bildschirmen (Smartphones) aus, wo Wischen genügt."
-  },
-  "f713e2c951722a6642f2dfc69c5a5b43": {
-   "text": "Blendet die Pagination (Punkte, Zahl oder Balken) auf kleinen Bildschirmen (Smartphones) aus."
-  },
-  "2ea3090199bb03983f3feec200469329": {
-   "text": "Die Breiten in Pixel, in denen jedes Slide-Bild erzeugt wird. Der Browser wählt die kleinste ausreichend große (srcset). Mehr Breiten passen genauer, erzeugen aber mehr Dateien."
-  },
-  "04854282514720213cb2ca47fb6a279f": {
-   "text": "Seitenverhältnis, auf das die Slide-Bilder auf größeren Bildschirmen zugeschnitten werden, als Breite:Höhe (3:1 = sehr breit, 16:9 = Videoformat). Leer behält das Originalverhältnis."
-  },
-  "2709d6aa8fbe6ab708d9f2bb3fa79541": {
-   "text": "Die Breiten in Pixel, in denen das Bild für kleine Bildschirme erzeugt wird (das eigene Mobilbild, sonst das Hauptbild)."
-  },
-  "08be0157a27c20abe2fe16730684abd7": {
-   "text": "Seitenverhältnis, auf das die Slides auf kleinen Bildschirmen zugeschnitten werden, als Breite:Höhe (4:3 = fast quadratisch). Leer bedeutet kein zusätzlicher Zuschnitt."
-  },
-  "fec3b95778b87ce813c8f4d7a6658eb2": {
-   "text": "Bildschirme bis zu dieser Breite in Pixel gelten als klein: Sie erhalten das Mobilbild, das mobile Seitenverhältnis, die mobile Textgröße und die mobilen Einstellungen der Elemente."
-  },
-  "14f52ccae1007482161c48f7b74a5c1b": {
-   "text": "Wie viele Textblöcke jede Slide im Editor anbietet, von 1 bis 8. Jeder Textblock ist ein eigenes Element, das Sie in der Vorschau platzieren."
-  },
-  "9335cad61840e5bea3b14b4c94120cd1": {
-   "text": "Begrenzt die Anzahl der Buttons pro Slide im Editor (höchstens 20). 0 bedeutet keine Begrenzung."
-  },
-  "083c918af4184eb58931f43bb11df6f2": {
-   "text": "Abstand zwischen Text und Rand eines Text-Hintergrunds in Pixel. Gilt, bis ein Textblock in der Vorschau einen eigenen Wert setzt."
-  },
-  "8cb76a95a261a79139197231d27d338a": {
-   "text": "Rundung der Ecken eines Text-Hintergrunds in Pixel. Gilt, bis ein Textblock in der Vorschau einen eigenen Wert setzt."
-  },
-  "7ff4808c7d48c552aa25a2a2da4ab4ad": {
-   "text": "Grundwert für den ganzen Slider: 70 verkleinert den Text auf kleinen Bildschirmen auf 70 %, 100 behält die Größe. Bereich 30 bis 100."
-  },
-  "44fb5455352166a8751454a2c0f63726": {
-   "text": "Zahlen in Pixel, durch Kommas getrennt (z. B. 14,16,24). Sie füllen nur das Größen-Dropdown der Editoren; der Text behält die gewählte Größe."
-  },
-  "e997bb09ef602ded3188766246943ac8": {
-   "text": "In der Regel die Breite der Inhaltsspalte, die Ihr Slider auf der Website hat, z. B. 1440 für einen Slider in voller Breite. Bereich 320 bis 3000."
-  },
-  "3cd6596fcdaa5dda4a1b79b318ee257a": {
-   "text": "Nur-Lese-Liste der Schriftdateien, die im obigen Schriften-Ordner gefunden wurden."
-  },
-  "188ba63414957a713355870575fafa29": {
-   "text": "Startet die Suche und speichert zuvor das Formular. Gefundene Schriften können danach in der Liste darunter angehakt werden."
-  },
-  "afedf9afee367f51f98d7cf030c976a6": {
-   "text": "Übergang"
-  },
-  "aaabf9bcc2461bf7fda98e5c6eee1f03": {
-   "text": "Automatischer Wechsel"
-  },
-  "24b6472fcfa59cddd3f7bbc326582b5f": {
-   "text": "Bedienung"
-  },
-  "6ecf1b423d446378a0bec7f9ad433f9b": {
-   "text": "Sichtbare Slides"
-  },
-  "10054df05354109301c2aaa73945a5be": {
-   "text": "Slides pro Ansicht (Smartphone, Grundwert)"
-  },
-  "df3edd21e9d9869de95998fe2f875093": {
-   "text": "Slides pro Ansicht ab 768px (Tablet, 0 = gleich)"
-  },
-  "615ec5815c41f976138328ff2450a4c1": {
-   "text": "Slides pro Ansicht ab 1200px (Desktop, 0 = gleich)"
-  },
-  "df16c75660aa1c598263e415c7b9d316": {
-   "text": "Wie viele Slides nebeneinander sichtbar sind. Das ist der Grundwert für kleine Bildschirme; 1 = eine Slide auf einmal. Kommazahlen sind erlaubt: 1,3 zeigt eine Slide und ein Drittel der nächsten – das signalisiert Besuchern, dass es weiter zu wischen gibt."
-  },
-  "cf38c86f4106c79fbc228024a430c774": {
-   "text": "Die aktive Slide steht in der Mitte des Sliders, und links und rechts schaut ein Teil der Nachbar-Slides herein. Ohne diese Option beginnt die aktive Slide am linken Rand. Am besten zusammen mit Loop und einer Kommazahl bei „Slides pro Ansicht“ (z. B. 1,5 oder 2,5); nur für den Effekt „Slide“. Standard: aus."
-  },
-  "ef1f99c1347389d63a321d26d0d56325": {
-   "text": "Aktive Slide zentrieren"
-  },
-  "49d24ee1371c4e072122282d9735e250": {
-   "text": "Wischen und Ziehen erlauben"
-  },
-  "6a14c00e6b2c6214d9f53b16bccea915": {
-   "text": "Besucher wechseln die Slide per Wischen mit dem Finger oder Ziehen mit der Maus. Ist das aus, wechselt der Slider nur über die Pfeile, die Pagination, die Tastatur und Autoplay. Schalte es aus, wenn die Slides Inhalte haben, die nicht versehentlich verschoben werden sollen. Standard: an."
-  },
-  "f4380ca1f242eb12c7f022fae8e438cb": {
-   "text": "Pfeilgröße"
-  },
-  "2660064e68655415da2628c2ae2f7592": {
-   "text": "Klein"
-  },
-  "87f8a6ab85c9ced3702b4ea641ad4bb5": {
-   "text": "Mittel"
-  },
-  "3a69b34ce86dacb205936a8094f6c743": {
-   "text": "Groß"
-  },
-  "846495f9ceed11accf8879f555936a7d": {
-   "text": "Navigation"
-  },
-  "74001aa9f041dae277f0b2d524d8e749": {
-   "text": "Dunkel (dunkler Hintergrund, weißes Symbol)"
-  },
-  "1d927b156ac092e54ab57ec733ba946a": {
-   "text": "Hell (heller Hintergrund, dunkles Symbol)"
-  },
-  "5b69dbfefa21be7c1c8d8fce7043f1bf": {
-   "text": "Nur helles Symbol (ohne Hintergrund)"
-  },
-  "d195aec7f835fa1a88c4fc1eee17dd9b": {
-   "text": "Nur dunkles Symbol (ohne Hintergrund)"
-  },
-  "cd73e36572722339c832a89912101ff0": {
-   "text": "Pfeil-Design"
-  },
-  "23c6bf95ae9e5d7266e0d90a88bfb6d7": {
-   "text": "Pagination-Design"
-  },
-  "93cba07454f06a4a960172bbd6e2a435": {
-   "text": "Ja"
-  },
-  "bafd7322c6e97d25b6299b5d6fe8920b": {
-   "text": "Nein"
-  },
-  "1a36afff78c46ecb61865e48ad833020": {
-   "text": "Seitennavigation anzeigen"
-  },
-  "feca37b8ef993fde15a54a411f27d87b": {
-   "text": "Art der Seitennavigation"
-  },
-  "45edd550fdb64f0adcaa44273dd27ce3": {
-   "text": "Zeigt eine Anzeige der aktuellen Position unter den Slides."
-  },
-  "b2ef2860683d9e0a29e5eaeda61eaa48": {
-   "text": "Zeigt, wo sich der Besucher befindet: Bullets = ein Punkt pro Slide, Fraction = eine Zahl wie 1 / 5, Progress bar = ein Balken, der sich füllt."
-  },
-  "79758848ce609b1b6f1a86bee9482d01": {
-   "text": "Größe der Seitennavigation"
-  },
-  "0024c13faa302a4b3fa20008a963cf01": {
-   "text": "Helles Symbol auf dunklem transparentem Streifen"
-  },
-  "c1e4fcb74e55834d4d93fcb551536682": {
-   "text": "Dunkles Symbol auf hellem transparentem Streifen"
-  },
-  "a456ca97bfd47d7763b035bd15b9a9bc": {
-   "text": "Größe der Pfeile „zurück“ und „weiter“: klein, mittel (Standard) oder groß."
-  },
-  "51b3742d18ffc3716e66364cbd4072df": {
-   "text": "Größe der Seitennavigation: klein, mittel (Standard) oder groß. Punkte und Zahl werden als Ganzes skaliert, beim Fortschrittsbalken wird der Balken dünner oder dicker."
-  },
-  "19fc28cb12bff92220f2aa8cf590a163": {
-   "text": "Aussehen der Pfeile „zurück“ und „weiter“. Dunkel: dunkler runder Button mit weißem Pfeil (gut auf hellen Bildern). Hell: heller runder Button mit dunklem Pfeil (gut auf dunklen Bildern). Die beiden Varianten „Nur Symbol“ haben keinen Button, nur den Pfeil mit weichem Schein. Die beiden Streifen-Varianten füllen den ganzen Bereich am Rand, der dafür freigehalten wird (die schraffierte Fläche im Editor), mit einem halbtransparenten dunklen oder hellen Streifen. So bleiben Elemente ohne Hintergrund daneben gut lesbar."
-  },
-  "2ecbebdd348adadfff8337ee8ef608f4": {
-   "text": "Aussehen der Pagination (Punkte, Zahl oder Balken), unabhängig von den Pfeilen. Dunkel: dunkler Hintergrund mit weißen Symbolen. Hell: heller Hintergrund mit dunklen Symbolen. Die beiden Varianten „Nur Symbol“ haben keinen Hintergrund. Die beiden Streifen-Varianten füllen den ganzen Bereich am Rand, der dafür freigehalten wird (die schraffierte Fläche im Editor), mit einem halbtransparenten dunklen oder hellen Streifen. So bleiben Elemente ohne Hintergrund daneben gut lesbar."
-  },
-  "9c6ff22f09abeb91c251a74f637b461c": {
-   "text": "Pfeilgröße auf kleinen Bildschirmen"
-  },
-  "389178f2cdf8fd2ee3dcaac57b38a232": {
-   "text": "Wie auf großen Bildschirmen (100 %)"
-  },
-  "8a553408810627f4b1e2480e27e43c21": {
-   "text": "Größe der Vor-/Zurück-Pfeile auf kleinen Bildschirmen (unter 768px) im Verhältnis zur Größe oben. Die Pfeile sitzen dort auch näher am Rand und verdecken so weniger vom Bild."
-  }
- }
+    "file": "site/modules/SwiperSlider/FieldtypeSwiperSlider.module.php",
+    "textdomain": "site--modules--swiperslider--fieldtypeswiperslider-module-php",
+    "translations": {
+        "4e434923c8a2993ef985188d997b77e5": {
+            "text": "Slider-Verhalten"
+        },
+        "b1a842f9386b91c5ba4491260f13bceb": {
+            "text": "Standardwerte für dieses Feld. Jeder Wert kann beim Aufruf von render() überschrieben werden."
+        },
+        "042907afc77a315effee2e6533f5fc96": {
+            "text": "Übergangseffekt"
+        },
+        "6160a53ece50ce6d4f5ef4452549835e": {
+            "text": "Slide"
+        },
+        "04e0385c10aefee8e4681617d2f3ef40": {
+            "text": "Überblenden"
+        },
+        "a296104f0c61a9cf39f4824d05315e12": {
+            "text": "Würfel"
+        },
+        "e8b4b2443c2f0e19957e1e77c3c92c12": {
+            "text": "Coverflow"
+        },
+        "9ffbd422925a6839ee820ddbc59278c5": {
+            "text": "Umblättern"
+        },
+        "cd81f9f55969c822377f076017bb3484": {
+            "text": "Karten"
+        },
+        "7b52623118a8703d87f47342a380ac92": {
+            "text": "Kreativ: Zoom"
+        },
+        "124e23f0d35138dcc49ccc19993b8a21": {
+            "text": "Kreativ: Stapel"
+        },
+        "c791c997cee65c2307e6b4c57001d687": {
+            "text": "Kreativ: Kippen"
+        },
+        "567796c53e1f00445fae35865510a7ac": {
+            "text": "Übergangsgeschwindigkeit (ms)"
+        },
+        "89d7b10cb4238977d2b523dfd9ea7745": {
+            "text": "Endlosschleife"
+        },
+        "05b1dc77590105a18fc4c02526fe0c7a": {
+            "text": "Autoplay"
+        },
+        "6537547cb4a0c83f3e313cbae880127a": {
+            "text": "Autoplay-Verzögerung (ms)"
+        },
+        "8836d88aaad538c39647aab768d91932": {
+            "text": "Bei Mouseover pausieren"
+        },
+        "3528bc54a2ea988a18b739d7b555778f": {
+            "text": "Pfeile für vorheriges/nächstes Slide anzeigen"
+        },
+        "cbb81506a7fe3ef03f7a89c76c52131a": {
+            "text": "Seitennavigation"
+        },
+        "1411e2631996697a68c519df86f578b9": {
+            "text": "Punkte"
+        },
+        "1900479ff00221491df01f6335b393eb": {
+            "text": "Zähler (1 / 5)"
+        },
+        "5c62df66d04dc944f18516f8cd6681aa": {
+            "text": "Fortschrittsbalken"
+        },
+        "3d342331db46cdadf399dda8ba6ed14d": {
+            "text": "Tastatursteuerung"
+        },
+        "a7952f7ce30f3889b2fe3cb6edd25ba4": {
+            "text": "Abstand zwischen den Slides (px)"
+        },
+        "e47ea713a81765af413227378b9de75d": {
+            "text": "Greifen-Mauszeiger"
+        },
+        "2d48e59433c56a8bc1c6c4bc80be4abe": {
+            "text": "Bilder im Frontend"
+        },
+        "a6a9cb949ede268310fb522b512f479a": {
+            "text": "Bildbreiten (srcset)"
+        },
+        "b17b8f815da64f9a2a5ac941dc481c4b": {
+            "text": "Pixelbreiten, durch Komma getrennt, z. B. 480,768,1200,1920"
+        },
+        "0cdc1008766d78c14a30bd34fb5f29bb": {
+            "text": "Bildverhältnis"
+        },
+        "57119da7e2f6507227ddadd0d77de564": {
+            "text": "z. B. 3:1. Leer lassen, um das ursprüngliche Verhältnis zu behalten."
+        },
+        "e2ea93e421fc30c86a1a49dcb3834bd6": {
+            "text": "Bildbreiten für Mobilgeräte"
+        },
+        "4fd884571aa95af475c18f75ec24f5cb": {
+            "text": "Breiten des Bildes auf kleinen Bildschirmen (eigenes Mobilbild oder Hauptbild)."
+        },
+        "2a5633477d79fbf6b38b2c029853e385": {
+            "text": "Bildverhältnis für Mobilgeräte"
+        },
+        "ccab618acedc7757269d0a2dfec6024a": {
+            "text": "z. B. 4:3. Auf kleinen Bildschirmen wird jedes Slide auf dieses Verhältnis zugeschnitten. Leer lassen für keinen zusätzlichen Zuschnitt."
+        },
+        "acce0e647c36a3bf83d343c55b409b73": {
+            "text": "Mobil-Umbruchpunkt (max. Breite, px)"
+        },
+        "11076ed92b96032020731db51cdbd911": {
+            "text": "WebP-Versionen verwenden"
+        },
+        "8a57125d9632d67dceeb656d332cc849": {
+            "text": "Slide-Inhalt"
+        },
+        "f17a4da4f1e0709c9a7e4cb9f8dcbe6e": {
+            "text": "Textblöcke pro Slide (1-8)"
+        },
+        "3cbf64ce69b2751cb7ecbb431924726a": {
+            "text": "Maximale Anzahl Buttons pro Slide (0 = unbegrenzt)"
+        },
+        "7cad8a2e0cb705ffd3195e44bc870851": {
+            "text": "Farbpalette"
+        },
+        "d57403a03995609162766ce7e2dc1e36": {
+            "text": "Farben für Texthintergründe und für den Textfarben-Button der Editoren. Eine pro Zeile: Name|#rrggbb"
+        },
+        "f4f761a8bae10dbbd5b55361f669e2a5": {
+            "text": "Hintergründe können zusätzlich jede beliebige Farbe verwenden. In den Editoren werden für Text nur diese Farben angeboten."
+        },
+        "5565ed51870f199e70cd55cea7c0e987": {
+            "text": "Innenabstand des Hintergrunds (px)"
+        },
+        "ac9e29613db7041ea4ade9da61647a30": {
+            "text": "Eckenradius des Hintergrunds (px)"
+        },
+        "eb17b933ba227426381364564193889c": {
+            "text": "Textgröße auf Mobilgeräten (%)"
+        },
+        "b277900febc90956888fe6cf0ba1f652": {
+            "text": "Auf kleinen Bildschirmen (unter 767px) werden Textblöcke und Buttons auf diese Größe skaliert. 100 = keine Änderung. Jedes Slide kann sie pro Element in der Mobilvorschau überschreiben."
+        },
+        "a676301dd453ba82b4d40eefa7758b1f": {
+            "text": "Schriftgrößen im Editor (px)"
+        },
+        "1c0b36e2934e964fb612df348cd6cd71": {
+            "text": "Größen, die das Schriftgrößen-Menü der Text-Editoren anbietet, durch Komma getrennt."
+        },
+        "9e1d55e83e27559d75539847fa407cc2": {
+            "text": "Schriftarten im Editor"
+        },
+        "f0a124c07a600669b21253392b182083": {
+            "text": "Schriften, die das Schriftart-Menü der Text-Editoren anbietet. Eine pro Zeile: Bezeichnung|CSS-font-family"
+        },
+        "15405836c41bbbeee599d07aeb285033": {
+            "text": "Beispiel: Poppins|Poppins, sans-serif. Eine Schrift erscheint im Frontend nur, wenn deine Website sie lädt."
+        },
+        "dfdf71cc58ddbb3e0763616ced0d987f": {
+            "text": "Admin-Vorschau"
+        },
+        "d590157941c78bfb5b37b79efded0863": {
+            "text": "Desktop-Designbreite (px)"
+        },
+        "3858af2d867752ceafb4fd53e4b02e19": {
+            "text": "Die Slider-Breite, bei der der Text seine volle Größe hat. Die Admin-Vorschau wird so breit gezeichnet, und auf der Website schrumpft der Text proportional, wenn der Slider schmaler ist (Tablets, kleine Fenster). Lege die Breite des Sliders in deinem Layout fest (z. B. seine Inhaltsspalte)."
+        },
+        "d8e1f42bf8249273ed2a6d0268959e38": {
+            "text": "Eigene Schriften"
+        },
+        "f4a3dd1bd50d370e2db9b8e940b04bdc": {
+            "text": "Schriften, die du hinzufügst, werden im Schriftart-Menü der Editoren angeboten und automatisch auf der Website geladen, aber nur, wenn ein Slide sie verwendet."
+        },
+        "fb1aec5337ee01360a87bbcbe92de06d": {
+            "text": "Schriften-Ordner (relativ zu /site/)"
+        },
+        "c28a2a86f73f9fa57dd2dcb5e10306ab": {
+            "text": "Lege Schriftdateien (woff2, woff, ttf, otf) in diesen Ordner, sie werden automatisch gefunden. Benenne sie wie Montserrat-700-italic.woff2 oder Montserrat-BoldItalic.woff2."
+        },
+        "e45fe3422a871a49b8f554a8c06fac32": {
+            "text": "Ordner: "
+        },
+        "e0417cb0486719f9faa4663af51e18e6": {
+            "text": "Schriften im Ordner"
+        },
+        "d6c8a66eb7739cd70e31c4f7d690dbe2": {
+            "text": "Noch keine Schriften im Ordner."
+        },
+        "9d69a22e63cd92a01c408ddb145cbdf8": {
+            "text": "Website durchsuchen"
+        },
+        "0f02ce88b8e617cc77cc2b243066975d": {
+            "text": "Durchsucht /site/templates und /site/assets nach Schriftdateien und nach @font-face-Regeln in CSS-Dateien. Das Formular wird gespeichert, danach erscheint das Ergebnis unten."
+        },
+        "47def7f18fde4bf77c4d431a53c310bc": {
+            "text": "Website nach Schriften durchsuchen"
+        },
+        "76757222d6149aa77dad34d3f3cbd30f": {
+            "text": "Auf der Website gefundene Schriften"
+        },
+        "c4f05b882f114b21be075e875c9f2585": {
+            "text": "Hake die Schriften an, die in den Editoren verfügbar sein sollen. Mit (CSS) markierte Schriften lädt deine Website bereits, für die anderen schreibt das Modul die @font-face-Regeln."
+        },
+        "ef556c8b2e5c15340a97ed54a1c443fc": {
+            "text": "Prüfe, ob die Lizenz einer Schrift die Verwendung auf einer Website erlaubt."
+        },
+        "b30e680d65b569f09967c8fa52c7a961": {
+            "text": "Noch nichts gefunden. Verwende oben „Website nach Schriften durchsuchen“."
+        },
+        "98ce646770f095d0c75c68efb6f0a35f": {
+            "text": "WebP ist ein modernes Bildformat, das bei gleicher sichtbarer Qualität meist 25–35 % kleiner ist als JPG oder PNG. Ist die Option eingeschaltet, zeigt der Slider von jedem verkleinerten Slide-Bild die WebP-Version (alle Größen des srcset). Die Seite lädt dadurch schneller, besonders auf Mobilgeräten. ProcessWire erstellt die WebP-Dateien beim ersten Bedarf und legt sie neben den anderen Bildvarianten ab; deine Originalbilder bleiben unverändert. Voraussetzung ist ein Server, dessen Bildbibliothek WebP unterstützt (GD oder ImageMagick). Alle aktuellen Browser können WebP anzeigen."
+        },
+        "194b81c5d1787fb2d7cd1e2a49635070": {
+            "text": "Auf diesem Server nicht verfügbar: Die Bildbibliothek (GD oder ImageMagick) kann keine WebP-Bilder erzeugen. Bitte beim Hosting-Anbieter die WebP-Unterstützung in PHP aktivieren. Bis dahin verwendet der Slider die normalen Bilddateien."
+        },
+        "6feebca73c0a14551766d8361bc91947": {
+            "text": "Pfeile auf kleinen Bildschirmen ausblenden"
+        },
+        "8bd52fabce32b408ba7cfc492365db9d": {
+            "text": "Pagination auf kleinen Bildschirmen ausblenden"
+        },
+        "99c18e905a29abacd1d087aa6b109859": {
+            "text": "Wie die Slides wechseln. Slide schiebt seitlich, Fade blendet über, Cube, Flip und Cards sind 3D-Übergänge, Coverflow und die Creative-Effekte stapeln oder kippen die Slides. Fade, Cube, Flip und Cards sind für eine Slide pro Ansicht gedacht."
+        },
+        "bf8b23b4a1e60dd5ad182fed09d01909": {
+            "text": "Dauer des Wechsels von einer Slide zur nächsten in Millisekunden. 600 = 0,6 Sekunden, 0 = keine Animation."
+        },
+        "923d00ba19a5dc04230a0cd5bf8d3307": {
+            "text": "Wenn aktiv, läuft der Slider von der letzten Slide ohne Halt zur ersten und zurück. Wenn aus, endet er bei der ersten und der letzten Slide."
+        },
+        "affb8bb2ef5a0de4a1bd9f1926b403f1": {
+            "text": "Wechselt automatisch zur nächsten Slide, ohne dass der Besucher klicken muss."
+        },
+        "aeead3a5d193400b3cd561c389aaa379": {
+            "text": "Wie lange eine Slide sichtbar bleibt, bevor der Slider weiterwechselt, in Millisekunden (5000 = 5 Sekunden). Wird nur mit Autoplay verwendet."
+        },
+        "f7c6ca8831de7dad815996d39cb89a9e": {
+            "text": "Hält den automatischen Wechsel an, solange sich der Mauszeiger über dem Slider befindet. Wird nur mit Autoplay verwendet."
+        },
+        "553e6e96821f72dcb963c9e1e8c98686": {
+            "text": "Zeigt die Pfeile für vorherige und nächste Slide an den Seiten des Sliders."
+        },
+        "e41af072f291ed6717c1ce16ed903e19": {
+            "text": "Erlaubt Besuchern, die Slide mit den Pfeiltasten links und rechts der Tastatur zu wechseln."
+        },
+        "6ab68bc2fe2e352c3ff6af5f3eca05e9": {
+            "text": "Anzahl der sichtbaren Slides ab einer Bildschirmbreite von 768px. 0 = wie der Wert darüber."
+        },
+        "253bc1af57b3a5360914b291a531bc59": {
+            "text": "Anzahl der sichtbaren Slides ab einer Bildschirmbreite von 1200px. 0 = wie der Wert für 768px."
+        },
+        "c81fb729130aabc67414baf6ec9e6571": {
+            "text": "Abstand zwischen zwei benachbarten Slides in Pixel. Nur sichtbar, wenn mehr als eine Slide gleichzeitig gezeigt wird."
+        },
+        "ec4cf74e53eee6250bb7c82c8091fd6d": {
+            "text": "Zeigt über dem Slider einen Hand-Cursor, damit Besucher erkennen, dass er mit der Maus gezogen werden kann."
+        },
+        "ed50527d0b6270eaff574629c2d668ea": {
+            "text": "Blendet die Pfeile für vorherige und nächste Slide auf kleinen Bildschirmen (Smartphones) aus, wo Wischen genügt."
+        },
+        "f713e2c951722a6642f2dfc69c5a5b43": {
+            "text": "Blendet die Pagination (Punkte, Zahl oder Balken) auf kleinen Bildschirmen (Smartphones) aus."
+        },
+        "2ea3090199bb03983f3feec200469329": {
+            "text": "Die Breiten in Pixel, in denen jedes Slide-Bild erzeugt wird. Der Browser wählt die kleinste ausreichend große (srcset). Mehr Breiten passen genauer, erzeugen aber mehr Dateien."
+        },
+        "04854282514720213cb2ca47fb6a279f": {
+            "text": "Seitenverhältnis, auf das die Slide-Bilder auf größeren Bildschirmen zugeschnitten werden, als Breite:Höhe (3:1 = sehr breit, 16:9 = Videoformat). Leer behält das Originalverhältnis."
+        },
+        "2709d6aa8fbe6ab708d9f2bb3fa79541": {
+            "text": "Die Breiten in Pixel, in denen das Bild für kleine Bildschirme erzeugt wird (das eigene Mobilbild, sonst das Hauptbild)."
+        },
+        "08be0157a27c20abe2fe16730684abd7": {
+            "text": "Seitenverhältnis, auf das die Slides auf kleinen Bildschirmen zugeschnitten werden, als Breite:Höhe (4:3 = fast quadratisch). Leer bedeutet kein zusätzlicher Zuschnitt."
+        },
+        "fec3b95778b87ce813c8f4d7a6658eb2": {
+            "text": "Bildschirme bis zu dieser Breite in Pixel gelten als klein: Sie erhalten das Mobilbild, das mobile Seitenverhältnis, die mobile Textgröße und die mobilen Einstellungen der Elemente."
+        },
+        "14f52ccae1007482161c48f7b74a5c1b": {
+            "text": "Wie viele Textblöcke jede Slide im Editor anbietet, von 1 bis 8. Jeder Textblock ist ein eigenes Element, das Sie in der Vorschau platzieren."
+        },
+        "9335cad61840e5bea3b14b4c94120cd1": {
+            "text": "Begrenzt die Anzahl der Buttons pro Slide im Editor (höchstens 20). 0 bedeutet keine Begrenzung."
+        },
+        "083c918af4184eb58931f43bb11df6f2": {
+            "text": "Abstand zwischen Text und Rand eines Text-Hintergrunds in Pixel. Gilt, bis ein Textblock in der Vorschau einen eigenen Wert setzt."
+        },
+        "8cb76a95a261a79139197231d27d338a": {
+            "text": "Rundung der Ecken eines Text-Hintergrunds in Pixel. Gilt, bis ein Textblock in der Vorschau einen eigenen Wert setzt."
+        },
+        "7ff4808c7d48c552aa25a2a2da4ab4ad": {
+            "text": "Grundwert für den ganzen Slider: 70 verkleinert den Text auf kleinen Bildschirmen auf 70 %, 100 behält die Größe. Bereich 30 bis 100."
+        },
+        "44fb5455352166a8751454a2c0f63726": {
+            "text": "Zahlen in Pixel, durch Kommas getrennt (z. B. 14,16,24). Sie füllen nur das Größen-Dropdown der Editoren; der Text behält die gewählte Größe."
+        },
+        "e997bb09ef602ded3188766246943ac8": {
+            "text": "In der Regel die Breite der Inhaltsspalte, die Ihr Slider auf der Website hat, z. B. 1440 für einen Slider in voller Breite. Bereich 320 bis 3000."
+        },
+        "3cd6596fcdaa5dda4a1b79b318ee257a": {
+            "text": "Nur-Lese-Liste der Schriftdateien, die im obigen Schriften-Ordner gefunden wurden."
+        },
+        "188ba63414957a713355870575fafa29": {
+            "text": "Startet die Suche und speichert zuvor das Formular. Gefundene Schriften können danach in der Liste darunter angehakt werden."
+        },
+        "afedf9afee367f51f98d7cf030c976a6": {
+            "text": "Übergang"
+        },
+        "aaabf9bcc2461bf7fda98e5c6eee1f03": {
+            "text": "Automatischer Wechsel"
+        },
+        "24b6472fcfa59cddd3f7bbc326582b5f": {
+            "text": "Bedienung"
+        },
+        "6ecf1b423d446378a0bec7f9ad433f9b": {
+            "text": "Sichtbare Slides"
+        },
+        "10054df05354109301c2aaa73945a5be": {
+            "text": "Slides pro Ansicht (Smartphone, Grundwert)"
+        },
+        "df3edd21e9d9869de95998fe2f875093": {
+            "text": "Slides pro Ansicht ab 768px (Tablet, 0 = gleich)"
+        },
+        "615ec5815c41f976138328ff2450a4c1": {
+            "text": "Slides pro Ansicht ab 1200px (Desktop, 0 = gleich)"
+        },
+        "df16c75660aa1c598263e415c7b9d316": {
+            "text": "Wie viele Slides nebeneinander sichtbar sind. Das ist der Grundwert für kleine Bildschirme; 1 = eine Slide auf einmal. Kommazahlen sind erlaubt: 1,3 zeigt eine Slide und ein Drittel der nächsten – das signalisiert Besuchern, dass es weiter zu wischen gibt."
+        },
+        "cf38c86f4106c79fbc228024a430c774": {
+            "text": "Die aktive Slide steht in der Mitte des Sliders, und links und rechts schaut ein Teil der Nachbar-Slides herein. Ohne diese Option beginnt die aktive Slide am linken Rand. Am besten zusammen mit Loop und einer Kommazahl bei „Slides pro Ansicht“ (z. B. 1,5 oder 2,5); nur für den Effekt „Slide“. Standard: aus."
+        },
+        "ef1f99c1347389d63a321d26d0d56325": {
+            "text": "Aktive Slide zentrieren"
+        },
+        "49d24ee1371c4e072122282d9735e250": {
+            "text": "Wischen und Ziehen erlauben"
+        },
+        "6a14c00e6b2c6214d9f53b16bccea915": {
+            "text": "Besucher wechseln die Slide per Wischen mit dem Finger oder Ziehen mit der Maus. Ist das aus, wechselt der Slider nur über die Pfeile, die Pagination, die Tastatur und Autoplay. Schalte es aus, wenn die Slides Inhalte haben, die nicht versehentlich verschoben werden sollen. Standard: an."
+        },
+        "f4380ca1f242eb12c7f022fae8e438cb": {
+            "text": "Pfeilgröße"
+        },
+        "2660064e68655415da2628c2ae2f7592": {
+            "text": "Klein"
+        },
+        "87f8a6ab85c9ced3702b4ea641ad4bb5": {
+            "text": "Mittel"
+        },
+        "3a69b34ce86dacb205936a8094f6c743": {
+            "text": "Groß"
+        },
+        "846495f9ceed11accf8879f555936a7d": {
+            "text": "Navigation"
+        },
+        "74001aa9f041dae277f0b2d524d8e749": {
+            "text": "Dunkel (dunkler Hintergrund, weißes Symbol)"
+        },
+        "1d927b156ac092e54ab57ec733ba946a": {
+            "text": "Hell (heller Hintergrund, dunkles Symbol)"
+        },
+        "5b69dbfefa21be7c1c8d8fce7043f1bf": {
+            "text": "Nur helles Symbol (ohne Hintergrund)"
+        },
+        "d195aec7f835fa1a88c4fc1eee17dd9b": {
+            "text": "Nur dunkles Symbol (ohne Hintergrund)"
+        },
+        "cd73e36572722339c832a89912101ff0": {
+            "text": "Pfeil-Design"
+        },
+        "23c6bf95ae9e5d7266e0d90a88bfb6d7": {
+            "text": "Pagination-Design"
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Ja"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Nein"
+        },
+        "1a36afff78c46ecb61865e48ad833020": {
+            "text": "Seitennavigation anzeigen"
+        },
+        "feca37b8ef993fde15a54a411f27d87b": {
+            "text": "Art der Seitennavigation"
+        },
+        "45edd550fdb64f0adcaa44273dd27ce3": {
+            "text": "Zeigt eine Anzeige der aktuellen Position unter den Slides."
+        },
+        "b2ef2860683d9e0a29e5eaeda61eaa48": {
+            "text": "Zeigt, wo sich der Besucher befindet: Bullets = ein Punkt pro Slide, Fraction = eine Zahl wie 1 / 5, Progress bar = ein Balken, der sich füllt."
+        },
+        "79758848ce609b1b6f1a86bee9482d01": {
+            "text": "Größe der Seitennavigation"
+        },
+        "0024c13faa302a4b3fa20008a963cf01": {
+            "text": "Helles Symbol auf dunklem transparentem Streifen"
+        },
+        "c1e4fcb74e55834d4d93fcb551536682": {
+            "text": "Dunkles Symbol auf hellem transparentem Streifen"
+        },
+        "a456ca97bfd47d7763b035bd15b9a9bc": {
+            "text": "Größe der Pfeile „zurück“ und „weiter“: klein, mittel (Standard) oder groß."
+        },
+        "51b3742d18ffc3716e66364cbd4072df": {
+            "text": "Größe der Seitennavigation: klein, mittel (Standard) oder groß. Punkte und Zahl werden als Ganzes skaliert, beim Fortschrittsbalken wird der Balken dünner oder dicker."
+        },
+        "19fc28cb12bff92220f2aa8cf590a163": {
+            "text": "Aussehen der Pfeile „zurück“ und „weiter“. Dunkel: dunkler runder Button mit weißem Pfeil (gut auf hellen Bildern). Hell: heller runder Button mit dunklem Pfeil (gut auf dunklen Bildern). Die beiden Varianten „Nur Symbol“ haben keinen Button, nur den Pfeil mit weichem Schein. Die beiden Streifen-Varianten füllen den ganzen Bereich am Rand, der dafür freigehalten wird (die schraffierte Fläche im Editor), mit einem halbtransparenten dunklen oder hellen Streifen. So bleiben Elemente ohne Hintergrund daneben gut lesbar."
+        },
+        "2ecbebdd348adadfff8337ee8ef608f4": {
+            "text": "Aussehen der Pagination (Punkte, Zahl oder Balken), unabhängig von den Pfeilen. Dunkel: dunkler Hintergrund mit weißen Symbolen. Hell: heller Hintergrund mit dunklen Symbolen. Die beiden Varianten „Nur Symbol“ haben keinen Hintergrund. Die beiden Streifen-Varianten füllen den ganzen Bereich am Rand, der dafür freigehalten wird (die schraffierte Fläche im Editor), mit einem halbtransparenten dunklen oder hellen Streifen. So bleiben Elemente ohne Hintergrund daneben gut lesbar."
+        },
+        "9c6ff22f09abeb91c251a74f637b461c": {
+            "text": "Pfeilgröße auf kleinen Bildschirmen"
+        },
+        "389178f2cdf8fd2ee3dcaac57b38a232": {
+            "text": "Wie auf großen Bildschirmen (100 %)"
+        },
+        "8a553408810627f4b1e2480e27e43c21": {
+            "text": "Größe der Vor-/Zurück-Pfeile auf kleinen Bildschirmen (unter 768px) im Verhältnis zur Größe oben. Die Pfeile sitzen dort auch näher am Rand und verdecken so weniger vom Bild."
+        }
+    }
 }

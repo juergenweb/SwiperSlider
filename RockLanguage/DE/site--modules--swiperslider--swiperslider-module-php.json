@@ -14,15 +14,6 @@
         "2cc5fbb29114fb75194ec85e24384740": {
             "text": "Minimale Layout-Stile für Slides, Texte und Buttons. Ausschalten, wenn du alles selbst gestaltest."
         },
-        "fabd14b191bb9d1358110a2a23d26aab": {
-            "text": "Vorschau-Stylesheets (alle Slider)"
-        },
-        "1f3aadffc275df31183d748e87a6b8fe": {
-            "text": "Stylesheets deiner Website, die die Slide-Vorschau im Seiteneditor lädt, eines pro Zeile, damit Schriften, Farben und Buttons wie auf der Website aussehen (z. B. deine UIkit-Datei)."
-        },
-        "c547d722229102802147dcbfa89f707c": {
-            "text": "Beispiel: /site/templates/styles/main.css (ein lokaler Pfad, der mit / beginnt, oder eine vollständige https://-URL). Leer lassen für eine neutrale Vorschau."
-        },
         "462fc74654e4d302342b74700e7bb615": {
             "text": "Das Formular wurde bei %d Feldern abgeschnitten (PHP-Einstellung max_input_vars) und nicht gespeichert. Bitte max_input_vars in der php.ini erhöhen (z. B. auf 5000) und den Webserver neu starten."
         },
