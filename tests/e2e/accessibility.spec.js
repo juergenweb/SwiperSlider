@@ -6,7 +6,7 @@ const { openPage } = require('./fixture');
  *
  * 1. A page with the markup of the module (views/slider.php, views/slide.php) and the real Swiper a11y settings:
  *    runs everywhere, also in CI.
- * 2. The real website (PW_SITE_URL, e.g. http://webseite2.test/): only when PW_SITE_URL is set.
+ * 2. The real website (PW_SITE_URL, e.g. https://example.test/): only when PW_SITE_URL is set.
  *
  * Rules that depend on the page around the slider (landmarks, page title, language of the page) are switched off,
  * because they test the template of the site and not the module.
@@ -78,7 +78,7 @@ test.describe('axe-core: markup of the module', () => {
 });
 
 test.describe('axe-core: the real website', () => {
-  test.skip(!process.env.PW_SITE_URL, 'PW_SITE_URL is not set (e.g. http://webseite2.test/)');
+  test.skip(!process.env.PW_SITE_URL, 'PW_SITE_URL is not set (e.g. https://example.test/)');
 
   for(const [name, width] of [['desktop', 1200], ['phone', 390]]) {
     test(name + ': no violations in the slider', async ({ page }) => {

@@ -7,14 +7,14 @@ const { test, expect } = require('@playwright/test');
  *
  *   PW_EDIT_ID     id of a page with a slider field and a first slide that has a text block (block 1)
  *   PW_EDIT_TAB    optional, label of the tab that holds the slider field (otherwise all tabs are tried)
- *   PW_ADMIN_URL   optional, address of the admin (default http://webseite2.test/processwire/)
+ *   PW_ADMIN_URL   optional, address of the admin (default http://localhost/processwire/)
  *   PW_EDIT_URL    optional, the whole edit address instead of PW_EDIT_ID
  *   PW_ADMIN_USER  login of an admin
  *   PW_ADMIN_PASS  its password
  *
  * Use a test page: the tests change the layout in the form, but never save it (the page is left without saving).
  */
-const ADMIN_URL = (process.env.PW_ADMIN_URL || 'http://webseite2.test/processwire/').replace(/\/?$/, '/');
+const ADMIN_URL = (process.env.PW_ADMIN_URL || 'http://localhost/processwire/').replace(/\/?$/, '/');
 const EDIT_URL = process.env.PW_EDIT_URL || (process.env.PW_EDIT_ID ? ADMIN_URL + 'page/edit/?id=' + encodeURIComponent(process.env.PW_EDIT_ID) : '');
 const USER = process.env.PW_ADMIN_USER;
 const PASS = process.env.PW_ADMIN_PASS;

@@ -1,10 +1,10 @@
 /**
  * Takes the screenshots for the README (docs/images/*.png) from a real ProcessWire site.
  *
- *   set PW_SITE_URL=http://webseite2.test/            page with the slider (website)
+ *   set PW_SITE_URL=https://example.test/            page with the slider (website)
  *   set PW_EDIT_ID=1                                  page with the slider (admin)   (or PW_EDIT_URL)
  *   set PW_ADMIN_USER=...  set PW_ADMIN_PASS=...      login of an admin
- *   set PW_ADMIN_URL=http://webseite2.test/processwire/   (optional)
+ *   set PW_ADMIN_URL=http://localhost/processwire/   (optional)
  *   set PW_EDIT_TAB=Startseiten Slider                (optional, tab that holds the slider)
  *   set PW_CHROMIUM_PATH=...                          (optional)
  *   npm run screenshots
@@ -17,7 +17,7 @@ const path = require('node:path');
 const { chromium } = require('@playwright/test');
 
 const OUT = path.join(__dirname, '..', 'docs', 'images');
-const ADMIN_URL = (process.env.PW_ADMIN_URL || 'http://webseite2.test/processwire/').replace(/\/?$/, '/');
+const ADMIN_URL = (process.env.PW_ADMIN_URL || 'http://localhost/processwire/').replace(/\/?$/, '/');
 const EDIT_URL = process.env.PW_EDIT_URL || (process.env.PW_EDIT_ID ? ADMIN_URL + 'page/edit/?id=' + encodeURIComponent(process.env.PW_EDIT_ID) : '');
 const SITE_URL = process.env.PW_SITE_URL || '';
 const USER = process.env.PW_ADMIN_USER, PASS = process.env.PW_ADMIN_PASS;

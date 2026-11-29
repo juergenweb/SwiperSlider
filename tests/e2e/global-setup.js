@@ -12,7 +12,7 @@ const AUTH_FILE = path.join(__dirname, '.auth', 'admin.json');
 module.exports = async function globalSetup() {
   const user = process.env.PW_ADMIN_USER, pass = process.env.PW_ADMIN_PASS;
   if(!user || !pass) return;
-  const adminUrl = (process.env.PW_ADMIN_URL || 'http://webseite2.test/processwire/').replace(/\/?$/, '/');
+  const adminUrl = (process.env.PW_ADMIN_URL || 'http://localhost/processwire/').replace(/\/?$/, '/');
   const browser = await chromium.launch(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {});
   try {
     const page = await browser.newPage();

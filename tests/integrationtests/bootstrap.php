@@ -13,7 +13,7 @@ declare(strict_types=1);
  *
  * Set the PW_ROOT environment variable to the ProcessWire root (the folder containing
  * index.php, wire/ and site/). Example (Windows/cmd, from the module folder):
- *     set PW_ROOT=C:\laragon\www\webseite2
+ *     set PW_ROOT=C:\path\to\site
  *     vendor\bin\phpunit -c phpunit-integration.xml
  * Without PW_ROOT, five folders up from this file are used (default install location
  * site/modules/SwiperSlider/tests/integrationtests).

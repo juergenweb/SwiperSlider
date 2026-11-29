@@ -254,55 +254,44 @@ Images are delivered with `srcset` in fixed steps, so a logo that is shown 350 p
 
 ## Tests
 
-The tests are in the folder `tests`. The PHP tests need PHPUnit (Composer), the JavaScript tests need Node.js (npm). They are not part of the download archive of a release (see `.gitattributes`).
+The tests are only needed if you want to work on the module. They are in the folder `tests` and are not part of the download archive of a release (see `.gitattributes`).
+
+| Kind | Needs | Command |
+|---|---|---|
+| PHP unit tests | PHP 8.2+ and [Composer](https://getcomposer.org) | `composer install`, then `vendor/bin/phpunit` |
+| JavaScript tests | Node.js 20+ | `npm install`, then `npm test` |
+| Browser tests (layout, accessibility) | Node.js, Chromium | `npx playwright install chromium`, then `npm run test:e2e` |
+| Integration tests | a ProcessWire development installation | `vendor/bin/phpunit -c phpunit-integration.xml` |
+| Admin tests | a ProcessWire development installation with a login | `npm run test:e2e` with environment variables |
+
+On GitHub the workflow `.github/workflows/tests.yml` runs on every push and pull request: a syntax check of all PHP files with PHP 8.1 to 8.4 (the module requires 8.1), PHPUnit with PHP 8.2 to 8.4 (PHPUnit 11 needs 8.2), Vitest and the browser tests of the website. The integration tests and the admin tests need a ProcessWire installation and are only run locally.
+
+Some tests are configured with environment variables. How you set them depends on your system:
 
 ```
-composer install
+# Windows (Command Prompt)           # Linux / macOS
+set PW_ROOT=C:\path\to\site          export PW_ROOT=/path/to/site
 ```
 
-On GitHub the workflow `.github/workflows/tests.yml` runs on every push and pull request: a syntax check of all PHP files with PHP 8.1 to 8.4 (the module requires 8.1), PHPUnit with PHP 8.2 to 8.4 (PHPUnit 11 needs 8.2), Vitest and the Playwright tests of the website. The integration tests and the tests of the admin preview need a ProcessWire installation and are run locally.
+**Unit tests** are fast and need no ProcessWire. They include the security tests of the HTML sanitizer.
 
-**Unit tests** (fast, no ProcessWire needed):
+**Integration tests** (save in the admin, round trip of a slider, multilingual save, website output, module setup, replacing an image, packed form fields, hostile data) boot a real ProcessWire installation and use its database and files. Run them only against a development installation, never against a live site. `PW_ROOT` is the root of that installation (the folder with `index.php`, `wire/` and `site/`). If the module is installed in `site/modules/SwiperSlider`, the root is found automatically and `PW_ROOT` is not needed. Test data is named `swiperslider-test-...` and removed again after each test.
 
-```
-vendor/bin/phpunit
-```
+**JavaScript tests** (`tests/jstests`, Vitest with jsdom): start of the sliders, configuration, arrows and pagination, text scaling, alt text of mobile images, the data helpers of the admin preview and the packing of the form fields before saving. `tests/fixtures/pack-contract.json` is shared with an integration test, so the packing in the browser and the unpacking on the server cannot drift apart.
 
-**Integration tests** (save in the admin, round trip of a slider, multilingual save, website output, module setup, replacing an image, packed form fields, hostile data) boot a real ProcessWire installation and use its database and files. Run them only against a development installation, never against a live site. Set `PW_ROOT` to the ProcessWire root (the folder with `index.php`, `wire/` and `site/`):
+**Browser tests** (`tests/e2e`, Playwright with real Chromium) load the real `slider.css`, Swiper and `slider-init.js` and measure the layout, for example that free text blocks keep out of the arrows and the pagination. `accessibility.spec.js` checks the markup of the module on desktop and phone with axe-core. If a Chromium is already installed, `PW_CHROMIUM_PATH` can point to it.
 
-```
-set PW_ROOT=C:\laragon\www\mysite
-vendor\bin\phpunit -c phpunit-integration.xml
-```
+Two kinds of browser tests need a real site and are skipped without these variables:
 
-(Linux/macOS: `PW_ROOT=/var/www/mysite vendor/bin/phpunit -c phpunit-integration.xml`.) Without `PW_ROOT` the ProcessWire root is expected five folders above `tests/integrationtests`, which is the case when the module is installed in `site/modules/SwiperSlider`. Test data is named `swiperslider-test-...` and removed again after each test.
+| Variable | Meaning |
+|---|---|
+| `PW_SITE_URL` | A page with a slider on your development site, for example `https://example.test/`. Adds the accessibility test of the real website. |
+| `PW_ADMIN_URL` | Address of the admin, for example `https://example.test/processwire/`. |
+| `PW_ADMIN_USER`, `PW_ADMIN_PASS` | Login of an admin. |
+| `PW_EDIT_ID` (or `PW_EDIT_URL`) | Page with a slider field, in the admin. Nothing is saved. |
+| `PW_EDIT_TAB` | Optional: name of the tab that contains the slider. |
 
-**JavaScript tests** (`tests/jstests`, Vitest with jsdom, fast): start of the sliders, configuration, arrows and pagination, text scaling, alt text of mobile images. For the admin preview (`SwiperPreview.js`) they test the data helpers (positions, boxes, colors, styles, zoom, crop) and the zones next to the arrows and the pagination. The file has no exports; the test adds a line that hands the functions out, the file itself is not changed. For the admin form (`InputfieldSwiperSlider.js`) they test the submit handler: the settings of a slide are packed into one field (because of `max_input_vars`), settings of elements that do not exist are left out, and a form with too many fields is stopped with a message. `tests/fixtures/pack-contract.json` is shared with an integration test, so the packing in the browser and the unpacking on the server cannot drift apart.
+With the admin variables set, `tests/e2e/admin-preview.spec.js` tests the live preview in the real admin: dragging, width, keeping inside the slide, undo/redo.
 
-```
-npm install
-npm test
-```
+The images of this README (`docs/images`) are made from a real site with `npm run screenshots`; the variables are described at the top of `scripts/screenshots.js`. `npm run test:all` runs the JavaScript and the browser tests.
 
-**Browser tests** (`tests/e2e`, Playwright with real Chromium): they load the real `slider.css`, Swiper and `slider-init.js` and measure the layout, for example that free text blocks keep out of the arrows and the pagination, and that the arrow strip of the admin preview matches the real arrows of the website.
-
-```
-npx playwright install chromium
-npm run test:e2e
-```
-
-The accessibility tests (`tests/e2e/accessibility.spec.js`, axe-core) check the markup of the module on desktop and phone without any setup. To check the real website too, set `PW_SITE_URL` (for example `set PW_SITE_URL=http://webseite2.test/`).
-
-The tests of the admin preview (`tests/e2e/admin-preview.spec.js`: dragging, width, keeping inside the slide, undo/redo) need a real ProcessWire admin. They are skipped unless these environment variables are set (use a test page, nothing is saved):
-
-```
-set PW_EDIT_ID=1234
-set PW_ADMIN_URL=http://webseite2.test/processwire/
-set PW_ADMIN_USER=admin
-set PW_ADMIN_PASS=...
-npm run test:e2e
-```
-
-The images of this README (`docs/images`) are made from a real site with `npm run screenshots`; the variables are described at the top of `scripts/screenshots.js`.
-
-`npm run test:all` runs both. If a Chromium is already installed, `PW_CHROMIUM_PATH` can point to it.
