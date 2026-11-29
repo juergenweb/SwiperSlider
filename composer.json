@@ -1,5 +1,5 @@
 {
-    "name": "processwire/swiperslider",
+    "name": "juergenweb/swiperslider",
     "description": "Dev dependencies for running the SwiperSlider test suite.",
     "type": "project",
     "license": "MIT",

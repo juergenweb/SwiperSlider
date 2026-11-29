@@ -297,3 +297,8 @@ With the admin variables set, `tests/e2e/admin-preview.spec.js` tests the live p
 
 The images of this README (`docs/images`) are made from a real site with `npm run screenshots`; the variables are described at the top of `scripts/screenshots.js`. `npm run test:all` runs the JavaScript and the browser tests.
 
+## License
+
+SwiperSlider is released under the [MIT License](LICENSE).
+
+It uses [Swiper](https://swiperjs.com) (MIT) and a selection of [Lucide](https://lucide.dev) icons (ISC, parts MIT). The notices are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Icons or fonts that you add yourself keep their own licenses.
