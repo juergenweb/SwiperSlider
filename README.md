@@ -264,7 +264,7 @@ The tests are only needed if you want to work on the module. They are in the fol
 | Integration tests | a ProcessWire development installation | `vendor/bin/phpunit -c phpunit-integration.xml` |
 | Admin tests | a ProcessWire development installation with a login | `npm run test:e2e` with environment variables |
 
-On GitHub the workflow `.github/workflows/tests.yml` runs on every push and pull request: a syntax check of all PHP files with PHP 8.1 to 8.4 (the module requires 8.1), PHPUnit with PHP 8.2 to 8.4 (PHPUnit 11 needs 8.2), Vitest and the browser tests of the website. The integration tests and the admin tests need a ProcessWire installation and are only run locally.
+On GitHub the workflow `.github/workflows/tests.yml` runs on every push and pull request: a syntax check of all PHP files with PHP 8.1 to 8.5 (the module requires 8.1), PHPUnit with PHP 8.2 to 8.5 (PHPUnit 11 needs 8.2), Vitest and the browser tests of the website. The integration tests and the admin tests need a ProcessWire installation and are only run locally.
 
 Some tests are configured with environment variables. How you set them depends on your system:
 
@@ -276,6 +276,8 @@ set PW_ROOT=C:\path\to\site          export PW_ROOT=/path/to/site
 **Unit tests** are fast and need no ProcessWire. They include the security tests of the HTML sanitizer.
 
 **Integration tests** (save in the admin, round trip of a slider, multilingual save, website output, module setup, replacing an image, packed form fields, hostile data) boot a real ProcessWire installation and use its database and files. Run them only against a development installation, never against a live site. `PW_ROOT` is the root of that installation (the folder with `index.php`, `wire/` and `site/`). If the module is installed in `site/modules/SwiperSlider`, the root is found automatically and `PW_ROOT` is not needed. Test data is named `swiperslider-test-...` and removed again after each test.
+
+One integration test (`ModuleLifecycleTest::testUninstallAndInstallAgain`) uninstalls the three modules for real and installs them again. That deletes the module settings and is impossible on a site that has slider fields, so it is skipped unless you set `PW_LIFECYCLE=1`, and then only runs on a site without any slider field (an empty development installation).
 
 **JavaScript tests** (`tests/jstests`, Vitest with jsdom): start of the sliders, configuration, arrows and pagination, text scaling, alt text of mobile images, the data helpers of the admin preview and the packing of the form fields before saving. `tests/fixtures/pack-contract.json` is shared with an integration test, so the packing in the browser and the unpacking on the server cannot drift apart.
 
