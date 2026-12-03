@@ -18,7 +18,7 @@ class FieldtypeSwiperSlider extends FieldtypeImage {
 	public static function getModuleInfo() {
 		return array(
 			'title' => 'Swiper Slider',
-			'version' => 100,
+			'version' => 101,
 			'summary' => 'Field that stores slides (image, multilingual texts and buttons) for the Swiper based slider.',
 			'icon' => 'sliders',
 			'installs' => array('InputfieldSwiperSlider'),

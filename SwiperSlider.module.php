@@ -26,7 +26,7 @@ class SwiperSlider extends WireData implements Module, ConfigurableModule {
 	public static function getModuleInfo() {
 		return array(
 			'title' => 'Swiper Slider',
-			'version' => 100,
+			'version' => 101,
 			'summary' => 'Responsive slider based on Swiper with multilingual texts and buttons per slide. Installs a Fieldtype and an Inputfield.',
 			'icon' => 'sliders',
 			'autoload' => true,
