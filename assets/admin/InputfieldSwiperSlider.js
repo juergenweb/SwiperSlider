@@ -3385,6 +3385,30 @@
 		return '';
 	}
 
+	/** Height of the fixed or sticky header of the admin (plus a little air), so a jump target is not hidden below it */
+	function headerClearance() {
+		var h = 0;
+		document.querySelectorAll('#pw-masthead, #masthead, .pw-masthead, #main-nav, .uk-sticky-fixed, .uk-navbar-container').forEach(function(n) {
+			var cs = window.getComputedStyle(n);
+			if(cs.position !== 'fixed' && cs.position !== 'sticky') return;
+			var r = n.getBoundingClientRect();
+			if(r.height > 0 && r.top <= 1) h = Math.max(h, r.bottom);
+		});
+		return (h || 80) + 12;
+	}
+	(window.SwiperSliderModule = window.SwiperSliderModule || {}).headerClearance = headerClearance;
+
+	/** Scrolls so that the heading of an opened area sits right below the header (done again after the layout has settled) */
+	function alignTab(btn) {
+		var go = function() {
+			if(!btn.isConnected) return;
+			var d = btn.getBoundingClientRect().top - headerClearance();
+			if(Math.abs(d) > 1) window.scrollBy(0, d);
+		};
+		window.requestAnimationFrame(go);
+		window.setTimeout(go, 150);
+	}
+
 	function initButtonTabs() {
 		document.querySelectorAll('.SwiperStyling:not([data-tabs]), .SwiperIconLook:not([data-tabs])').forEach(function(box) {
 			var groups = [];
@@ -3409,7 +3433,13 @@
 				b.innerHTML = "<svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'>" + TAB_ICONS[g.type] + "</svg><span class='SwiperTabs__txt'></span><i class='SwiperTabs__dot' aria-hidden='true'></i>";
 				b.querySelector('.SwiperTabs__txt').textContent = label;
 				// Clicking the opened area closes it again
-				b.addEventListener('click', function() { show(g.el.classList.contains('is-tabhidden') ? g.type : '', true); });
+				b.addEventListener('click', function() {
+					var open = g.el.classList.contains('is-tabhidden');
+					show(open ? g.type : '', true);
+					// The area that was open before closes, so the page below it moves up: bring the opened area to the top of the
+					// screen, below the fixed header of the admin
+					if(open) alignTab(b);
+				});
 				b.addEventListener('keydown', function(e) {
 					var i = groups.map(function(x) { return x.type; }).indexOf(g.type), n = -1;
 					if(e.key === 'ArrowDown' || e.key === 'ArrowRight') n = (i + 1) % groups.length;
