@@ -71,6 +71,16 @@ class InputfieldSwiperSlider extends InputfieldImage {
 	}
 
 	/**
+	 * Setting "Warn about low contrast" of the main module (on unless it was turned off)
+	 *
+	 * @return bool
+	 */
+	protected function contrastWarnings() {
+		$m = $this->wire()->modules->get('SwiperSlider');
+		return !$m || $m->get('contrastWarnings') === null || (bool) $m->get('contrastWarnings');
+	}
+
+	/**
 	 * Input settings of the field: the core's plus "Show in its own tab"
 	 *
 	 * @return InputfieldWrapper
@@ -224,7 +234,7 @@ class InputfieldSwiperSlider extends InputfieldImage {
 			}
 		}
 		if($title === '') $title = $pagefile->basename();
-		$checks = $this->wire(new SwiperSliderChecks())->run($pagefile, array('autoplay' => (bool) $this->option('autoplay'), 'autoplayDelay' => (int) $this->option('autoplayDelay'), 'imageWidths' => (string) $this->option('imageWidths'), 'mobileRatio' => (string) $this->option('mobileRatio'), 'imageRatio' => (string) $this->option('imageRatio'), 'mobileMinWidth' => self::MOBILE_MIN_WIDTH));
+		$checks = $this->wire(new SwiperSliderChecks())->run($pagefile, array('autoplay' => (bool) $this->option('autoplay'), 'autoplayDelay' => (int) $this->option('autoplayDelay'), 'imageWidths' => (string) $this->option('imageWidths'), 'mobileRatio' => (string) $this->option('mobileRatio'), 'imageRatio' => (string) $this->option('imageRatio'), 'mobileMinWidth' => self::MOBILE_MIN_WIDTH, 'contrast' => $this->contrastWarnings()));
 		$openChecks = $this->wire(new SwiperSliderChecks())->countOpen($checks);
 		$todoChecks = 0; // errors (to do) and notes (warnings, hints) are shown differently in the header of the slide
 		$warnChecks = 0; // warnings: a warning triangle (wins over notes)
@@ -1350,6 +1360,7 @@ class InputfieldSwiperSlider extends InputfieldImage {
 			'shapes' => SwiperSliderShapes::all(),
 			'bgPad' => max(0, min(64, (int) $this->option('bgPadding'))),
 			'bgRad' => max(0, min(60, (int) $this->option('bgRadius'))),
+			'contrast' => $this->contrastWarnings(),
 			'labels' => array(
 				'btnContrast' => $this->_('Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).'),
 				'slide' => $this->_('Slide settings'),

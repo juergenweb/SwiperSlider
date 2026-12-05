@@ -16,7 +16,8 @@ class SwiperSliderChecks extends Wire {
 	 * Get the checks for a slide
 	 *
 	 * @param SwiperSlide $slide
-	 * @param array $options Field settings: autoplay (bool), autoplayDelay (ms), imageWidths (string like "480,768,1200,1920")
+	 * @param array $options Field settings: autoplay (bool), autoplayDelay (ms), imageWidths (string like "480,768,1200,1920"),
+	 *  contrast (bool, default true: false leaves out the check of the text on the image)
 	 * @return WireData[] Each with:
 	 *  - `name` (string): Identifier of the check, i.e. "alt", "imageSize", "button1", "translations", "timeline", "hidden".
 	 *  - `group` (string): "image", "buttons", "translations", "timeline" or "hidden".
@@ -28,7 +29,7 @@ class SwiperSliderChecks extends Wire {
 
 		$checks = array();
 		foreach($this->checkImage($slide, $options) as $c) $checks[] = $c;
-		foreach($this->checkContrast($slide, $options) as $c) $checks[] = $c;
+		if(!isset($options['contrast']) || $options['contrast']) foreach($this->checkContrast($slide, $options) as $c) $checks[] = $c;
 		foreach($this->checkButtons($slide) as $c) $checks[] = $c;
 		foreach($this->checkTranslations($slide) as $c) $checks[] = $c;
 		foreach($this->checkTimeline($slide, $options) as $c) $checks[] = $c;

@@ -90,4 +90,19 @@ describe('note under the preview', () => {
     p.checkButtonContrast();
     expect(p.contrastNote.hidden).toBe(true);
   });
+
+  it('shows nothing when the warnings are switched off in the module settings', () => {
+    const p = Object.create(S.Preview.prototype);
+    const b = { offsetWidth: 10, classList: { toggle() {} } };
+    const wrap = { getAttribute: () => 'btn1', querySelector: () => b };
+    p.cfg = { labels: {}, contrast: false };
+    p.doc = {};
+    p.langNote = null;
+    p.contrastNote = { hidden: false, textContent: 'old' };
+    p.parts = { layer: { querySelectorAll: () => [wrap] } };
+    p.buttonContrast = () => 1.2;
+    p.checkButtonContrast();
+    expect(p.contrastNote.hidden).toBe(true);
+    expect(p.contrastNote.textContent).toBe('');
+  });
 });

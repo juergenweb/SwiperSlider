@@ -17,6 +17,7 @@
  *
  * @property bool|int $autoAssets Inject CSS/JS automatically when a slider was rendered
  * @property bool|int $baseCss Also load the minimal base stylesheet (slider.css)
+ * @property bool|int $contrastWarnings Warn about text and buttons that are hard to read (checklist and live preview)
  */
 class SwiperSlider extends WireData implements Module, ConfigurableModule {
 
@@ -54,6 +55,7 @@ class SwiperSlider extends WireData implements Module, ConfigurableModule {
 		parent::__construct();
 		$this->set('autoAssets', 1);
 		$this->set('baseCss', 1);
+		$this->set('contrastWarnings', 1);
 	}
 
 	public function init() {
@@ -266,6 +268,14 @@ class SwiperSlider extends WireData implements Module, ConfigurableModule {
 		$f->label = __('Load base stylesheet');
 		$f->description = __('Minimal layout styles for slides, texts and buttons. Turn off if you style everything yourself.');
 		$f->attr('checked', !isset($data['baseCss']) || !empty($data['baseCss']));
+		$inputfields->add($f);
+
+		/** @var InputfieldCheckbox $f */
+		$f = $modules->get('InputfieldCheckbox');
+		$f->attr('name', 'contrastWarnings');
+		$f->label = __('Warn about low contrast');
+		$f->description = __('Shows a warning in the checklist (text on the image) and in the live preview (button text on its background) when a text is hard to read. Turn off if you do not want these hints.');
+		$f->attr('checked', !isset($data['contrastWarnings']) || !empty($data['contrastWarnings']));
 		$inputfields->add($f);
 
 		wire()->classLoader->addNamespace('ProcessWire', __DIR__ . '/classes/');

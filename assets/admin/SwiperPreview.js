@@ -5570,12 +5570,12 @@
 	/** Shows a note under the preview for buttons whose text is hard to read (below 3 : 1) */
 	Preview.prototype.checkButtonContrast = function() {
 		if(!this.doc || !this.parts || !this.parts.layer) return;
-		var L = this.cfg.labels || {}, self = this, bad = [];
+		var L = this.cfg.labels || {}, self = this, bad = [], off = this.cfg.contrast === false;
 		this.parts.layer.querySelectorAll('[data-el]').forEach(function(w) {
 			var m = /^btn(\d+)$/.exec(w.getAttribute('data-el') || '');
 			var btn = m ? w.querySelector('.swiper-slide__button') : null;
 			if(!btn || !btn.offsetWidth) return;
-			var ratio = self.buttonContrast(btn);
+			var ratio = off ? null : self.buttonContrast(btn);
 			btn.classList.toggle('sw-lowc', ratio !== null && ratio < 3);
 			if(ratio !== null && ratio < 3) bad.push((L.btnContrast || 'Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).').replace('%n', m[1]).replace('%r', (Math.round(ratio * 10) / 10).toFixed(1)));
 		});

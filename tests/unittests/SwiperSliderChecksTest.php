@@ -311,6 +311,17 @@ final class SwiperSliderChecksTest extends TestCase
         $this->assertArrayNotHasKey('contrast1', $enough);
     }
 
+    public function testTheContrastCheckCanBeSwitchedOff(): void
+    {
+        $slide = $this->textSlide([], '<p>Hello world</p>', ['small' => $this->smallImage(255, 255, 255)]);
+        $off = $this->runChecks($slide, ['contrast' => false]);
+        $this->assertArrayNotHasKey('contrast1', $off);
+        $this->assertArrayNotHasKey('contrast', $off, 'neither a warning nor the "readable" entry');
+        // on by default and when asked for
+        $this->assertArrayHasKey('contrast1', $this->runChecks($slide));
+        $this->assertArrayHasKey('contrast1', $this->runChecks($slide, ['contrast' => true]));
+    }
+
     public function testDarkTextColorOnABrightImageIsFine(): void
     {
         $c = $this->runChecks($this->textSlide([], '<p><span style="color:#000000">Hello</span></p>', ['small' => $this->smallImage(255, 255, 255)]));

@@ -723,3 +723,5 @@
 "Large","Groß","","site/modules/SwiperSlider/InputfieldSwiperSlider.module.php","3a69b34ce86dacb205936a8094f6c743"
 "Image %d","Bild %d","","site/modules/SwiperSlider/classes/SwiperSliderChecks.php","e1439766d9e1ae3c06df6164719f0858"
 "Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).","Button %n: Der Text ist auf seinem Hintergrund schwer lesbar (etwa %r : 1, empfohlen sind mindestens 3 : 1).","","site/modules/SwiperSlider/InputfieldSwiperSlider.module.php","edde615fca353c4118504666b3a80eda"
+"Warn about low contrast","Bei geringem Kontrast warnen","","site/modules/SwiperSlider/SwiperSlider.module.php","1e640982ad5a55c0c881781ce6486e93"
+"Shows a warning in the checklist (text on the image) and in the live preview (button text on its background) when a text is hard to read. Turn off if you do not want these hints.","Zeigt eine Warnung in der Checkliste (Text auf dem Bild) und in der Live-Vorschau (Buttontext auf seinem Hintergrund), wenn ein Text schlecht lesbar ist. Ausschalten, wenn du diese Hinweise nicht möchtest.","","site/modules/SwiperSlider/SwiperSlider.module.php","a655923ee0baeaa928f0214bf016aead"
