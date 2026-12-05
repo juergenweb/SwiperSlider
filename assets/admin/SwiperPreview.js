@@ -149,6 +149,39 @@
 		return Math.max(min, Math.min(max, n));
 	}
 
+	/** CSS color (rgb/rgba, comma or space syntax, "transparent") to {r,g,b,a}, or null */
+	function parseCssColor(str) {
+		str = String(str || '').trim().toLowerCase();
+		if(str === 'transparent') return { r: 0, g: 0, b: 0, a: 0 };
+		var m = /^rgba?\(([^)]*)\)$/.exec(str);
+		if(!m) return null;
+		var p = m[1].split(/[ ,\/]+/).filter(function(x) { return x !== ''; });
+		if(p.length < 3) return null;
+		var n = function(x) { return x.slice(-1) === '%' ? parseFloat(x) * 2.55 : parseFloat(x); };
+		var c = { r: n(p[0]), g: n(p[1]), b: n(p[2]), a: 1 };
+		if(p.length > 3) c.a = p[3].slice(-1) === '%' ? parseFloat(p[3]) / 100 : parseFloat(p[3]);
+		if(isNaN(c.r) || isNaN(c.g) || isNaN(c.b) || isNaN(c.a)) return null;
+		return c;
+	}
+
+	/** Color `top` (with alpha) painted over the opaque color `bottom` */
+	function compositeColor(top, bottom) {
+		var a = top.a === undefined ? 1 : top.a;
+		return { r: top.r * a + bottom.r * (1 - a), g: top.g * a + bottom.g * (1 - a), b: top.b * a + bottom.b * (1 - a), a: 1 };
+	}
+
+	/** Relative luminance (WCAG) of an opaque color */
+	function relLuminance(c) {
+		var f = function(v) { v = Math.max(0, Math.min(255, v)) / 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+		return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b);
+	}
+
+	/** Contrast ratio (1 ... 21) of two opaque colors */
+	function contrastRatio(c1, c2) {
+		var a = relLuminance(c1), b = relLuminance(c2);
+		return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+	}
+
 	function esc(str) {
 		return String(str).replace(/[&<>"']/g, function(c) {
 			return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -5340,6 +5373,7 @@
 		this.updateHandleSides();
 		this.markTransparent();
 		this.watchButtons();
+		this.scheduleContrast();
 		this.updateMiniPreviews(v);
 		if(!this.metricsSynced && this.doc && this.parts && this.parts.slide) { this.metricsSynced = true; this.btnSyncs.forEach(function(f) { f(); }); }
 		this.fit();
@@ -5482,6 +5516,89 @@
 	};
 
 	/** Watches the size of the buttons: when one changes (font loaded, text changed) its frame follows */
+	/**
+	 * Average color of the slide image (with the overlay) behind a rectangle (viewport coordinates of the preview frame), or null
+	 * when it cannot be read (no image, image from another origin, ...). Tests replace this method.
+	 */
+	Preview.prototype.sampleBackdrop = function(rect) {
+		var p = this.parts, img = p && p.img;
+		if(!img || !img.naturalWidth || !this.doc) return null;
+		var win = this.doc.defaultView, box = img.getBoundingClientRect();
+		if(!box.width || !box.height) return null;
+		var nw = img.naturalWidth, nh = img.naturalHeight, scale = Math.max(box.width / nw, box.height / nh);
+		var pos = (win.getComputedStyle(img).objectPosition || '50% 50%').split(' ');
+		var px = parseFloat(pos[0]), py = parseFloat(pos[1] === undefined ? pos[0] : pos[1]);
+		if(isNaN(px)) px = 50;
+		if(isNaN(py)) py = 50;
+		var ox = (box.width - nw * scale) * px / 100, oy = (box.height - nh * scale) * py / 100;
+		var x1 = Math.max(0, (rect.left - box.left - ox) / scale), y1 = Math.max(0, (rect.top - box.top - oy) / scale);
+		var x2 = Math.min(nw, (rect.right - box.left - ox) / scale), y2 = Math.min(nh, (rect.bottom - box.top - oy) / scale);
+		if(x2 - x1 < 1 || y2 - y1 < 1) return null;
+		var rgb;
+		try {
+			var cv = document.createElement('canvas');
+			cv.width = 8; cv.height = 8;
+			var ctx = cv.getContext('2d');
+			ctx.drawImage(img, x1, y1, x2 - x1, y2 - y1, 0, 0, 8, 8);
+			var d = ctx.getImageData(0, 0, 8, 8).data, r = 0, g = 0, b = 0, n = 0;
+			for(var i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
+			rgb = { r: r / n, g: g / n, b: b / n, a: 1 };
+		} catch(err) { return null; }
+		var ov = p.overlay ? parseCssColor(win.getComputedStyle(p.overlay).backgroundColor) : null;
+		if(ov && ov.a > 0) rgb = compositeColor(ov, rgb);
+		return rgb;
+	};
+
+	/** Contrast ratio between text and background of a button as shown in the preview, or null when it cannot be told */
+	Preview.prototype.buttonContrast = function(btn) {
+		var win = this.doc && this.doc.defaultView;
+		if(!win) return null;
+		var cs = win.getComputedStyle(btn);
+		var fg = parseCssColor(cs.color), bg = parseCssColor(cs.backgroundColor);
+		if(!fg || !bg) return null;
+		// Gradient or image as background: not measurable
+		if(cs.backgroundImage && cs.backgroundImage !== 'none') return null;
+		var base = bg;
+		if(bg.a < 1) {
+			var back = this.sampleBackdrop(btn.getBoundingClientRect());
+			if(!back) return null;
+			base = compositeColor(bg, back);
+		}
+		return contrastRatio(compositeColor(fg, base), base);
+	};
+
+	/** Shows a note under the preview for buttons whose text is hard to read (below 3 : 1) */
+	Preview.prototype.checkButtonContrast = function() {
+		if(!this.doc || !this.parts || !this.parts.layer) return;
+		var L = this.cfg.labels || {}, self = this, bad = [];
+		this.parts.layer.querySelectorAll('[data-el]').forEach(function(w) {
+			var m = /^btn(\d+)$/.exec(w.getAttribute('data-el') || '');
+			var btn = m ? w.querySelector('.swiper-slide__button') : null;
+			if(!btn || !btn.offsetWidth) return;
+			var ratio = self.buttonContrast(btn);
+			btn.classList.toggle('sw-lowc', ratio !== null && ratio < 3);
+			if(ratio !== null && ratio < 3) bad.push((L.btnContrast || 'Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).').replace('%n', m[1]).replace('%r', (Math.round(ratio * 10) / 10).toFixed(1)));
+		});
+		if(!this.contrastNote) {
+			var host = this.langNote ? this.langNote.parentNode : this.el;
+			this.contrastNote = document.createElement('small');
+			this.contrastNote.className = 'SwiperPreview__contrast';
+			this.contrastNote.setAttribute('role', 'status');
+			this.contrastNote.hidden = true;
+			host.insertBefore(this.contrastNote, this.langNote ? this.langNote.nextSibling : null);
+		}
+		this.contrastNote.hidden = !bad.length;
+		this.contrastNote.textContent = bad.join(' ');
+	};
+
+	/** Measures after the render (and again when the image or fonts are loaded) */
+	Preview.prototype.scheduleContrast = function() {
+		var self = this, img = this.parts && this.parts.img;
+		if(img && !img._swc && img.addEventListener) { img._swc = true; img.addEventListener('load', function() { self.scheduleContrast(); }); }
+		clearTimeout(this.contrastTimer);
+		this.contrastTimer = setTimeout(function() { self.checkButtonContrast(); }, 150);
+	};
+
 	Preview.prototype.watchButtons = function() {
 		if(!window.ResizeObserver || !this.parts || !this.parts.layer) return;
 		var self = this;

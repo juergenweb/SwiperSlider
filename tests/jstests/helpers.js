@@ -82,7 +82,7 @@ export function loadPreview() {
   if (end < 0) throw new Error('SwiperPreview.js: closing "})();" not found');
   const names = ['parseBox', 'parseSet', 'parseScales', 'scalesToString', 'setToString', 'defaultBox', 'isBtn', 'isImg', 'isIco', 'stepOf',
     'round', 'clamp', 'padToPx', 'pxToPad', 'igEm', 'padCss', 'normalizeColor', 'cleanStyle', 'zoomToPos', 'posToZoom',
-    'parseBgs', 'bgsToString', 'parseHide', 'hideToString', 'isEmptyHtml', 'mobileCrop', 'objectPosition', 'esc', 'Preview'];
+    'parseBgs', 'bgsToString', 'parseHide', 'hideToString', 'isEmptyHtml', 'mobileCrop', 'objectPosition', 'parseCssColor', 'compositeColor', 'relLuminance', 'contrastRatio', 'esc', 'Preview'];
   js = js.slice(0, end) + 'globalThis.__swPreview = {' + names.map((n) => n + ': ' + n).join(', ') +
     ', setElements: function(e) { ELEMENTS = e; }, getElements: function() { return ELEMENTS; } };\n' + js.slice(end);
   delete globalThis.__swPreview;

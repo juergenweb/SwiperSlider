@@ -1516,6 +1516,9 @@
         },
         "46ecf91c22fc7d90f554f870c5f03d4e": {
             "text": "Das Original wird ausgeliefert (es ist bereits klein genug)."
+        },
+        "edde615fca353c4118504666b3a80eda": {
+            "text": "Button %n: Der Text ist auf seinem Hintergrund schwer lesbar (etwa %r : 1, empfohlen sind mindestens 3 : 1)."
         }
     }
 }

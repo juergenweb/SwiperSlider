@@ -140,6 +140,25 @@ final class WebsiteOutputTest extends TestCase
         $this->assertStringNotContainsString('z-index:', $page->$field->render());
     }
 
+    /**
+     * Renders a page without the prepend/append files of the site (_init.php, _main.php ...): they belong to the website, may declare
+     * functions and break when they are loaded a second time in the same process.
+     */
+    private function renderPage($page): string
+    {
+        $config = $this->api('config');
+        $prepend = $config->prependTemplateFile;
+        $append = $config->appendTemplateFile;
+        $config->prependTemplateFile = '';
+        $config->appendTemplateFile = '';
+        try {
+            return (string) $page->render();
+        } finally {
+            $config->prependTemplateFile = $prepend;
+            $config->appendTemplateFile = $append;
+        }
+    }
+
     public function testAWholePageGetsTheStylesInTheHeadAndTheScriptsBeforeTheEnd(): void
     {
         $field = $this->fieldName;
@@ -151,7 +170,7 @@ final class WebsiteOutputTest extends TestCase
         $this->tempFiles[] = $file;
 
         $module = $this->resetAssetFlags();
-        $out = $page->render();
+        $out = $this->renderPage($page);
 
         $this->assertStringContainsString('Whole page', $out);
         $head = strpos($out, '</head>');
@@ -176,7 +195,7 @@ final class WebsiteOutputTest extends TestCase
         file_put_contents($file, '<!doctype html><html><head></head><body>No slider here</body></html>');
         $this->tempFiles[] = $file;
 
-        $out = $this->page->render();
+        $out = $this->renderPage($this->page);
         $this->assertStringContainsString('No slider here', $out);
         $this->assertStringNotContainsString('swiper-bundle', $out);
         $this->assertStringNotContainsString('slider-init.js', $out);

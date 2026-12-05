@@ -1351,6 +1351,7 @@ class InputfieldSwiperSlider extends InputfieldImage {
 			'bgPad' => max(0, min(64, (int) $this->option('bgPadding'))),
 			'bgRad' => max(0, min(60, (int) $this->option('bgRadius'))),
 			'labels' => array(
+				'btnContrast' => $this->_('Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).'),
 				'slide' => $this->_('Slide settings'),
 				'mobileSize' => $this->_('Mobile text size'),
 				'sizeDefault' => $this->_('Default'),

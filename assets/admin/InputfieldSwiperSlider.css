@@ -3699,6 +3699,11 @@ html.SwiperFileDrag .SwiperDropHint {
 	border-left: 3px solid #2a6ebb; border-radius: 4px; background: rgba(42, 110, 187, 0.08);
 }
 .SwiperPreview__langw[hidden] { display: none; }
+.SwiperPreview__contrast {
+	display: block; margin: 0.4em 0; padding: 0.45em 0.8em;
+	border-left: 3px solid #d9822b; border-radius: 4px; background: rgba(217, 130, 43, 0.1);
+}
+.SwiperPreview__contrast[hidden] { display: none; }
 .SwiperPreview__langwreset {
 	cursor: pointer; padding: 0.15em 0.7em; border: 1px solid rgba(0, 0, 0, 0.25); border-radius: 999px;
 	background: #fff; color: inherit; font-size: 0.95em;

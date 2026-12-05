@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- Live preview: buttons are now checked for readability. The contrast between the button text and its background is measured from the real (computed) styles of the website, including semi-transparent or missing backgrounds, which are measured over the slide image. Below 3 : 1 a note appears under the preview.
+
 ## 1.0.1 – 2026-12-03
 
 ### Fixed

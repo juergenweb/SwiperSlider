@@ -722,3 +722,4 @@
 "Small","Klein","","site/modules/SwiperSlider/InputfieldSwiperSlider.module.php","2660064e68655415da2628c2ae2f7592"
 "Large","Groß","","site/modules/SwiperSlider/InputfieldSwiperSlider.module.php","3a69b34ce86dacb205936a8094f6c743"
 "Image %d","Bild %d","","site/modules/SwiperSlider/classes/SwiperSliderChecks.php","e1439766d9e1ae3c06df6164719f0858"
+"Button %n: the text is hard to read on its background (about %r : 1, at least 3 : 1 is recommended).","Button %n: Der Text ist auf seinem Hintergrund schwer lesbar (etwa %r : 1, empfohlen sind mindestens 3 : 1).","","site/modules/SwiperSlider/InputfieldSwiperSlider.module.php","edde615fca353c4118504666b3a80eda"
