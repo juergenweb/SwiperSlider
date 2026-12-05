@@ -36,7 +36,7 @@ class InputfieldSwiperSlider extends InputfieldImage {
 	public static function getModuleInfo() {
 		return array(
 			'title' => 'Swiper Slider',
-			'version' => 101,
+			'version' => 110,
 			'summary' => 'Admin input for slides with image, multilingual texts and buttons.',
 			'icon' => 'sliders',
 			'requires' => array('FieldtypeSwiperSlider'),
