@@ -59,13 +59,17 @@ final class SwiperSlideBackgroundsTest extends SwiperSlideTestCase
     public function testZoomRangeDependsOnTheElement(): void
     {
         $slide = $this->makeSlide(['bg' => [
-            'blk1' => ['z' => 500],
+            'blk1' => ['z' => 500, 'zm' => 500],
             'blk2' => ['z' => 10],
+            'blk3' => ['z' => 300, 'zm' => 380],
             'img1' => ['z' => 500],
             'img2' => ['z' => 10],
         ]]);
         $bgs = $slide->backgrounds();
-        $this->assertSame(200, $bgs['blk1']['z']);
+        $this->assertSame(400, $bgs['blk1']['z']);
+        $this->assertSame(400, $bgs['blk1']['zm'], 'small screens: the same limit');
+        $this->assertSame(300, $bgs['blk3']['z'], 'a value above the old limit of 200 stays');
+        $this->assertSame(380, $bgs['blk3']['zm']);
         $this->assertSame(50, $bgs['blk2']['z']);
         $this->assertSame(400, $bgs['img1']['z']);
         $this->assertSame(25, $bgs['img2']['z']);

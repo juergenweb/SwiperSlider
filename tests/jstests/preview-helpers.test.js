@@ -218,8 +218,9 @@ describe('boxes and looks of the elements (parseBgs / bgsToString)', () => {
     expect(bgs.blk1.sh).toBeUndefined(); // unknown shadow
   });
 
-  it('limits the zoom: text blocks 50-200, icons and images 25-400, 100 means "no zoom"', () => {
-    expect(pv.parseBgs('{"blk1":{"c":"#000","z":500}}').blk1.z).toBe(200);
+  it('limits the zoom: text blocks 50-400, icons and images 25-400, 100 means "no zoom"', () => {
+    expect(pv.parseBgs('{"blk1":{"c":"#000","z":500}}').blk1.z).toBe(400);
+    expect(pv.parseBgs('{"blk1":{"c":"#000","zm":300}}').blk1.zm).toBe(300); // small screens: same range
     expect(pv.parseBgs('{"blk1":{"c":"#000","z":10}}').blk1.z).toBe(50);
     expect(pv.parseBgs('{"blk1":{"c":"#000","z":100}}').blk1.z).toBeUndefined(); // 100 % is not stored
     expect(pv.parseBgs('{"ico1":{"c":"#000","z":1000}}').ico1.z).toBe(400);
@@ -276,15 +277,21 @@ describe('zoom slider (logarithmic)', () => {
     expect(pv.posToZoom(0, 'img1')).toBe(100);
   });
 
-  it('reaches 1/R and R times at the ends (text 2, icons and images 4)', () => {
-    expect(pv.posToZoom(100, 'blk1')).toBe(200);
+  it('reaches the limits at the ends (text 50-400 %, icons and images 25-400 %)', () => {
+    expect(pv.posToZoom(100, 'blk1')).toBe(400);
     expect(pv.posToZoom(-100, 'blk1')).toBe(50);
     expect(pv.posToZoom(100, 'img1')).toBe(400);
     expect(pv.posToZoom(-100, 'ico1')).toBe(25);
   });
 
   it('is the inverse of itself', () => {
-    [50, 70, 100, 140, 200].forEach((z) => expect(pv.posToZoom(pv.zoomToPos(z, 'blk1'), 'blk1')).toBeCloseTo(z, -1));
+    [50, 70, 100, 140, 200, 370].forEach((z) => expect(pv.posToZoom(pv.zoomToPos(z, 'blk1'), 'blk1')).toBeCloseTo(z, -1));
+  });
+
+  it('text: 200 % is no longer the end of the slider', () => {
+    expect(pv.zoomToPos(200, 'blk1')).toBeLessThan(100);
+    expect(pv.zoomToPos(400, 'blk1')).toBe(100);
+    expect(pv.zoomToPos(50, 'blk1')).toBe(-100);
   });
 
   it('buttons: 50 % to 300 % and snap to the preset sizes', () => {

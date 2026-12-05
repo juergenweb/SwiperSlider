@@ -1080,9 +1080,9 @@ class SwiperSlide extends Pageimage {
 			$ics = self::isIconName($name) && isset($d['ics']) && in_array($d['ics'], array('soft', 'hard', 'glow', 'lift'), true) ? $d['ics'] : ''; // shadow of the icon of an icon element
 			$imgSet = $withIcons && (isset($d['mw']) || isset($d['mp']) || isset($d['mg']));
 			$rot = (self::isImageName($name) || self::isIconName($name)) && isset($d['rot']) && is_numeric($d['rot']) ? max(-180, min(180, (int) round((float) $d['rot']))) : 0;
-			// Zoom of a text block (50-200 %) or of an icon element (25-400 %), in percent; zm = zoom on small screens, its own value (0 = 100 %)
-			$zLo = self::isIconName($name) || self::isImageName($name) ? 25 : 50; // blocks 50-200 %, icons and images 25-500 %
-			$zHi = self::isIconName($name) || self::isImageName($name) ? 400 : 200;
+			// Zoom of a text block (50-400 %) or of an icon element (25-400 %), in percent; zm = zoom on small screens, its own value (0 = 100 %)
+			$zLo = self::isIconName($name) || self::isImageName($name) ? 25 : 50; // blocks 50-400 %, icons and images 25-400 %
+			$zHi = 400;
 			$zOk = preg_match('/^blk\d+$/', $name) || self::isIconName($name) || self::isImageName($name);
 			$z = $zOk && isset($d['z']) && is_numeric($d['z']) ? max($zLo, min($zHi, (int) round((float) $d['z']))) : 100;
 			$zm = $zOk && isset($d['zm']) && is_numeric($d['zm']) ? max($zLo, min($zHi, (int) round((float) $d['zm']))) : 0;

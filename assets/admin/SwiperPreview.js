@@ -286,7 +286,9 @@
 	var TS_DEFAULTS = { soft: { x: 0, y: 2, b: 6, a: 45 }, hard: { x: 2, y: 2, b: 0, a: 80 }, glow: { x: 0, y: 0, b: 12, a: 80 }, outline: { x: 1, y: 0, b: 0, a: 100 }, lift: { x: 0, y: -1, b: 0, a: 60 } };
 
 	/* Zoom sliders run from -100 to 100 on a logarithmic scale: the middle is 100 % (default), the ends are 1/R and R times (R = 2 for text blocks, 4 for images and icons) */
-	function zoomR(name) { return isIco(name) || isImg(name) ? 4 : 2; }
+	// Zoom range of the slider: icons and images 25 % ... 400 %, text blocks 50 % ... 400 % (below the middle 1/2 per half, above it 4 times)
+	function zoomDown(name) { return isIco(name) || isImg(name) ? 4 : 2; }
+	function zoomUp() { return 4; }
 	// Buttons: 50 % ... 100 % (middle) ... 300 %; below the middle the scale is 1/2 per half, above it 3 times per half
 	function isBtnZoom(name) { return name === 'btn' || isBtn(name); }
 	var BTN_MOBILE_ZOOM = { 125: 100, 160: 112, 200: 125, 250: 156, 300: 187 }; // zoom on small screens for the desktop size of a preset
@@ -296,7 +298,8 @@
 			var zz = clamp(z, 50, 300);
 			return Math.round(100 * Math.log(zz / 100) / Math.log(zz < 100 ? 2 : 3));
 		}
-		return Math.round(100 * Math.log(Math.max(1, z) / 100) / Math.log(zoomR(name)));
+		var zc = Math.max(1, z);
+		return Math.round(100 * Math.log(zc / 100) / Math.log(zc < 100 ? zoomDown(name) : zoomUp()));
 	}
 	function posToZoom(t, name) {
 		if(isBtnZoom(name)) {
@@ -304,7 +307,7 @@
 			for(var i = 0; i < BTN_ZOOM_STEPS.length; i++) if(Math.abs(v - BTN_ZOOM_STEPS[i]) <= 1.5) return BTN_ZOOM_STEPS[i];
 			return clamp(v, 50, 300);
 		}
-		return clamp(Math.round(100 * Math.pow(zoomR(name), t / 100)), Math.round(100 / zoomR(name)), 100 * zoomR(name));
+		return clamp(Math.round(100 * Math.pow(t < 0 ? zoomDown(name) : zoomUp(), t / 100)), Math.round(100 / zoomDown(name)), 100 * zoomUp());
 	}
 
 	function hasBox(bg) { return !!bg && (!!bg.c || bg.bw > 0 || !!bg.sh); }
@@ -325,7 +328,7 @@
 			var ts = TEXT_SHADOWS.indexOf(d.ts) >= 0 ? d.ts : '';
 			var im = d.mp !== undefined || d.mw !== undefined || d.mg !== undefined;
 			var rot = !(isImg(name) || isIco(name)) || isNaN(parseFloat(d.rot)) ? 0 : clamp(Math.round(parseFloat(d.rot)), -180, 180);
-			var zLo = isIco(name) || isImg(name) ? 25 : 50, zHi = isIco(name) || isImg(name) ? 400 : 200;
+			var zLo = isIco(name) || isImg(name) ? 25 : 50, zHi = 400;
 			var z = isNaN(parseFloat(d.z)) ? 0 : clamp(Math.round(parseFloat(d.z)), zLo, zHi);
 			if(z === 100) z = 0;
 			var zm = isNaN(parseFloat(d.zm)) ? 0 : clamp(Math.round(parseFloat(d.zm)), zLo, zHi); // zoom on small screens (own value, 0 = 100 %)

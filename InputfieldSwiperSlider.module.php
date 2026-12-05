@@ -2496,7 +2496,7 @@ class InputfieldSwiperSlider extends InputfieldImage {
 			$ics = SwiperSlide::isIconName($name) && isset($d['ics']) && in_array($d['ics'], array('soft', 'hard', 'glow', 'lift'), true) ? $d['ics'] : '';
 			$rot = (SwiperSlide::isImageName($name) || SwiperSlide::isIconName($name)) && isset($d['rot']) && is_numeric($d['rot']) ? max(-180, min(180, (int) round((float) $d['rot']))) : 0;
 			$zLo = SwiperSlide::isIconName($name) || SwiperSlide::isImageName($name) ? 25 : 50;
-			$zHi = SwiperSlide::isIconName($name) || SwiperSlide::isImageName($name) ? 400 : 200;
+			$zHi = 400;
 			$zOk = preg_match('/^blk\d+$/', $name) || SwiperSlide::isIconName($name) || SwiperSlide::isImageName($name);
 			$z = $zOk && isset($d['z']) && is_numeric($d['z']) ? max($zLo, min($zHi, (int) round((float) $d['z']))) : 100;
 			$zm = $zOk && isset($d['zm']) && is_numeric($d['zm']) ? max($zLo, min($zHi, (int) round((float) $d['zm']))) : 0;
