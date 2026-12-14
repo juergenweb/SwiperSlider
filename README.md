@@ -4,6 +4,8 @@ Responsive slider for ProcessWire based on [Swiper](https://swiperjs.com) (bundl
 A page can hold any number of slides. Every slide has an image, several multilingual
 rich text blocks, any number of multilingual buttons and an optional separate image for small screens.
 
+Demo: [https://www.mannikocht.com/](https://www.mannikocht.com/)
+
 * Fieldtype `FieldtypeSwiperSlider` + Inputfield `InputfieldSwiperSlider`
 * Built on `FieldtypeImage` / `InputfieldImage`: upload, drag & drop sorting, focus point, renaming and
   image resizing come from the ProcessWire core
